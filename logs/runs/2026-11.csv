@@ -33042,3 +33042,19 @@ run_id,run_started_at_utc,stream,mode,after_utc,fetched,new,pages,complete,curso
 46206098101,2026-11-29T00:23:02Z,smallstreetbets/comments,feed,2026-11-21T00:23:02Z,0,0,0,0,2026-11-17T17:48:25Z,,,HTTP 404 for Reddit RSS comments r/smallstreetbets
 46206098101,2026-11-29T00:23:02Z,pennystocks/comments,feed,2026-11-21T00:23:02Z,0,0,0,0,2026-11-17T17:48:47Z,,,HTTP 404 for Reddit RSS comments r/pennystocks
 46206098101,2026-11-29T00:23:02Z,wallstreetbets/comments,late,2026-11-27T15:36:15Z,7110,4546,72,0,,,110219.6,"HTTP 422 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
+46207159818,2026-11-29T00:36:15Z,pennystocks/posts,live,2026-11-28T13:18:19Z,3,0,1,1,2026-11-28T16:18:19Z,17.0,,
+46207159818,2026-11-29T00:36:15Z,smallstreetbets/posts,live,2026-11-28T21:12:26Z,2,0,1,1,2026-11-29T00:12:26Z,6.0,,
+46207159818,2026-11-29T00:36:15Z,wallstreetbets/posts,live,2026-11-28T21:01:26Z,13,0,1,1,2026-11-29T00:01:26Z,16.0,,
+46207159818,2026-11-29T00:36:15Z,pennystocks/comments,live,2026-11-28T20:28:38Z,5,0,1,1,2026-11-28T20:58:38Z,4884.0,,
+46207159818,2026-11-29T00:36:15Z,smallstreetbets/comments,live,2026-11-28T20:52:08Z,17,14,1,1,2026-11-28T23:51:58Z,5557.0,7031.8,
+46207159818,2026-11-29T00:36:15Z,wallstreetbets/comments,live,2026-11-28T23:51:55Z,54,0,1,1,2026-11-29T00:21:55Z,969.5,,
+46207159818,2026-11-29T00:36:15Z,wallstreetbets/comments,feed,2026-11-21T00:36:15Z,0,0,0,0,2026-11-17T17:47:31Z,,,HTTP 404 for Reddit RSS comments r/wallstreetbets
+46207159818,2026-11-29T00:36:15Z,smallstreetbets/comments,feed,2026-11-21T00:36:15Z,0,0,0,0,2026-11-17T17:48:25Z,,,HTTP 404 for Reddit RSS comments r/smallstreetbets
+46207159818,2026-11-29T00:36:15Z,pennystocks/comments,feed,2026-11-21T00:36:15Z,0,0,0,0,2026-11-17T17:48:47Z,,,HTTP 404 for Reddit RSS comments r/pennystocks
+46207159818,2026-11-29T00:36:15Z,pennystocks/posts,reconcile,2026-11-27T23:59:59Z,5,0,1,1,,,,
+46207159818,2026-11-29T00:36:15Z,smallstreetbets/posts,reconcile,2026-11-27T23:59:59Z,6,0,1,1,,,,
+46207159818,2026-11-29T00:36:15Z,wallstreetbets/posts,reconcile,2026-11-27T23:59:59Z,90,0,1,1,,,,
+46207159818,2026-11-29T00:36:15Z,pennystocks/comments,reconcile,2026-11-27T23:59:59Z,40,20,1,1,,,42059.7,
+46207159818,2026-11-29T00:36:15Z,smallstreetbets/comments,reconcile,2026-11-27T23:59:59Z,130,53,2,1,,,60101.2,
+46207159818,2026-11-29T00:36:15Z,wallstreetbets/comments,reconcile,2026-11-27T23:59:59Z,8880,7087,90,1,,,45469.7,
+46207159818,2026-11-29T00:36:15Z,wallstreetbets/comments,late,2026-11-27T23:43:18Z,100,97,1,0,,,89635.8,"HTTP 422 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
