@@ -33169,3 +33169,13 @@ run_id,run_started_at_utc,stream,mode,after_utc,fetched,new,pages,complete,curso
 46215447792,2026-11-29T02:22:12Z,smallstreetbets/posts,fallback,2026-11-29T01:24:20Z,0,0,0,0,2026-11-17T16:27:47Z,,,HTTP 404 for Reddit RSS posts r/smallstreetbets
 46215447792,2026-11-29T02:22:12Z,pennystocks/posts,fallback,2026-11-28T16:18:19Z,0,0,0,0,2026-11-17T17:36:37Z,,,HTTP 404 for Reddit RSS posts r/pennystocks
 46215447792,2026-11-29T02:22:12Z,wallstreetbets/comments,late,2026-11-27T23:51:35Z,0,0,0,0,,,,"HTTP 422 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
+46216490261,2026-11-29T02:35:23Z,pennystocks/posts,live,2026-11-28T13:18:19Z,3,0,1,1,2026-11-28T16:18:19Z,17.0,,
+46216490261,2026-11-29T02:35:23Z,smallstreetbets/posts,live,2026-11-28T22:24:20Z,3,0,1,1,2026-11-29T01:24:20Z,15.0,,
+46216490261,2026-11-29T02:35:23Z,wallstreetbets/posts,live,2026-11-28T23:18:46Z,7,0,1,1,2026-11-29T02:18:46Z,16.0,,
+46216490261,2026-11-29T02:35:23Z,pennystocks/comments,live,2026-11-28T20:28:38Z,5,0,1,1,2026-11-28T20:58:38Z,4884.0,,
+46216490261,2026-11-29T02:35:23Z,smallstreetbets/comments,live,2026-11-28T23:21:58Z,2,0,1,1,2026-11-28T23:51:58Z,2829.0,,
+46216490261,2026-11-29T02:35:23Z,wallstreetbets/comments,live,2026-11-29T00:31:51Z,83,70,1,1,2026-11-29T02:29:43Z,4779.0,6218.1,
+46216490261,2026-11-29T02:35:23Z,wallstreetbets/comments,feed,2026-11-21T02:35:23Z,0,0,0,0,2026-11-17T17:47:31Z,,,HTTP 404 for Reddit RSS comments r/wallstreetbets
+46216490261,2026-11-29T02:35:23Z,smallstreetbets/comments,feed,2026-11-21T02:35:23Z,0,0,0,0,2026-11-17T17:48:25Z,,,HTTP 404 for Reddit RSS comments r/smallstreetbets
+46216490261,2026-11-29T02:35:23Z,pennystocks/comments,feed,2026-11-21T02:35:23Z,0,0,0,0,2026-11-17T17:48:47Z,,,HTTP 404 for Reddit RSS comments r/pennystocks
+46216490261,2026-11-29T02:35:23Z,wallstreetbets/comments,late,2026-11-27T23:51:35Z,0,0,0,0,,,,"HTTP 422 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
