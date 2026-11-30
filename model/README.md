@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-11-30T00:16:06Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-11-30T07:59:50Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-11-30)
 
@@ -35,7 +35,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-11-24 00:45 | MSS | low float runner | **53%** | 0.7% | 100% / 7.1% / 0% / 0% | Chatter discusses MSS stock price levels, volume, and potential trades, with one comment mentioning Nvidia executives. |
 | 2026-11-24 00:45 | NYT | other | 0.1% | 0.0% | 0% / 0% / 0% / 0% | Users discuss NYT reporting on Nvidia and Jensen Huang, labeling the newspaper as biased or a mouthpiece for the CIA. |
 | 2026-11-24 00:45 | SOAR | other | **51%** | 2.1% | 100% / 20% / 0% / 20% | Users discuss SOAR stock price movements, short interest, and recent positive news in a penny stock context. |
-| 2026-11-23 00:51 | SMCI | other | 0.2% | 0.0% | 100% / 0% / 23% / 0% | Users discuss SMCI's stock performance, alleging book cooking, and analyzing a market resolution regarding an AI industry downturn. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
