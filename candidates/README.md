@@ -1,13 +1,13 @@
 # Stage 1 candidates
 
-Updated 2026-12-01T03:30:05Z by run `46568655982`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-01T03:46:06Z by run `46570272063`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
 
 | Ticker | Flagged since (UTC) | Why | Mentions 24h | Baseline/day | Authors | Hype posts | Subreddits | Exchange | StockTwits | Example |
 |---|---|---|---|---|---|---|---|---|---|---|
-| GOOG | 2026-12-01 00:44 | mention spike | 63 | 18.71 | 39 | 0 | wallstreetbets 62, smallstreetbets 1 | Nasdaq | #19 | [link](https://www.reddit.com/r/wallstreetbets/comments/1y9drxr/) |
+| GOOG | 2026-12-01 00:44 | mention spike | 63 | 18.71 | 39 | 0 | wallstreetbets 62, smallstreetbets 1 | Nasdaq | #27 | [link](https://www.reddit.com/r/wallstreetbets/comments/1y9drxr/) |
 | GOOGL | 2026-12-01 00:44 | mention spike | 53 | 18.71 | 24 | 0 | wallstreetbets 53 | Nasdaq | #4 | [link](https://www.reddit.com/r/wallstreetbets/comments/1y9jqwq/comment/19tfre22u0lwk/) |
 | HOOD | 2026-12-01 00:44 | mention spike | 18 | 5.57 | 16 | 0 | wallstreetbets 18 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1y9kmly/) |
 | LAES | 2026-11-30 18:54 | mention spike | 24 | 0.86 | 19 | 0 | pennystocks 14, wallstreetbets 8, smallstreetbets 2 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1y9g2es/) |
