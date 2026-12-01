@@ -43,3 +43,15 @@ run_id,run_started_at_utc,stream,mode,after_utc,fetched,new,pages,complete,curso
 46546397767,2026-12-01T00:35:21Z,smallstreetbets/comments,reconcile,2026-11-29T23:59:59Z,461,283,5,1,,,20562.5,
 46546397767,2026-12-01T00:35:21Z,wallstreetbets/comments,reconcile,2026-11-29T23:59:59Z,16567,11935,168,1,,,38641.8,
 46546397767,2026-12-01T00:35:21Z,wallstreetbets/comments,late,2026-11-29T23:54:34Z,71,67,1,1,,,89240.7,
+46548202338,2026-12-01T00:48:38Z,pennystocks/posts,live,2026-11-30T19:53:57Z,1,0,1,1,2026-11-30T22:53:57Z,11.0,,
+46548202338,2026-12-01T00:48:38Z,smallstreetbets/posts,live,2026-11-30T19:54:53Z,9,1,1,1,2026-12-01T00:38:45Z,13.0,601.6,
+46548202338,2026-12-01T00:48:38Z,wallstreetbets/posts,live,2026-11-30T21:34:16Z,26,2,1,1,2026-12-01T00:43:33Z,13.5,415.4,
+46548202338,2026-12-01T00:48:38Z,pennystocks/comments,live,2026-11-30T20:16:13Z,1,0,1,1,2026-11-30T20:46:13Z,5391.0,,
+46548202338,2026-12-01T00:48:38Z,smallstreetbets/comments,live,2026-11-30T23:30:56Z,15,0,1,1,2026-12-01T00:00:56Z,1156.0,,
+46548202338,2026-12-01T00:48:38Z,wallstreetbets/comments,live,2026-11-30T23:39:46Z,48,4,1,1,2026-12-01T00:26:02Z,1086.0,2344.4,
+46548202338,2026-12-01T00:48:38Z,wallstreetbets/comments,fallback,2026-11-23T00:48:38Z,0,0,0,0,2026-11-17T17:47:31Z,,,HTTP 404 for Reddit RSS comments r/wallstreetbets
+46548202338,2026-12-01T00:48:38Z,smallstreetbets/comments,fallback,2026-11-23T00:48:38Z,0,0,0,0,2026-11-17T17:48:25Z,,,HTTP 404 for Reddit RSS comments r/smallstreetbets
+46548202338,2026-12-01T00:48:38Z,pennystocks/comments,fallback,2026-11-23T00:48:38Z,0,0,0,0,2026-11-17T17:48:47Z,,,HTTP 404 for Reddit RSS comments r/pennystocks
+46548202338,2026-12-01T00:48:38Z,wallstreetbets/posts,fallback,2026-12-01T00:43:33Z,0,0,0,0,2026-11-17T17:35:26Z,,,HTTP 404 for Reddit RSS posts r/wallstreetbets
+46548202338,2026-12-01T00:48:38Z,smallstreetbets/posts,fallback,2026-12-01T00:38:45Z,0,0,0,0,2026-11-17T16:27:47Z,,,HTTP 404 for Reddit RSS posts r/smallstreetbets
+46548202338,2026-12-01T00:48:38Z,pennystocks/posts,fallback,2026-11-30T22:53:57Z,0,0,0,0,2026-11-17T17:36:37Z,,,HTTP 404 for Reddit RSS posts r/pennystocks
