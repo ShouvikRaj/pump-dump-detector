@@ -10,12 +10,12 @@ Live since 2026-10-07T12:32:05Z.
 | history / announcement | 2471 |
 | scan / spike | 1661 |
 | telegram / announcement | 151 |
-| telegram / call | 2053 |
+| telegram / call | 2054 |
 
 | Outcome status | Count |
 |---|---|
 | no_data | 475 |
-| not_covered | 1581 |
+| not_covered | 1582 |
 | partial | 32 |
 | pending | 196 |
 | settled | 4052 |
