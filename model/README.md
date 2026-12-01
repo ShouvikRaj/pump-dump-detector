@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-01T00:23:05Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-01T15:55:33Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-11-30)
 
@@ -19,6 +19,13 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 
 | Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
 |---|---|---|---|---|---|---|
+| 2026-12-01 13:41 | BE | other | 3.3% | 0.0% | 100% / 0% / 0% / 20% | Chatter focuses on a SpaceX contract announcement driving a massive price surge in Bloom Energy stock. |
+| 2026-12-01 00:44 | GOOG | other | 1.2% | 0.0% | 100% / 40% / 0% / 0% | Users express extreme bullishness, set price targets, and joke about GOOG rising, with no specific corporate events mentioned. |
+| 2026-12-01 00:44 | GOOGL | other | 0.4% | 0.0% | 100% / 0% / 0% / 0% | Users discuss GOOGL price movements, volume, and rumors of insider news or government backing. |
+| 2026-12-01 00:44 | HOOD | other | 0.9% | 0.0% | 100% / 0% / 0% / 5.9% | Users discuss weekend trading launch rumors, price targets, and general bullish sentiment for HOOD. |
+| 2026-12-01 00:44 | MSTR | other | 1.8% | 0.0% | 100% / 0% / 0% / 6.2% | Chatter focuses on MSTR's removal from MSCI indexes, potential selling pressure, and mixed price reactions. |
+| 2026-12-01 00:44 | PANW | other | 0.3% | 0.0% | 100% / 0% / 0% / 0% | Mixed chatter on PANW including shorting accusations, price targets, and references to accounting fraud allegations. |
+| 2026-12-01 00:44 | SPCX | other | 2.5% | 0.0% | 100% / 0% / 0% / 2.5% | Chatter discusses a TSLA/SPCX merger, BE/SPCX data center deal, and general market sentiment. |
 | 2026-11-30 18:54 | LAES | other | **17%** | 1.6% | 100% / 0% / 0% / 0% | Users discuss LAES price movements, speculate on quantum cybersecurity rumors, and share trade ideas without confirming specific corporate events. |
 | 2026-11-30 15:22 | TSLA | other | 0.9% | 0.0% | 100% / 11% / 5.6% / 0% | Chatter discusses a rumored TSLA/SPCX merger, price targets, and accusations of fraud or pump-and-dump schemes. |
 | 2026-11-28 00:38 | SAP | other | 0.2% | 0.0% | 100% / 0% / 0% / 0% | Users discuss SAP layoffs, software quality, and internal issues without specific buy/sell calls or confirmed events. |
@@ -31,12 +38,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-11-25 21:55 | SGOV | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss SGOV as a safe haven or cash parking spot amidst market losses, contrasting it with riskier assets. |
 | 2026-11-25 00:43 | BENF | other | **46%** | **2.8%** | 100% / 0% / 0% / 0% | Users discuss BENF price targets, volume, and chart patterns with bullish sentiment. |
 | 2026-11-24 21:15 | DELL | other | 2.3% | 0.1% | 100% / 0% / 0% / 18% | Chatter focuses on Dell's reported earnings miss, guidance cuts, and subsequent stock price crash. |
-| 2026-11-24 00:45 | DJT | other | 1.7% | 0.0% | 100% / 0% / 3.3% / 0% | Chatter focuses on DJT's alleged influence over Nvidia and Jensen Huang's reinstatement, mixed with debt concerns and insults. |
-| 2026-11-24 00:45 | HPE | other | 1.1% | 1.0% | 100% / 3.6% / 0% / 14% | Users discuss HPE earnings results, with mixed reactions ranging from disappointment to optimism. |
-| 2026-11-24 00:45 | IVVD | other | 2.1% | 0.4% | 100% / 15% / 0% / 31% | Users discuss IVVD Phase 3 trial results, FDA alignment, and set a new price target. |
-| 2026-11-24 00:45 | MSS | low float runner | **53%** | 0.7% | 100% / 7.1% / 0% / 0% | Chatter discusses MSS stock price levels, volume, and potential trades, with one comment mentioning Nvidia executives. |
-| 2026-11-24 00:45 | NYT | other | 0.1% | 0.0% | 0% / 0% / 0% / 0% | Users discuss NYT reporting on Nvidia and Jensen Huang, labeling the newspaper as biased or a mouthpiece for the CIA. |
-| 2026-11-24 00:45 | SOAR | other | **51%** | 2.1% | 100% / 20% / 0% / 20% | Users discuss SOAR stock price movements, short interest, and recent positive news in a penny stock context. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
