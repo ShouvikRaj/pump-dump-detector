@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-01T06:12:07Z by run `46587933940`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-01T06:25:08Z by run `46589605620`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -12,8 +12,8 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | HOOD | 2026-12-01 00:44 | mention spike | 18 | 5.43 | 16 | 0 | wallstreetbets 18 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1y9kmly/) |
 | LAES | 2026-11-30 18:54 | mention spike | 22 | 1.14 | 17 | 0 | pennystocks 14, wallstreetbets 6, smallstreetbets 2 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1y9g2es/) |
 | MSTR | 2026-12-01 00:44 | mention spike | 23 | 14.14 | 16 | 0 | wallstreetbets 23 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1y96vni/) |
-| PANW | 2026-12-01 00:44 | mention spike | 10 | 1.0 | 6 | 0 | wallstreetbets 10 | Nasdaq | #8 | [link](https://www.reddit.com/r/wallstreetbets/comments/1y9nb7d/) |
+| PANW | 2026-12-01 00:44 | mention spike | 10 | 1.0 | 6 | 0 | wallstreetbets 10 | Nasdaq | #14 | [link](https://www.reddit.com/r/wallstreetbets/comments/1y9nb7d/) |
 | SPCX | 2026-12-01 00:44 | mention spike | 48 | 23.0 | 40 | 0 | wallstreetbets 48 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1y9qacr/comment/19tg44luo52jp/) |
-| TSLA | 2026-11-30 15:22 | mention spike | 58 | 20.71 | 43 | 0 | wallstreetbets 58 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1y9u2jf/) |
+| TSLA | 2026-11-30 15:22 | mention spike | 57 | 20.71 | 42 | 0 | wallstreetbets 57 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1y9u2jf/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
