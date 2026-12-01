@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-01T10:11:07Z by run `46623148938`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-01T10:25:04Z by run `46625376988`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -14,6 +14,6 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | PANW | 2026-12-01 00:44 | mention spike | 10 | 1.0 | 6 | 0 | wallstreetbets 10 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1y9nb7d/) |
 | TSLA | 2026-11-30 15:22 | mention spike | 57 | 20.57 | 42 | 0 | wallstreetbets 57 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1y9u2jf/) |
 | SPCX | 2026-12-01 00:44 | mention spike | 45 | 23.14 | 37 | 0 | wallstreetbets 45 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1y9qacr/comment/19tg44luo52jp/) |
-| MSTR | 2026-12-01 00:44 | mention spike | 19 | 14.57 | 14 | 0 | wallstreetbets 19 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1y96vni/) |
+| MSTR | 2026-12-01 00:44 | mention spike | 19 | 14.43 | 14 | 0 | wallstreetbets 19 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1y96vni/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
