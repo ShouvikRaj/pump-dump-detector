@@ -1,13 +1,14 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-01T00:45:43Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-01T13:41:31Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-534 candidates and 1057 controls so far. Archetypes: other 510, low_float_runner 18, unknown 5, otc_penny 1.
+535 candidates and 1059 controls so far. Archetypes: other 511, low_float_runner 18, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| BE | 2026-12-01 13:41 | other | listed | 205.5 | +6.8% | +35.1% | 1.4x | 290.3M | 7.2% | 0 |  |
 | SPCX | 2026-12-01 00:44 | other | listed | 136.8 | -0.8% | +7.9% | 0.9x | 4.34B | 3.2% | 0 |  |
 | PANW | 2026-12-01 00:44 | other | listed | 395.8 | -2.0% | +17.7% | 1.5x | 815.5M | 2.5% | 0 |  |
 | MSTR | 2026-12-01 00:44 | other | listed | 82.51 | +3.7% | +2.2% | 2.4x | 401.8M | 6.8% | 5 |  |
@@ -37,4 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | MSTR | 2026-11-22 00:48 | other | listed | 79.5 | +2.2% | -30.3% | 2.0x | 401.8M | 6.7% | 5 |  |
 | ASML | 2026-11-21 03:02 | other | listed | 1,292 | +2.0% | -15.3% | 1.9x | 21.28B | 0.0% | 0 |  |
 | VOO | 2026-11-21 00:55 | other | listed | 641.2 | +0.9% | -8.3% | 4.0x |  |  |  |  |
-| CRWD | 2026-11-21 00:55 | other | listed | 217.8 | -5.1% | +1.2% | 1.4x | 1.01B | 2.2% | 1 |  |
