@@ -1,13 +1,19 @@
 # Stage 2 market snapshots
 
-Updated 2026-11-30T18:54:33Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-01T00:45:43Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-528 candidates and 1045 controls so far. Archetypes: other 504, low_float_runner 18, unknown 5, otc_penny 1.
+534 candidates and 1057 controls so far. Archetypes: other 510, low_float_runner 18, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| SPCX | 2026-12-01 00:44 | other | listed | 136.8 | -0.8% | +7.9% | 0.9x | 4.34B | 3.2% | 0 |  |
+| PANW | 2026-12-01 00:44 | other | listed | 395.8 | -2.0% | +17.7% | 1.5x | 815.5M | 2.5% | 0 |  |
+| MSTR | 2026-12-01 00:44 | other | listed | 82.51 | +3.7% | +2.2% | 2.4x | 401.8M | 6.8% | 5 |  |
+| HOOD | 2026-12-01 00:44 | other | listed | 72.06 | +4.0% | +11.5% | 0.9x | 786.2M | 4.7% | 0 |  |
+| GOOGL | 2026-12-01 00:44 | other | listed | 294.5 | -0.2% | +11.3% | 1.7x | 10.95B | 0.7% | 4 |  |
+| GOOG | 2026-12-01 00:44 | other | listed | 291.1 | -0.2% | +10.5% | 1.7x | 10.95B | 0.5% | 4 |  |
 | LAES | 2026-11-30 18:54 | other | listed | 1.731 | +26.4% | +22.3% | 3.1x | 215.0M | 4.5% | 0 |  |
 | TSLA | 2026-11-30 15:22 | other | listed | 407.3 | +1.8% | +6.8% | 0.7x | 2.82B | 2.3% | 0 |  |
 | SAP | 2026-11-28 00:38 | other | listed | 213.7 | +0.0% | +5.1% | 0.5x | 15.33B | 0.0% | 0 |  |
@@ -32,9 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | ASML | 2026-11-21 03:02 | other | listed | 1,292 | +2.0% | -15.3% | 1.9x | 21.28B | 0.0% | 0 |  |
 | VOO | 2026-11-21 00:55 | other | listed | 641.2 | +0.9% | -8.3% | 4.0x |  |  |  |  |
 | CRWD | 2026-11-21 00:55 | other | listed | 217.8 | -5.1% | +1.2% | 1.4x | 1.01B | 2.2% | 1 |  |
-| VWAV | 2026-11-21 00:46 | other | listed | 0.13 | -28.6% | -54.9% | 50.3x | 0.0M | 9966.0% | 2 |  |
-| SNDK | 2026-11-21 00:46 | other | listed | 81.22 | +2.5% | -28.4% | 1.2x | 1.12B | 0.4% | 0 |  |
-| TLT | 2026-11-20 18:35 | other | listed | 81.29 | +1.2% | +0.8% | 1.1x |  |  |  |  |
-| ORCL | 2026-11-20 17:56 | other | listed | 102.4 | -7.4% | -13.0% | 0.7x | 1.89B | 2.4% | 5 |  |
-| SGOV | 2026-11-20 14:10 | other | listed | 100.6 | +0.0% | +0.1% | 1.2x |  |  |  |  |
-| AMD | 2026-11-20 14:10 | other | listed | 467.5 | -4.4% | -16.4% | 1.9x | 1.63B | 2.4% | 0 |  |
