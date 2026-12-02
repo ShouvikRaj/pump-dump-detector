@@ -48,8 +48,8 @@
     "CRDO": {
       "episode_id": "CRDO-20261201T215305Z",
       "first_flagged_at": 1796161985.2737422,
-      "last_flagged_at": 1796230745.6133926,
-      "n_flags": 86,
+      "last_flagged_at": 1796231407.7240112,
+      "n_flags": 87,
       "peak_mentions": 31,
       "peak_z": 30.143,
       "reasons_seen": [
@@ -92,8 +92,8 @@
     "JEM": {
       "episode_id": "JEM-20261202T004018Z",
       "first_flagged_at": 1796172018.0314045,
-      "last_flagged_at": 1796230745.6133926,
-      "n_flags": 74,
+      "last_flagged_at": 1796231407.7240112,
+      "n_flags": 75,
       "peak_mentions": 17,
       "peak_z": 16.714,
       "reasons_seen": [
@@ -103,8 +103,8 @@
     "MRVL": {
       "episode_id": "MRVL-20261201T215305Z",
       "first_flagged_at": 1796161985.2737422,
-      "last_flagged_at": 1796230745.6133926,
-      "n_flags": 86,
+      "last_flagged_at": 1796231407.7240112,
+      "n_flags": 87,
       "peak_mentions": 129,
       "peak_z": 54.301,
       "reasons_seen": [
@@ -179,10 +179,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1796230745.6366398,
-    "new_docs": 7,
-    "run_id": "46929722854",
-    "started_at": 1796230476.061642
+    "finished_at": 1796231407.7551177,
+    "new_docs": 1081,
+    "run_id": "46931725580",
+    "started_at": 1796231271.3356514
   },
   "late_done_for": "2026-11-30",
   "live_since": 1791153669.8332794,
@@ -194,7 +194,7 @@
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796229691.0829616,
+      "last_complete_at": 1796231287.3648732,
       "last_error": "Arctic Shift's archive stalled at 2026-12-02T16:27:34Z",
       "last_error_at": 1796230484.5939324
     },
@@ -205,7 +205,7 @@
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796229682.8611932,
+      "last_complete_at": 1796231278.2517922,
       "last_error": "Arctic Shift's archive stalled at 2026-12-02T16:27:34Z",
       "last_error_at": 1796230480.31465
     },
@@ -216,40 +216,40 @@
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796229692.5699759,
+      "last_complete_at": 1796231292.1649823,
       "last_error": "Arctic Shift's archive stalled at 2026-12-02T16:27:34Z",
       "last_error_at": 1796230485.9917245
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796229768,
+      "cursor": 1796230621,
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796229684.7926643,
+      "last_complete_at": 1796231280.1747553,
       "last_error": "Arctic Shift's archive stalled at 2026-12-02T16:27:34Z",
       "last_error_at": 1796230481.4525235
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796228854,
+      "cursor": 1796230926,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796229694.5399597,
+      "last_complete_at": 1796231322.4565837,
       "last_error": "Arctic Shift's archive stalled at 2026-12-02T16:27:34Z",
       "last_error_at": 1796230486.8583312
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796229874,
+      "cursor": 1796230985,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796229689.2094514,
+      "last_complete_at": 1796231282.9426813,
       "last_error": "Arctic Shift's archive stalled at 2026-12-02T16:27:34Z",
       "last_error_at": 1796230482.7648475
     }
