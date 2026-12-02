@@ -1,9 +1,42 @@
 # Stage 3 tracking
 
-Updated 2026-12-01T22:50:46Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
+Updated 2026-12-02T17:56:42Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Status | Sessions | Max high, 5 sessions | Drop from that peak, 10 after | Close after 5 | Close after 20 | 8-Ks by 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 01:39 | IESC | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 01:39 | ALGN | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 01:39 | AMZN | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:46 | RVTY | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:46 | TSN | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:46 | RDDT | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | POOL | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | APD | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | LOAR | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | WIX | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | NCLH | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | FHN | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | SOHU | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | RPT | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | PRAX | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | CI | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | MRK | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | PG | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | CHKP | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | AKAM | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | HOMB | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | FSLY | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | CASH | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | DAC | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | AVGO | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | INTC | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | IREN | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | JEM | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | MSFT | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | PLTR | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | RBRK | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | SLS | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-02 00:40 | USO | candidate | other | active | 0 |  |  |  |  |  |
 | 2026-12-01 21:53 | LNT | control | other | active | 0 |  |  |  |  |  |
 | 2026-12-01 21:53 | L | control | other | active | 0 |  |  |  |  |  |
 | 2026-12-01 21:53 | CI | control | other | active | 0 |  |  |  |  |  |
@@ -320,7 +353,7 @@ Updated 2026-12-01T22:50:46Z. Each candidate and control is followed for 20 trad
 | 2026-11-12 16:56 | CBRS | candidate | other | active | 13 | +19% | -33% | -7% |  | 1 |
 | 2026-11-12 16:04 | CVM | control | low_float_runner | active | 13 | +71% |  | +10% |  | 1 |
 | 2026-11-12 16:04 | NPT | control | low_float_runner | active | 13 | +10% |  | +10% |  | 0 |
-| 2026-11-12 16:04 | PLCE | candidate | other | active | 12 | +28% | -86% | -48% |  | 3 |
+| 2026-11-12 16:04 | PLCE | candidate | other | active | 13 | +28% | -86% | -48% |  | 3 |
 | 2026-11-12 14:43 | REPL | control | other | active | 13 | +3% | -16% | -8% |  | 0 |
 | 2026-11-12 14:43 | MUJ | control | other | active | 13 | +1% | -6% | -4% |  | 0 |
 | 2026-11-12 14:43 | LUNR | candidate | other | active | 13 | +5% | -45% | -28% |  | 0 |
@@ -334,7 +367,7 @@ Updated 2026-12-01T22:50:46Z. Each candidate and control is followed for 20 trad
 | 2026-11-12 03:27 | JUNS | control | low_float_runner | active | 13 | +9% | -49% | -29% |  | 0 |
 | 2026-11-12 03:27 | NXXT | candidate | low_float_runner | active | 13 | -2% | -66% | -51% |  | 1 |
 | 2026-11-12 01:54 | UBSI | control | other | active | 13 | +0% | -5% | -2% |  | 0 |
-| 2026-11-12 01:54 | GJS | control | other | active | 12 | +2% |  | +2% |  | 0 |
+| 2026-11-12 01:54 | GJS | control | other | active | 13 | +2% |  | +2% |  | 0 |
 | 2026-11-12 01:54 | GME | candidate | other | active | 13 | +7% |  | +6% |  | 0 |
 | 2026-11-12 01:02 | CAVA | control | other | active | 13 | +0% | -18% | -12% |  | 0 |
 | 2026-11-12 01:02 | EXEL | control | other | active | 13 | +1% | -9% | -2% |  | 0 |
@@ -348,7 +381,7 @@ Updated 2026-12-01T22:50:46Z. Each candidate and control is followed for 20 trad
 | 2026-11-11 12:32 | BR | control | other | active | 14 | +2% | -8% | -2% |  | 0 |
 | 2026-11-11 12:32 | PCAR | control | other | active | 14 | +4% | -7% | -0% |  | 0 |
 | 2026-11-11 12:32 | NBIS | candidate | other | active | 14 | +4% | -53% | -31% |  | 2 |
-| 2026-11-11 07:39 | MIAC | control | other | active | 13 | +0% | -0% | -0% |  | 0 |
+| 2026-11-11 07:39 | MIAC | control | other | active | 14 | +0% | -0% | -0% |  | 0 |
 | 2026-11-11 07:39 | FTRE | control | other | active | 14 | +1% | -15% | -8% |  | 0 |
 | 2026-11-11 07:39 | NVDL | candidate | other | active | 14 | +8% | -53% | -17% |  | 0 |
 | 2026-11-10 21:21 | FLYW | control | other | active | 14 | +1% | -8% | -5% |  | 0 |
