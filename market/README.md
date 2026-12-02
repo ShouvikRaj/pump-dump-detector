@@ -1,13 +1,14 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-02T00:41:20Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-02T00:46:27Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-547 candidates and 1083 controls so far. Archetypes: other 523, low_float_runner 18, unknown 5, otc_penny 1.
+548 candidates and 1085 controls so far. Archetypes: other 524, low_float_runner 18, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| RDDT | 2026-12-02 00:46 | other | listed | 97.43 | -1.4% | +11.3% | 0.5x | 141.4M | 15.2% | 0 |  |
 | USO | 2026-12-02 00:40 | other | listed | 143.4 | -0.1% | +7.6% | 0.7x |  |  | 0 |  |
 | SLS | 2026-12-02 00:40 | other | listed | 16.73 | +0.5% | +25.4% | 0.8x | 203.1M | 28.1% | 2 |  |
 | RBRK | 2026-12-02 00:40 | other | listed | 99.03 | -1.8% | -11.3% | 4.8x | 163.7M | 7.7% | 0 |  |
@@ -37,4 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | SOXL | 2026-11-26 00:44 | other | listed | 33.45 | +4.5% | -35.0% | 2.0x |  |  |  |  |
 | NRSN | 2026-11-26 00:44 | low float runner | listed | 1.83 | +4.0% | +28.5% | 1883.0x | 1.2M | 2.5% | 0 |  |
 | SGOV | 2026-11-25 21:55 | other | listed | 100.7 | +0.0% | +0.1% | 1.1x |  |  |  |  |
-| BENF | 2026-11-25 00:43 | other | listed | 0.805 | -12.0% | +63.1% | 1818.5x | 3.9M | 6.6% | 0 |  |
