@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-02T01:12:07Z by run `46785045321`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-02T01:29:05Z by run `46786849028`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -18,16 +18,16 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | PLTR | 2026-12-02 00:40 | mention spike | 11 | 3.71 | 10 | 0 | wallstreetbets 11 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thjozjqpx41/) |
 | RBRK | 2026-12-02 00:40 | mention spike | 18 | 0.86 | 12 | 1 | wallstreetbets 18 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thif0rmshk5/) |
 | RDDT | 2026-12-02 00:46 | mention spike | 20 | 9.29 | 9 | 0 | wallstreetbets 20 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thfybdlohy9/) |
-| SLS | 2026-12-02 00:40 | mention spike | 15 | 4.29 | 11 | 1 | wallstreetbets 15 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thj3v4i99eo/) |
+| SLS | 2026-12-02 00:40 | mention spike | 15 | 4.14 | 11 | 1 | wallstreetbets 15 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thj3v4i99eo/) |
 | USO | 2026-12-02 00:40 | mention spike | 10 | 1.43 | 9 | 0 | wallstreetbets 10 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ya0hls/comment/19th3nkl3fo10/) |
 | HOOD | 2026-12-01 00:44 | mention spike | 15 | 7.43 | 13 | 0 | wallstreetbets 15 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaba7y/) |
-| BE | 2026-12-01 13:41 | mention spike | 8 | 2.14 | 3 | 0 | wallstreetbets 8 | NYSE | #13 | [link](https://www.reddit.com/r/wallstreetbets/comments/1ya0hls/comment/19th1q4sw2d0l/) |
-| GOOG | 2026-12-01 00:44 | mention spike | 45 | 29.14 | 34 | 0 | wallstreetbets 45 | Nasdaq | #19 | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thm4x706hgj/) |
+| BE | 2026-12-01 13:41 | mention spike | 8 | 2.14 | 3 | 0 | wallstreetbets 8 | NYSE | #26 | [link](https://www.reddit.com/r/wallstreetbets/comments/1ya0hls/comment/19th1q4sw2d0l/) |
+| GOOG | 2026-12-01 00:44 | mention spike | 44 | 29.29 | 34 | 0 | wallstreetbets 44 | Nasdaq | #13 | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thm4x706hgj/) |
 | GOOGL | 2026-12-01 00:44 | mention spike | 49 | 27.29 | 22 | 0 | wallstreetbets 49 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thlm8n04ter/) |
 | PANW | 2026-12-01 00:44 | mention spike | 3 | 3.57 | 3 | 0 | wallstreetbets 3 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ya0hls/comment/19tgww727d5y8/) |
 | LAES | 2026-11-30 18:54 | mention spike | 16 | 4.43 | 10 | 0 | wallstreetbets 9, pennystocks 7 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1y9ugva/comment/19th6kuf3ghuq/) |
 | TSLA | 2026-11-30 15:22 | mention spike | 44 | 28.29 | 37 | 0 | wallstreetbets 44 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaj3af/) |
-| SPCX | 2026-12-01 00:44 | mention spike | 41 | 29.43 | 32 | 0 | wallstreetbets 41 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thlm8n04ter/) |
+| SPCX | 2026-12-01 00:44 | mention spike | 40 | 29.57 | 31 | 0 | wallstreetbets 40 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thlm8n04ter/) |
 | MSTR | 2026-12-01 00:44 | mention spike | 13 | 17.71 | 10 | 0 | wallstreetbets 13 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thjsmwrzjs2/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
