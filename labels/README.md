@@ -1,6 +1,6 @@
 # Stage 4 labels
 
-Updated 2026-12-01T23:24:17Z. Every candidate and control gets the same rule, `label-v1`, written down before any outcome was looked at (docs/stage4.md in the code branch). Sessions count from the flag; returns are against the price at the flag. All rows: `labels/labels.csv`.
+Updated 2026-12-02T18:16:11Z. Every candidate and control gets the same rule, `label-v1`, written down before any outcome was looked at (docs/stage4.md in the code branch). Sessions count from the flag; returns are against the price at the flag. All rows: `labels/labels.csv`.
 
 - **pump**: up 50% or more within 5 sessions, then down 40% or more from that peak within the next 10
 - **real news**: earnings, a completed acquisition, a change of control, bankruptcy or a material agreement that isn't a share sale, filed with the SEC (8-K) between 72 hours before the flag and session 5; it beats pump
@@ -13,8 +13,8 @@ Updated 2026-12-01T23:24:17Z. Every candidate and control gets the same rule, `l
 | low float runner | control | 0 | 5 | 44 | 5 of 50 (10%) | 5 | 0 |
 | otc penny | candidate | 0 | 0 | 1 | 0 of 1 (0%) | 0 | 0 |
 | otc penny | control | 0 | 0 | 2 | 0 of 2 (0%) | 0 | 0 |
-| other | candidate | 7 | 140 | 326 | 27 of 463 (6%) | 41 | 0 |
-| other | control | 1 | 164 | 740 | 2 of 901 (0%) | 104 | 0 |
+| other | candidate | 7 | 141 | 326 | 27 of 463 (6%) | 51 | 0 |
+| other | control | 1 | 164 | 740 | 2 of 901 (0%) | 126 | 0 |
 | unknown | candidate | 0 | 0 | 0 | - | 0 | 5 |
 
 Crash counts the snapshots whose crash label has settled.
@@ -24,6 +24,7 @@ Crash counts the snapshots whose crash label has settled.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Label | Crash | Peak, 5 sessions | Drop from peak | Lowest close, 10 sessions | News filings |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-02 00:40 | RBRK | candidate | other | real news |  |  |  |  | 8-K 2026-11-30T21:09 2.02,9.01 (news) |
 | 2026-12-01 21:53 | MRVL | candidate | other | real news |  |  |  |  | 8-K 2026-12-01T21:06 2.02,9.01 (news) |
 | 2026-12-01 21:53 | CRDO | candidate | other | real news |  |  |  |  | 8-K 2026-12-01T21:11 2.02,9.01 (news) |
 | 2026-11-24 21:15 | DELL | candidate | other | real news |  |  |  |  | 8-K 2026-11-24T21:09 2.02,9.01 (news) |
@@ -73,6 +74,5 @@ Crash counts the snapshots whose crash label has settled.
 | 2026-11-17 01:13 | TQQQ | candidate | other | not pump | no | +6% |  | -22% |  |
 | 2026-11-17 01:13 | VVV | control | other | real news | no | +11% |  | -3% | 8-K 2026-11-19T12:03 2.02,7.01,9.01 (news) |
 | 2026-11-17 01:13 | CLMB | control | other | not pump | no | +2% |  | -7% |  |
-| 2026-11-17 00:48 | INTC | candidate | other | not pump | no | +12% |  | -4% |  |
 
-1401 older rows are in `labels/labels.csv`.
+1402 older rows are in `labels/labels.csv`.
