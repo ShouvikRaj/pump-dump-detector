@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-02T16:19:06Z by run `46923677266`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-02T16:30:07Z by run `46925734815`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -8,13 +8,13 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | Ticker | Flagged since (UTC) | Why | Mentions 24h | Baseline/day | Authors | Hype posts | Subreddits | Exchange | StockTwits | Example |
 |---|---|---|---|---|---|---|---|---|---|---|
 | CRDO | 2026-12-01 21:53 | mention spike | 31 | 0.86 | 23 | 0 | wallstreetbets 31 | Nasdaq | #8 | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19timw6erdu1v/) |
-| JEM | 2026-12-02 00:40 | mention spike | 15 | 0.57 | 12 | 0 | wallstreetbets 8, pennystocks 7 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1yaz9ny/) |
-| MRVL | 2026-12-01 21:53 | mention spike | 118 | 6.71 | 79 | 0 | wallstreetbets 118 | Nasdaq | #21 | [link](https://www.reddit.com/r/wallstreetbets/comments/1yazgrh/) |
+| JEM | 2026-12-02 00:40 | mention spike | 14 | 0.71 | 12 | 0 | wallstreetbets 8, pennystocks 6 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1yaz9ny/) |
+| MRVL | 2026-12-01 21:53 | mention spike | 118 | 6.71 | 79 | 0 | wallstreetbets 118 | Nasdaq | #26 | [link](https://www.reddit.com/r/wallstreetbets/comments/1yazgrh/) |
 | SLS | 2026-12-02 00:40 | mention spike | 4 | 5.57 | 3 | 0 | wallstreetbets 4 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thj3v4i99eo/) |
-| IREN | 2026-12-02 00:40 | mention spike | 5 | 12.43 | 5 | 0 | wallstreetbets 5 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yazgrh/) |
+| IREN | 2026-12-02 00:40 | mention spike | 4 | 12.57 | 4 | 0 | wallstreetbets 4 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yazgrh/) |
 | CBRS | 2026-12-01 17:14 | mention spike | 9 | 4.29 | 6 | 0 | wallstreetbets 9 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaae1x/) |
 | AVGO | 2026-12-02 00:40 | mention spike | 11 | 5.43 | 8 | 0 | wallstreetbets 10, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1yak6yn/) |
-| MSFT | 2026-12-02 00:40 | mention spike | 13 | 11.43 | 12 | 0 | wallstreetbets 13 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thlsluty9k2/) |
+| MSFT | 2026-12-02 00:40 | mention spike | 11 | 11.71 | 10 | 0 | wallstreetbets 11 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thlsluty9k2/) |
 | RBRK | 2026-12-02 00:40 | mention spike | 2 | 3.14 | 2 | 1 | wallstreetbets 2 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thif0rmshk5/) |
 | INTC | 2026-12-02 00:40 | mention spike | 6 | 9.0 | 6 | 0 | wallstreetbets 6 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaf0te/comment/19thu19e1hwwz/) |
 | AMZN | 2026-12-02 01:39 | mention spike | 8 | 15.71 | 7 | 0 | wallstreetbets 8 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yaa6r6/) |
