@@ -48,8 +48,8 @@
     "CRDO": {
       "episode_id": "CRDO-20261201T215305Z",
       "first_flagged_at": 1796161985.2737422,
-      "last_flagged_at": 1796225165.1377332,
-      "n_flags": 79,
+      "last_flagged_at": 1796225826.1736565,
+      "n_flags": 80,
       "peak_mentions": 31,
       "peak_z": 30.143,
       "reasons_seen": [
@@ -92,8 +92,8 @@
     "JEM": {
       "episode_id": "JEM-20261202T004018Z",
       "first_flagged_at": 1796172018.0314045,
-      "last_flagged_at": 1796225165.1377332,
-      "n_flags": 67,
+      "last_flagged_at": 1796225826.1736565,
+      "n_flags": 68,
       "peak_mentions": 17,
       "peak_z": 16.714,
       "reasons_seen": [
@@ -103,8 +103,8 @@
     "MRVL": {
       "episode_id": "MRVL-20261201T215305Z",
       "first_flagged_at": 1796161985.2737422,
-      "last_flagged_at": 1796225165.1377332,
-      "n_flags": 79,
+      "last_flagged_at": 1796225826.1736565,
+      "n_flags": 80,
       "peak_mentions": 129,
       "peak_z": 54.301,
       "reasons_seen": [
@@ -179,10 +179,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1796225165.1597095,
-    "new_docs": 20,
-    "run_id": "46913494706",
-    "started_at": 1796224885.9997704
+    "finished_at": 1796225826.202354,
+    "new_docs": 27,
+    "run_id": "46916234605",
+    "started_at": 1796225683.6592517
   },
   "late_done_for": "2026-11-30",
   "live_since": 1791153669.8332794,
@@ -194,7 +194,7 @@
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796219302.4804528,
+      "last_complete_at": 1796225694.3648446,
       "last_error": "Arctic Shift's archive stalled at 2026-12-02T14:50:26Z",
       "last_error_at": 1796224896.7511117
     },
@@ -205,18 +205,18 @@
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796219296.6766584,
+      "last_complete_at": 1796225688.3656838,
       "last_error": "Arctic Shift's archive stalled at 2026-12-02T14:50:26Z",
       "last_error_at": 1796224890.2652786
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796223122,
+      "cursor": 1796225460,
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796219304.6235108,
+      "last_complete_at": 1796225697.9223642,
       "last_error": "Arctic Shift's archive stalled at 2026-12-02T14:50:26Z",
       "last_error_at": 1796224898.287967
     },
@@ -227,29 +227,29 @@
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796219298.416174,
+      "last_complete_at": 1796225689.6449895,
       "last_error": "Arctic Shift's archive stalled at 2026-12-02T14:50:26Z",
       "last_error_at": 1796224891.3480237
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796223026,
+      "cursor": 1796225003,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796219309.3500752,
+      "last_complete_at": 1796225706.0631137,
       "last_error": "Arctic Shift's archive stalled at 2026-12-02T14:50:26Z",
       "last_error_at": 1796224906.5140133
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796224731,
+      "cursor": 1796225662,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796219300.6860044,
+      "last_complete_at": 1796225693.3689046,
       "last_error": "Arctic Shift's archive stalled at 2026-12-02T14:50:26Z",
       "last_error_at": 1796224892.7818556
     }
