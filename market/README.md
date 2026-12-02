@@ -1,13 +1,22 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-01T21:53:37Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-02T00:41:20Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-538 candidates and 1065 controls so far. Archetypes: other 514, low_float_runner 18, unknown 5, otc_penny 1.
+547 candidates and 1083 controls so far. Archetypes: other 523, low_float_runner 18, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| USO | 2026-12-02 00:40 | other | listed | 143.4 | -0.1% | +7.6% | 0.7x |  |  | 0 |  |
+| SLS | 2026-12-02 00:40 | other | listed | 16.73 | +0.5% | +25.4% | 0.8x | 203.1M | 28.1% | 2 |  |
+| RBRK | 2026-12-02 00:40 | other | listed | 99.03 | -1.8% | -11.3% | 4.8x | 163.7M | 7.7% | 0 |  |
+| PLTR | 2026-12-02 00:40 | other | listed | 181.5 | +0.5% | +13.3% | 1.1x | 2.11B | 2.5% | 0 |  |
+| MSFT | 2026-12-02 00:40 | other | listed | 476.4 | +0.2% | -3.5% | 1.2x | 7.42B | 0.9% | 2 |  |
+| JEM | 2026-12-02 00:40 | other | listed | 14.37 | +2.4% | +482.2% | 848.9x | 0.1M | 0.9% | 5 |  |
+| IREN | 2026-12-02 00:40 | other | listed | 15.67 | -0.7% | +7.8% | 1.1x | 408.1M | 28.2% | 0 |  |
+| INTC | 2026-12-02 00:40 | other | listed | 61.51 | -1.6% | +4.8% | 0.7x | 4.87B | 3.5% | 0 |  |
+| AVGO | 2026-12-02 00:40 | other | listed | 339.4 | -0.7% | +9.0% | 0.8x | 4.72B | 1.2% | 1 |  |
 | MRVL | 2026-12-01 21:53 | other | listed | 149 | -3.0% | +6.2% | 1.4x | 873.9M | 3.7% | 0 |  |
 | CRDO | 2026-12-01 21:53 | other | listed | 108.1 | -7.6% | -4.4% | 1.8x | 170.9M | 5.2% | 0 |  |
 | CBRS | 2026-12-01 17:14 | other | listed | 123.4 | +24.0% | +20.4% | 0.8x | 152.3M | 16.1% | 0 |  |
@@ -29,12 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | NRSN | 2026-11-26 00:44 | low float runner | listed | 1.83 | +4.0% | +28.5% | 1883.0x | 1.2M | 2.5% | 0 |  |
 | SGOV | 2026-11-25 21:55 | other | listed | 100.7 | +0.0% | +0.1% | 1.1x |  |  |  |  |
 | BENF | 2026-11-25 00:43 | other | listed | 0.805 | -12.0% | +63.1% | 1818.5x | 3.9M | 6.6% | 0 |  |
-| DELL | 2026-11-24 21:15 | other | listed | 289.4 | -2.0% | -8.5% | 2.0x | 292.2M | 3.6% | 2 |  |
-| SOAR | 2026-11-24 00:45 | other | listed | 0.1985 | -0.6% | +16.7% | 66.2x | 38.4M | 6.7% | 0 |  |
-| NYT | 2026-11-24 00:45 | other | listed | 68.32 | +0.0% | -7.0% | 0.7x | 132.0M | 14.1% | 0 |  |
-| MSS | 2026-11-24 00:45 | low float runner | listed | 1.32 | +10.0% | +53.3% | 2.1x | 0.4M | 14.7% | 0 |  |
-| IVVD | 2026-11-24 00:45 | other | listed | 0.4911 | +1.2% | -9.8% | 16.6x | 221.7M | 16.3% | 0 |  |
-| HPE | 2026-11-24 00:45 | other | listed | 44.66 | -7.0% | +3.1% | 3.0x | 1.32B | 3.5% | 0 |  |
-| DJT | 2026-11-24 00:45 | other | listed | 3.96 | +1.9% | -4.8% | 0.6x | 161.3M | 12.2% | 1 |  |
-| SMCI | 2026-11-23 00:51 | other | listed | 22.16 | +2.4% | -19.4% | 1.1x | 560.0M | 13.4% | 0 |  |
-| NYT | 2026-11-22 00:48 | other | listed | 68.62 | +0.0% | -5.8% | 1.0x | 132.0M | 14.1% | 0 |  |
