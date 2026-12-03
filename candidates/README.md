@@ -1,16 +1,16 @@
 # Stage 1 candidates
 
-Updated 2026-12-03T00:53:30Z by run `47006101125`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-03T01:05:42Z by run `47007876392`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
 
 | Ticker | Flagged since (UTC) | Why | Mentions 24h | Baseline/day | Authors | Hype posts | Subreddits | Exchange | StockTwits | Example |
 |---|---|---|---|---|---|---|---|---|---|---|
-| ALAB | 2026-12-03 00:46 | mention spike | 10 | 0.86 | 5 | 0 | wallstreetbets 10 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19tistu81lheq/) |
+| ASML | 2026-12-03 00:53 | mention spike | 14 | 7.14 | 11 | 0 | wallstreetbets 14 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yb7nw2/comment/19tjbcurcf3s3/) |
+| CRM | 2026-12-03 00:53 | mention spike | 55 | 1.43 | 40 | 0 | wallstreetbets 55 | NYSE | #2 | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybaiv9/comment/19tjanm7dq3ya/) |
 | JEM | 2026-12-02 00:40 | mention spike | 10 | 1.57 | 8 | 0 | wallstreetbets 7, pennystocks 3 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1yaz9ny/) |
-| ASML | 2026-12-03 00:53 | mention spike | 14 | 7.0 | 11 | 0 | wallstreetbets 14 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yb7nw2/comment/19tjbcurcf3s3/) |
-| CRM | 2026-12-03 00:53 | mention spike | 55 | 1.43 | 40 | 0 | wallstreetbets 55 | NYSE | #1 | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybaiv9/comment/19tjanm7dq3ya/) |
+| ALAB | 2026-12-03 00:46 | mention spike | 9 | 1.0 | 4 | 0 | wallstreetbets 9 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19tistu81lheq/) |
 | CRDO | 2026-12-01 21:53 | mention spike | 13 | 8.43 | 6 | 0 | wallstreetbets 13 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19tiq93vqlt2d/) |
 | MRVL | 2026-12-01 21:53 | mention spike | 43 | 27.71 | 36 | 0 | wallstreetbets 42, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yazgrh/) |
 | SLS | 2026-12-02 00:40 | mention spike | 3 | 5.43 | 3 | 0 | wallstreetbets 2, pennystocks 1 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybaiv9/comment/19tj7q8zbwcqs/) |
@@ -20,9 +20,9 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | MSFT | 2026-12-02 00:40 | mention spike | 19 | 14.71 | 18 | 0 | wallstreetbets 19 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybaiv9/comment/19tj8tso5i1z6/) |
 | RBRK | 2026-12-02 00:40 | mention spike | 1 | 3.57 | 1 | 0 | wallstreetbets 1 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19tira5phymp1/) |
 | INTC | 2026-12-02 00:40 | mention spike | 6 | 9.14 | 5 | 0 | wallstreetbets 6 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19tisya2hfk2q/) |
-| AMZN | 2026-12-02 01:39 | mention spike | 28 | 16.86 | 20 | 0 | wallstreetbets 28 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybbdg6/comment/19tjdby0hzwjm/) |
-| PLTR | 2026-12-02 00:40 | mention spike | 7 | 5.29 | 6 | 0 | wallstreetbets 6, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1ybanqb/comment/19tjb1wd3tcyr/) |
+| AMZN | 2026-12-02 01:39 | mention spike | 28 | 17.0 | 20 | 0 | wallstreetbets 28 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybbdg6/comment/19tjdby0hzwjm/) |
+| PLTR | 2026-12-02 00:40 | mention spike | 6 | 5.43 | 5 | 0 | wallstreetbets 5, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1ybanqb/comment/19tjb1wd3tcyr/) |
 | USO | 2026-12-02 00:40 | mention spike | 5 | 3.0 | 4 | 0 | wallstreetbets 5 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19tit0kpu8hgg/) |
-| RDDT | 2026-12-02 00:46 | mention spike | 7 | 11.43 | 5 | 0 | wallstreetbets 7 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybd9bh/) |
+| RDDT | 2026-12-02 00:46 | mention spike | 6 | 11.57 | 5 | 0 | wallstreetbets 6 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybd9bh/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
