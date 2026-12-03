@@ -1,9 +1,18 @@
 # Stage 3 tracking
 
-Updated 2026-12-02T22:54:16Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
+Updated 2026-12-03T21:53:43Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Status | Sessions | Max high, 5 sessions | Drop from that peak, 10 after | Close after 5 | Close after 20 | 8-Ks by 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 00:53 | MPWR | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-03 00:53 | UI | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-03 00:53 | MRSH | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-03 00:53 | NET | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-03 00:53 | ASML | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-03 00:53 | CRM | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-03 00:46 | DLR | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-03 00:46 | TROW | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-03 00:46 | ALAB | candidate | other | active | 0 |  |  |  |  |  |
 | 2026-12-02 01:39 | IESC | control | other | active | 1 |  |  |  |  |  |
 | 2026-12-02 01:39 | ALGN | control | other | active | 1 |  |  |  |  |  |
 | 2026-12-02 01:39 | AMZN | candidate | other | active | 1 |  |  |  |  |  |
@@ -353,7 +362,7 @@ Updated 2026-12-02T22:54:16Z. Each candidate and control is followed for 20 trad
 | 2026-11-12 16:56 | CBRS | candidate | other | active | 14 | +19% | -33% | -7% |  | 1 |
 | 2026-11-12 16:04 | CVM | control | low_float_runner | active | 14 | +71% | -46% | +10% |  | 1 |
 | 2026-11-12 16:04 | NPT | control | low_float_runner | active | 14 | +10% |  | +10% |  | 0 |
-| 2026-11-12 16:04 | PLCE | candidate | other | active | 13 | +28% | -86% | -48% |  | 3 |
+| 2026-11-12 16:04 | PLCE | candidate | other | active | 14 | +28% | -86% | -48% |  | 3 |
 | 2026-11-12 14:43 | REPL | control | other | active | 14 | +3% | -16% | -8% |  | 0 |
 | 2026-11-12 14:43 | MUJ | control | other | active | 14 | +1% | -6% | -4% |  | 0 |
 | 2026-11-12 14:43 | LUNR | candidate | other | active | 14 | +5% | -45% | -28% |  | 0 |
@@ -381,7 +390,7 @@ Updated 2026-12-02T22:54:16Z. Each candidate and control is followed for 20 trad
 | 2026-11-11 12:32 | BR | control | other | active | 15 | +2% | -8% | -2% |  | 0 |
 | 2026-11-11 12:32 | PCAR | control | other | active | 15 | +4% | -7% | -0% |  | 0 |
 | 2026-11-11 12:32 | NBIS | candidate | other | active | 15 | +4% | -53% | -31% |  | 2 |
-| 2026-11-11 07:39 | MIAC | control | other | active | 14 | +0% | -0% | -0% |  | 0 |
+| 2026-11-11 07:39 | MIAC | control | other | active | 15 | +0% | -0% | -0% |  | 0 |
 | 2026-11-11 07:39 | FTRE | control | other | active | 15 | +1% | -15% | -8% |  | 0 |
 | 2026-11-11 07:39 | NVDL | candidate | other | active | 15 | +8% | -53% | -17% |  | 0 |
 | 2026-11-10 21:21 | FLYW | control | other | active | 15 | +1% | -8% | -5% |  | 0 |
