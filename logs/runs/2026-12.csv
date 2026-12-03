@@ -3347,3 +3347,12 @@ run_id,run_started_at_utc,stream,mode,after_utc,fetched,new,pages,complete,curso
 47179663362,2026-12-03T18:57:51Z,wallstreetbets/posts,fallback,2026-12-03T18:52:56Z,0,0,0,0,2026-11-17T17:35:26Z,,,HTTP 404 for Reddit RSS posts r/wallstreetbets
 47179663362,2026-12-03T18:57:51Z,smallstreetbets/posts,fallback,2026-12-03T18:23:35Z,0,0,0,0,2026-11-17T16:27:47Z,,,HTTP 404 for Reddit RSS posts r/smallstreetbets
 47179663362,2026-12-03T18:57:51Z,pennystocks/posts,fallback,2026-12-03T18:15:33Z,0,0,0,0,2026-11-17T17:36:37Z,,,HTTP 404 for Reddit RSS posts r/pennystocks
+47182122251,2026-12-03T19:11:15Z,pennystocks/posts,live,2026-12-03T15:15:33Z,6,0,1,1,2026-12-03T18:15:33Z,12.5,,
+47182122251,2026-12-03T19:11:15Z,smallstreetbets/posts,live,2026-12-03T15:23:35Z,15,2,1,1,2026-12-03T19:10:02Z,13.0,106.1,
+47182122251,2026-12-03T19:11:15Z,wallstreetbets/posts,live,2026-12-03T15:52:56Z,53,5,1,1,2026-12-03T19:09:27Z,18.0,454.7,
+47182122251,2026-12-03T19:11:15Z,pennystocks/comments,live,2026-12-03T17:39:44Z,1,0,1,1,2026-12-03T18:09:44Z,572.0,,
+47182122251,2026-12-03T19:11:15Z,smallstreetbets/comments,live,2026-12-03T18:00:45Z,9,0,1,1,2026-12-03T18:30:45Z,601.0,,
+47182122251,2026-12-03T19:11:15Z,wallstreetbets/comments,live,2026-12-03T18:09:06Z,17,5,1,1,2026-12-03T19:03:02Z,1085.0,1560.9,
+47182122251,2026-12-03T19:11:15Z,wallstreetbets/comments,feed,2026-11-25T19:11:15Z,0,0,0,0,2026-11-17T17:47:31Z,,,HTTP 404 for Reddit RSS comments r/wallstreetbets
+47182122251,2026-12-03T19:11:15Z,smallstreetbets/comments,feed,2026-11-25T19:11:15Z,0,0,0,0,2026-11-17T17:48:25Z,,,HTTP 404 for Reddit RSS comments r/smallstreetbets
+47182122251,2026-12-03T19:11:15Z,pennystocks/comments,feed,2026-11-25T19:11:15Z,0,0,0,0,2026-11-17T17:48:47Z,,,HTTP 404 for Reddit RSS comments r/pennystocks
