@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-03T06:24:04Z by run `47049093354`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-03T06:37:07Z by run `47050788712`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -14,7 +14,7 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | CRDO | 2026-12-01 21:53 | mention spike | 12 | 8.57 | 6 | 0 | wallstreetbets 12 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19tiq93vqlt2d/) |
 | MRVL | 2026-12-01 21:53 | mention spike | 36 | 28.71 | 30 | 0 | wallstreetbets 34, smallstreetbets 2 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yazgrh/) |
 | SLS | 2026-12-02 00:40 | mention spike | 1 | 5.29 | 1 | 0 | wallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybaiv9/comment/19tj7q8zbwcqs/) |
-| IREN | 2026-12-02 00:40 | mention spike | 15 | 13.14 | 8 | 0 | wallstreetbets 14, pennystocks 1 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yazgrh/) |
+| IREN | 2026-12-02 00:40 | mention spike | 15 | 12.71 | 8 | 0 | wallstreetbets 14, pennystocks 1 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yazgrh/) |
 | CBRS | 2026-12-01 17:14 | mention spike | 4 | 6.86 | 4 | 1 | wallstreetbets 4 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yb5mn0/) |
 | AVGO | 2026-12-02 00:40 | mention spike | 4 | 6.0 | 4 | 0 | wallstreetbets 4 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybdou9/comment/19tjjmy50ufsw/) |
 | MSFT | 2026-12-02 00:40 | mention spike | 14 | 15.29 | 14 | 0 | wallstreetbets 14 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybaiv9/comment/19tj8tso5i1z6/) |
