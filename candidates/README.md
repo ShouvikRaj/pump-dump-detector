@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-03T04:35:06Z by run `47036029848`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-03T04:48:07Z by run `47037643575`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -20,8 +20,7 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | MSFT | 2026-12-02 00:40 | mention spike | 15 | 15.14 | 15 | 0 | wallstreetbets 15 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybaiv9/comment/19tj8tso5i1z6/) |
 | RBRK | 2026-12-02 00:40 | mention spike | 1 | 3.57 | 1 | 0 | wallstreetbets 1 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19tira5phymp1/) |
 | INTC | 2026-12-02 00:40 | mention spike | 5 | 8.86 | 4 | 0 | wallstreetbets 4, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1ybanqb/comment/19tjhevu1qsx0/) |
-| AMZN | 2026-12-02 01:39 | mention spike | 26 | 16.43 | 19 | 0 | wallstreetbets 26 | Nasdaq | #12 | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybbdg6/comment/19tjdby0hzwjm/) |
+| AMZN | 2026-12-02 01:39 | mention spike | 26 | 16.43 | 19 | 0 | wallstreetbets 26 | Nasdaq | #11 | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybbdg6/comment/19tjdby0hzwjm/) |
 | PLTR | 2026-12-02 00:40 | mention spike | 5 | 5.43 | 4 | 0 | wallstreetbets 4, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1ybanqb/comment/19tjb1wd3tcyr/) |
-| USO | 2026-12-02 00:40 | mention spike | 5 | 3.0 | 4 | 0 | wallstreetbets 5 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19tit0kpu8hgg/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
