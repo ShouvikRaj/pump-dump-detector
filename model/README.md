@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-02T21:24:56Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-03T00:21:45Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-11-30)
 
@@ -49,7 +49,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-11-26 00:44 | NRSN | low float runner | **76%** | **3.1%** | 100% / 17% / 0% / 17% | Chatter focuses on Phase 2b ALS trial data and aggressive price targets. |
 | 2026-11-26 00:44 | SOXL | other | 2.3% | 0.1% | 100% / 0% / 0% / 0% | Users discuss SOXL's severe drawdown, express regret over buying, and joke about its volatility. |
 | 2026-11-26 00:44 | SOXS | other | 12% | **2.7%** | 100% / 0% / 0% / 0% | Users discuss hedging strategies, price movements, and trading tactics for the SOXS ETF. |
-| 2026-11-25 21:55 | SGOV | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss SGOV as a safe haven or cash parking spot amidst market losses, contrasting it with riskier assets. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
@@ -59,27 +58,27 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 169 | 13 | 7.7% | 17 | 53% | 69% | 0.60 | 6.9x | 0.69 | 0.89 |
+| all candidates | 172 | 13 | 7.6% | 18 | 50% | 69% | 0.58 | 6.6x | 0.68 | 0.89 |
 | low float runner | 5 | 2 | 40% | 4 | 50% | 100% | 0.67 | 1.2x | 1.00 | 1.00 |
-| other | 164 | 11 | 6.7% | 13 | 54% | 64% | 0.58 | 8.0x | 0.61 | 0.88 |
+| other | 167 | 11 | 6.6% | 14 | 50% | 64% | 0.56 | 7.6x | 0.60 | 0.87 |
 | pump types together | 5 | 2 | 40% | 4 | 50% | 100% | 0.67 | 1.2x | 1.00 | 1.00 |
 | weeks of 2026-11-02 to 2026-11-02 | 87 | 4 | 4.6% | 6 | 50% | 75% | 0.60 | 10.9x | 0.64 | 0.78 |
 | weeks of 2026-11-09 to 2026-11-09 | 61 | 7 | 11% | 7 | 71% | 71% | 0.71 | 6.2x | 0.80 | 0.95 |
-| weeks of 2026-11-16 to 2026-11-16 | 21 | 2 | 9.5% | 4 | 25% | 50% | 0.33 | 2.6x | 0.67 | 0.89 |
+| weeks of 2026-11-16 to 2026-11-16 | 24 | 2 | 8.3% | 5 | 20% | 50% | 0.29 | 2.4x | 0.64 | 0.89 |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
-| all groups | 0.69 | 53% | 69% | 0.60 |
-| market only | 0.66 | 53% | 77% | 0.62 |
+| all groups | 0.68 | 50% | 69% | 0.58 |
+| market only | 0.65 | 50% | 77% | 0.61 |
 | social only | 0.35 | 50% | 46% | 0.48 |
 
 | Robustness check | Result | Detail |
 |---|---|---|
-| beats the base rate | pass | precision 53% vs base rate 7.7%; AP 0.69 |
+| beats the base rate | pass | precision 50% vs base rate 7.6%; AP 0.68 |
 | separate periods | not enough data | needs 3 positives in each of three blocks of weeks |
 | per pump type | not enough data | needs 5 positives in a pump type |
-| beats the control group | pass | flagged 50% vs their controls 3.1% |
-| survives slippage | pass | flagged mean 10-session return -39.6% vs unflagged -6.8% (needs -3% or lower) |
+| beats the control group | pass | flagged 47% vs their controls 2.9% |
+| survives slippage | pass | flagged mean 10-session return -37.1% vs unflagged -6.7% (needs -3% or lower) |
 
 Verdict: **not robust yet** (some checks need more labels).
 
