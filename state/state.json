@@ -12,22 +12,11 @@
         "mention_spike"
       ]
     },
-    "AMZN": {
-      "episode_id": "AMZN-20261202T013904Z",
-      "first_flagged_at": 1796175544.8151164,
-      "last_flagged_at": 1796209805.2885008,
-      "n_flags": 15,
-      "peak_mentions": 31,
-      "peak_z": 2.383,
-      "reasons_seen": [
-        "mention_spike"
-      ]
-    },
     "ASML": {
       "episode_id": "ASML-20261203T005330Z",
       "first_flagged_at": 1796259210.0263288,
-      "last_flagged_at": 1796295786.7004623,
-      "n_flags": 47,
+      "last_flagged_at": 1796296445.0864365,
+      "n_flags": 48,
       "peak_mentions": 15,
       "peak_z": 3.198,
       "reasons_seen": [
@@ -70,8 +59,8 @@
     "CRM": {
       "episode_id": "CRM-20261203T005330Z",
       "first_flagged_at": 1796259210.0263288,
-      "last_flagged_at": 1796295786.7004623,
-      "n_flags": 47,
+      "last_flagged_at": 1796296445.0864365,
+      "n_flags": 48,
       "peak_mentions": 55,
       "peak_z": 32.396,
       "reasons_seen": [
@@ -157,10 +146,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1796295786.7301931,
-    "new_docs": 0,
-    "run_id": "47091334098",
-    "started_at": 1796295514.385646
+    "finished_at": 1796296445.108567,
+    "new_docs": 18,
+    "run_id": "47093512334",
+    "started_at": 1796296314.9955454
   },
   "late_done_for": "2026-12-01",
   "live_since": 1791153669.8332794,
@@ -168,11 +157,11 @@
     "pennystocks/comments": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796284050,
+      "cursor": 1796295607,
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796285953.695022,
+      "last_complete_at": 1796296325.6188035,
       "last_error": "Arctic Shift's archive stalled at 2026-12-03T09:26:46Z",
       "last_error_at": 1796295522.9299407
     },
@@ -183,7 +172,7 @@
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796285949.9436636,
+      "last_complete_at": 1796296318.9182286,
       "last_error": "Arctic Shift's archive stalled at 2026-12-03T09:26:46Z",
       "last_error_at": 1796295519.4555533
     },
@@ -194,7 +183,7 @@
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796285955.8458483,
+      "last_complete_at": 1796296327.128972,
       "last_error": "Arctic Shift's archive stalled at 2026-12-03T09:26:46Z",
       "last_error_at": 1796295524.3088815
     },
@@ -205,29 +194,29 @@
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796285951.13538,
+      "last_complete_at": 1796296323.0806744,
       "last_error": "Arctic Shift's archive stalled at 2026-12-03T09:26:46Z",
       "last_error_at": 1796295520.7313378
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796290006,
+      "cursor": 1796295669,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796285956.9067652,
+      "last_complete_at": 1796296328.3912573,
       "last_error": "Arctic Shift's archive stalled at 2026-12-03T09:26:46Z",
       "last_error_at": 1796295528.0453885
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796294444,
+      "cursor": 1796296273,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796285952.5998826,
+      "last_complete_at": 1796296324.390028,
       "last_error": "Arctic Shift's archive stalled at 2026-12-03T09:26:46Z",
       "last_error_at": 1796295521.7049387
     }
