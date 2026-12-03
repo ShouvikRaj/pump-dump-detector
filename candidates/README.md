@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-03T10:37:07Z by run `47086945584`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-03T10:50:05Z by run `47089153615`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -20,6 +20,6 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | MSFT | 2026-12-02 00:40 | mention spike | 13 | 15.29 | 13 | 0 | wallstreetbets 13 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybaiv9/comment/19tj8tso5i1z6/) |
 | RBRK | 2026-12-02 00:40 | mention spike | 1 | 3.57 | 1 | 0 | wallstreetbets 1 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19tira5phymp1/) |
 | INTC | 2026-12-02 00:40 | mention spike | 5 | 8.43 | 4 | 0 | wallstreetbets 4, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1ybanqb/comment/19tjhevu1qsx0/) |
-| AMZN | 2026-12-02 01:39 | mention spike | 22 | 16.71 | 16 | 0 | wallstreetbets 22 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybbdg6/comment/19tjdby0hzwjm/) |
+| AMZN | 2026-12-02 01:39 | mention spike | 22 | 16.57 | 16 | 0 | wallstreetbets 22 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybbdg6/comment/19tjdby0hzwjm/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
