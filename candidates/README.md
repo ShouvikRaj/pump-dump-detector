@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-03T07:31:06Z by run `47057810725`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-03T07:44:07Z by run `47059632337`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -11,7 +11,7 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | CRM | 2026-12-03 00:53 | mention spike | 54 | 1.57 | 39 | 0 | wallstreetbets 54 | NYSE | #4 | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybaiv9/comment/19tjanm7dq3ya/) |
 | JEM | 2026-12-02 00:40 | mention spike | 7 | 2.0 | 7 | 0 | wallstreetbets 4, pennystocks 3 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1yaz9ny/) |
 | ALAB | 2026-12-03 00:46 | mention spike | 9 | 0.86 | 4 | 0 | wallstreetbets 9 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19tistu81lheq/) |
-| CRDO | 2026-12-01 21:53 | mention spike | 11 | 8.71 | 5 | 0 | wallstreetbets 11 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19tiq93vqlt2d/) |
+| CRDO | 2026-12-01 21:53 | mention spike | 10 | 8.86 | 5 | 0 | wallstreetbets 10 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yavrja/comment/19tiq93vqlt2d/) |
 | MRVL | 2026-12-01 21:53 | mention spike | 35 | 28.86 | 29 | 0 | wallstreetbets 34, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yazgrh/) |
 | SLS | 2026-12-02 00:40 | mention spike | 1 | 5.29 | 1 | 0 | wallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ybaiv9/comment/19tj7q8zbwcqs/) |
 | IREN | 2026-12-02 00:40 | mention spike | 15 | 12.0 | 8 | 0 | wallstreetbets 14, pennystocks 1 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yazgrh/) |
