@@ -1,13 +1,15 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-03T00:46:37Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-03T00:53:56Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-550 candidates and 1089 controls so far. Archetypes: other 526, low_float_runner 18, unknown 5, otc_penny 1.
+552 candidates and 1093 controls so far. Archetypes: other 528, low_float_runner 18, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| CRM | 2026-12-03 00:53 | other | listed | 172.2 | -10.5% | -0.5% | 2.0x | 797.6M | 2.8% | 0 |  |
+| ASML | 2026-12-03 00:53 | other | listed | 1,304 | -0.6% | -1.8% | 0.7x | 21.28B | 0.0% | 0 |  |
 | ALAB | 2026-12-03 00:46 | other | listed | 205.7 | -0.9% | +8.5% | 1.7x | 157.3M | 5.7% | 0 |  |
 | AMZN | 2026-12-02 01:39 | other | listed | 263.1 | +1.7% | +4.8% | 0.9x |  |  | 2 | yahoo summary: crumb HTTP 429: Too Many Requests |
 | RDDT | 2026-12-02 00:46 | other | listed | 97.43 | -1.4% | +11.3% | 0.5x | 141.4M | 15.2% | 0 |  |
@@ -36,5 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | VTI | 2026-11-26 00:54 | other | listed | 355.2 | +0.6% | -1.7% | 1.3x |  |  |  |  |
 | META | 2026-11-26 00:54 | other | listed | 612.5 | +0.4% | -1.1% | 1.0x | 2.21B | 2.7% | 9 |  |
 | AAPL | 2026-11-26 00:54 | other | listed | 355.3 | -0.1% | +0.9% | 1.0x | 14.51B | 1.0% | 2 |  |
-| SOXS | 2026-11-26 00:44 | other | listed | 59.32 | -4.5% | +6.4% | 1.4x |  |  |  |  |
-| SOXL | 2026-11-26 00:44 | other | listed | 33.45 | +4.5% | -35.0% | 2.0x |  |  |  |  |
