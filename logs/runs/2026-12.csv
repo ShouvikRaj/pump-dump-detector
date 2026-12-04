@@ -3606,3 +3606,19 @@ run_id,run_started_at_utc,stream,mode,after_utc,fetched,new,pages,complete,curso
 47234940690,2026-12-04T00:17:16Z,smallstreetbets/comments,feed,2026-11-26T00:17:16Z,0,0,0,0,2026-11-17T17:48:25Z,,,HTTP 404 for Reddit RSS comments r/smallstreetbets
 47234940690,2026-12-04T00:17:16Z,pennystocks/comments,feed,2026-11-26T00:17:16Z,0,0,0,0,2026-11-17T17:48:47Z,,,HTTP 404 for Reddit RSS comments r/pennystocks
 47234940690,2026-12-04T00:17:16Z,wallstreetbets/comments,late,2026-12-02T05:06:23Z,9873,95,100,0,,,125532.2,
+47236710122,2026-12-04T00:30:43Z,pennystocks/posts,live,2026-12-03T19:50:06Z,6,0,1,1,2026-12-03T22:50:06Z,14.5,,
+47236710122,2026-12-04T00:30:43Z,smallstreetbets/posts,live,2026-12-03T20:35:42Z,7,0,1,1,2026-12-03T23:35:42Z,18.0,,
+47236710122,2026-12-04T00:30:43Z,wallstreetbets/posts,live,2026-12-03T21:12:04Z,41,4,1,1,2026-12-04T00:28:57Z,14.0,192.9,
+47236710122,2026-12-04T00:30:43Z,pennystocks/comments,live,2026-12-03T23:04:31Z,2,0,1,1,2026-12-03T23:34:31Z,2569.5,,
+47236710122,2026-12-04T00:30:43Z,smallstreetbets/comments,live,2026-12-03T23:20:16Z,2,0,1,1,2026-12-03T23:50:16Z,398.5,,
+47236710122,2026-12-04T00:30:43Z,wallstreetbets/comments,live,2026-12-03T23:33:04Z,25,1,1,1,2026-12-04T00:26:36Z,72.0,258.6,
+47236710122,2026-12-04T00:30:43Z,wallstreetbets/comments,feed,2026-11-26T00:30:43Z,0,0,0,0,2026-11-17T17:47:31Z,,,HTTP 404 for Reddit RSS comments r/wallstreetbets
+47236710122,2026-12-04T00:30:43Z,smallstreetbets/comments,feed,2026-11-26T00:30:43Z,0,0,0,0,2026-11-17T17:48:25Z,,,HTTP 404 for Reddit RSS comments r/smallstreetbets
+47236710122,2026-12-04T00:30:43Z,pennystocks/comments,feed,2026-11-26T00:30:43Z,0,0,0,0,2026-11-17T17:48:47Z,,,HTTP 404 for Reddit RSS comments r/pennystocks
+47236710122,2026-12-04T00:30:43Z,pennystocks/posts,reconcile,2026-12-02T23:59:59Z,23,0,1,1,,,,
+47236710122,2026-12-04T00:30:43Z,smallstreetbets/posts,reconcile,2026-12-02T23:59:59Z,55,0,1,1,,,,
+47236710122,2026-12-04T00:30:43Z,wallstreetbets/posts,reconcile,2026-12-02T23:59:59Z,243,0,3,1,,,,
+47236710122,2026-12-04T00:30:43Z,pennystocks/comments,reconcile,2026-12-02T23:59:59Z,242,163,3,1,,,35637.4,
+47236710122,2026-12-04T00:30:43Z,smallstreetbets/comments,reconcile,2026-12-02T23:59:59Z,501,314,6,1,,,32487.9,
+47236710122,2026-12-04T00:30:43Z,wallstreetbets/comments,reconcile,2026-12-02T23:59:59Z,13080,10653,133,1,,,61204.5,
+47236710122,2026-12-04T00:30:43Z,wallstreetbets/comments,late,2026-12-02T16:21:16Z,9288,4638,94,0,,,104434.3,"HTTP 422 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
