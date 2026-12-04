@@ -1,13 +1,14 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-04T00:41:45Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-04T20:23:36Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-556 candidates and 1101 controls so far. Archetypes: other 532, low_float_runner 18, unknown 5, otc_penny 1.
+557 candidates and 1103 controls so far. Archetypes: other 533, low_float_runner 18, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| ORCL | 2026-12-04 20:23 | other | listed | 97.39 | -9.6% | +3.7% | 0.8x | 1.89B | 2.8% | 5 |  |
 | MSTR | 2026-12-04 00:41 | other | listed | 72.1 | +1.6% | -11.3% | 4.1x | 401.8M | 6.8% | 5 |  |
 | LAES | 2026-12-04 00:41 | other | listed | 3.5 | -0.9% | +229.9% | 9.9x | 215.0M | 4.5% | 0 |  |
 | IONQ | 2026-12-04 00:41 | other | listed | 34.36 | -0.8% | +47.2% | 3.3x | 429.5M | 12.3% | 3 |  |
@@ -37,4 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | GOOGL | 2026-12-01 00:44 | other | listed | 294.5 | -0.2% | +11.3% | 1.7x | 10.95B | 0.7% | 4 |  |
 | GOOG | 2026-12-01 00:44 | other | listed | 291.1 | -0.2% | +10.5% | 1.7x | 10.95B | 0.5% | 4 |  |
 | LAES | 2026-11-30 18:54 | other | listed | 1.731 | +26.4% | +22.3% | 3.1x | 215.0M | 4.5% | 0 |  |
-| TSLA | 2026-11-30 15:22 | other | listed | 407.3 | +1.8% | +6.8% | 0.7x | 2.82B | 2.3% | 0 |  |
