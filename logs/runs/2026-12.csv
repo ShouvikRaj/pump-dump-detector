@@ -3660,3 +3660,16 @@ run_id,run_started_at_utc,stream,mode,after_utc,fetched,new,pages,complete,curso
 47241464031,2026-12-04T01:14:11Z,smallstreetbets/posts,fallback,2026-12-03T23:35:42Z,0,0,0,0,2026-11-17T16:27:47Z,,,HTTP 404 for Reddit RSS posts r/smallstreetbets
 47241464031,2026-12-04T01:14:11Z,pennystocks/posts,fallback,2026-12-03T22:50:06Z,0,0,0,0,2026-11-17T17:36:37Z,,,HTTP 404 for Reddit RSS posts r/pennystocks
 47241464031,2026-12-04T01:14:11Z,wallstreetbets/comments,late,2026-12-02T23:22:17Z,0,0,0,0,,,,"HTTP 422 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
+47243611993,2026-12-04T01:27:54Z,pennystocks/posts,live,2026-12-03T19:50:06Z,6,0,1,1,2026-12-03T22:50:06Z,14.5,,
+47243611993,2026-12-04T01:27:54Z,smallstreetbets/posts,live,2026-12-03T20:35:42Z,7,0,1,1,2026-12-03T23:35:42Z,18.0,,
+47243611993,2026-12-04T01:27:54Z,wallstreetbets/posts,live,2026-12-03T21:54:57Z,42,3,1,1,2026-12-04T01:21:23Z,13.5,578.5,
+47243611993,2026-12-04T01:27:54Z,pennystocks/comments,live,2026-12-03T23:04:31Z,2,0,1,1,2026-12-03T23:34:31Z,2569.5,,
+47243611993,2026-12-04T01:27:54Z,smallstreetbets/comments,live,2026-12-03T23:20:16Z,47,43,1,1,2026-12-04T01:24:14Z,3665.0,3851.1,
+47243611993,2026-12-04T01:27:54Z,wallstreetbets/comments,live,2026-12-04T00:06:28Z,19,0,1,1,2026-12-04T00:36:28Z,924.0,,
+47243611993,2026-12-04T01:27:54Z,wallstreetbets/comments,fallback,2026-11-26T01:27:54Z,0,0,0,0,2026-11-17T17:47:31Z,,,HTTP 404 for Reddit RSS comments r/wallstreetbets
+47243611993,2026-12-04T01:27:54Z,smallstreetbets/comments,fallback,2026-11-26T01:27:54Z,0,0,0,0,2026-11-17T17:48:25Z,,,HTTP 404 for Reddit RSS comments r/smallstreetbets
+47243611993,2026-12-04T01:27:54Z,pennystocks/comments,fallback,2026-11-26T01:27:54Z,0,0,0,0,2026-11-17T17:48:47Z,,,HTTP 404 for Reddit RSS comments r/pennystocks
+47243611993,2026-12-04T01:27:54Z,wallstreetbets/posts,fallback,2026-12-04T01:21:23Z,0,0,0,0,2026-11-17T17:35:26Z,,,HTTP 404 for Reddit RSS posts r/wallstreetbets
+47243611993,2026-12-04T01:27:54Z,smallstreetbets/posts,fallback,2026-12-03T23:35:42Z,0,0,0,0,2026-11-17T16:27:47Z,,,HTTP 404 for Reddit RSS posts r/smallstreetbets
+47243611993,2026-12-04T01:27:54Z,pennystocks/posts,fallback,2026-12-03T22:50:06Z,0,0,0,0,2026-11-17T17:36:37Z,,,HTTP 404 for Reddit RSS posts r/pennystocks
+47243611993,2026-12-04T01:27:54Z,wallstreetbets/comments,late,2026-12-02T23:22:17Z,0,0,0,0,,,,"HTTP 422 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
