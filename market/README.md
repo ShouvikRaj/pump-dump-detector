@@ -1,13 +1,17 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-03T00:53:56Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-04T00:41:45Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-552 candidates and 1093 controls so far. Archetypes: other 528, low_float_runner 18, unknown 5, otc_penny 1.
+556 candidates and 1101 controls so far. Archetypes: other 532, low_float_runner 18, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| MSTR | 2026-12-04 00:41 | other | listed | 72.1 | +1.6% | -11.3% | 4.1x | 401.8M | 6.8% | 5 |  |
+| LAES | 2026-12-04 00:41 | other | listed | 3.5 | -0.9% | +229.9% | 9.9x | 215.0M | 4.5% | 0 |  |
+| IONQ | 2026-12-04 00:41 | other | listed | 34.36 | -0.8% | +47.2% | 3.3x | 429.5M | 12.3% | 3 |  |
+| ECC | 2026-12-04 00:41 | other | listed | 2.74 | +0.0% | +8.7% | 0.4x |  |  | 0 |  |
 | CRM | 2026-12-03 00:53 | other | listed | 172.2 | -10.5% | -0.5% | 2.0x | 797.6M | 2.8% | 0 |  |
 | ASML | 2026-12-03 00:53 | other | listed | 1,304 | -0.6% | -1.8% | 0.7x | 21.28B | 0.0% | 0 |  |
 | ALAB | 2026-12-03 00:46 | other | listed | 205.7 | -0.9% | +8.5% | 1.7x | 157.3M | 5.7% | 0 |  |
@@ -34,7 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | GOOG | 2026-12-01 00:44 | other | listed | 291.1 | -0.2% | +10.5% | 1.7x | 10.95B | 0.5% | 4 |  |
 | LAES | 2026-11-30 18:54 | other | listed | 1.731 | +26.4% | +22.3% | 3.1x | 215.0M | 4.5% | 0 |  |
 | TSLA | 2026-11-30 15:22 | other | listed | 407.3 | +1.8% | +6.8% | 0.7x | 2.82B | 2.3% | 0 |  |
-| SAP | 2026-11-28 00:38 | other | listed | 213.7 | +0.0% | +5.1% | 0.5x | 15.33B | 0.0% | 0 |  |
-| VTI | 2026-11-26 00:54 | other | listed | 355.2 | +0.6% | -1.7% | 1.3x |  |  |  |  |
-| META | 2026-11-26 00:54 | other | listed | 612.5 | +0.4% | -1.1% | 1.0x | 2.21B | 2.7% | 9 |  |
-| AAPL | 2026-11-26 00:54 | other | listed | 355.3 | -0.1% | +0.9% | 1.0x | 14.51B | 1.0% | 2 |  |
