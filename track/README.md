@@ -1,544 +1,547 @@
 # Stage 3 tracking
 
-Updated 2026-12-04T11:21:31Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
+Updated 2026-12-04T22:49:06Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Status | Sessions | Max high, 5 sessions | Drop from that peak, 10 after | Close after 5 | Close after 20 | 8-Ks by 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-04 00:41 | VTEX | control | other | active | 0 |  |  |  |  |  |
-| 2026-12-04 00:41 | SGML | control | other | active | 0 |  |  |  |  |  |
-| 2026-12-04 00:41 | EXEL | control | other | active | 0 |  |  |  |  |  |
-| 2026-12-04 00:41 | BEN | control | other | active | 0 |  |  |  |  |  |
-| 2026-12-04 00:41 | PONY | control | other | active | 0 |  |  |  |  |  |
-| 2026-12-04 00:41 | WB | control | other | active | 0 |  |  |  |  |  |
-| 2026-12-04 00:41 | VYLR | control | other | active | 0 |  |  |  |  |  |
-| 2026-12-04 00:41 | ROIV | control | other | active | 0 |  |  |  |  |  |
-| 2026-12-04 00:41 | ECC | candidate | other | active | 0 |  |  |  |  |  |
-| 2026-12-04 00:41 | IONQ | candidate | other | active | 0 |  |  |  |  |  |
-| 2026-12-04 00:41 | LAES | candidate | other | active | 0 |  |  |  |  |  |
-| 2026-12-04 00:41 | MSTR | candidate | other | active | 0 |  |  |  |  |  |
-| 2026-12-03 00:53 | MPWR | control | other | active | 1 |  |  |  |  |  |
-| 2026-12-03 00:53 | UI | control | other | active | 1 |  |  |  |  |  |
-| 2026-12-03 00:53 | MRSH | control | other | active | 1 |  |  |  |  |  |
-| 2026-12-03 00:53 | NET | control | other | active | 1 |  |  |  |  |  |
-| 2026-12-03 00:53 | ASML | candidate | other | active | 1 |  |  |  |  |  |
-| 2026-12-03 00:53 | CRM | candidate | other | active | 1 |  |  |  |  |  |
-| 2026-12-03 00:46 | DLR | control | other | active | 1 |  |  |  |  |  |
-| 2026-12-03 00:46 | TROW | control | other | active | 1 |  |  |  |  |  |
-| 2026-12-03 00:46 | ALAB | candidate | other | active | 1 |  |  |  |  |  |
-| 2026-12-02 01:39 | IESC | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 01:39 | ALGN | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 01:39 | AMZN | candidate | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:46 | RVTY | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:46 | TSN | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:46 | RDDT | candidate | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | POOL | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | APD | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | LOAR | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | WIX | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | NCLH | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | FHN | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | SOHU | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | RPT | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | PRAX | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | CI | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | MRK | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | PG | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | CHKP | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | AKAM | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | HOMB | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | FSLY | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | CASH | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | DAC | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | AVGO | candidate | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | INTC | candidate | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | IREN | candidate | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | JEM | candidate | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | MSFT | candidate | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | PLTR | candidate | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | RBRK | candidate | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | SLS | candidate | other | active | 2 |  |  |  |  |  |
-| 2026-12-02 00:40 | USO | candidate | other | active | 2 |  |  |  |  |  |
-| 2026-12-01 21:53 | LNT | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-01 21:53 | L | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-01 21:53 | CI | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-01 21:53 | BNS | control | other | active | 2 |  |  |  |  |  |
-| 2026-12-01 21:53 | CRDO | candidate | other | active | 2 |  |  |  |  |  |
-| 2026-12-01 21:53 | MRVL | candidate | other | active | 2 |  |  |  |  |  |
-| 2026-12-01 17:14 | SN | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 17:14 | ODFL | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 17:14 | CBRS | candidate | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 13:41 | GRMN | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 13:41 | KEYS | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 13:41 | BE | candidate | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | MKTX | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | CMI | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | FSV | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | SBAC | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | VLTO | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | GFI | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | RVTY | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | DG | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | MA | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | WELL | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | TJX | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | MTB | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | GOOG | candidate | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | GOOGL | candidate | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | HOOD | candidate | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | MSTR | candidate | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | PANW | candidate | other | active | 3 |  |  |  |  |  |
-| 2026-12-01 00:44 | SPCX | candidate | other | active | 3 |  |  |  |  |  |
-| 2026-11-30 18:54 | CERS | control | other | active | 4 |  |  |  |  |  |
-| 2026-11-30 18:54 | DSX | control | other | active | 4 |  |  |  |  |  |
-| 2026-11-30 18:54 | LAES | candidate | other | active | 4 |  |  |  |  |  |
-| 2026-11-30 15:22 | NOC | control | other | active | 4 |  |  |  |  |  |
-| 2026-11-30 15:22 | ALX | control | other | active | 4 |  |  |  |  |  |
-| 2026-11-30 15:22 | TSLA | candidate | other | active | 4 |  |  |  |  |  |
-| 2026-11-28 00:38 | ISRG | control | other | active | 4 |  |  |  |  |  |
-| 2026-11-28 00:38 | SYK | control | other | active | 4 |  |  |  |  |  |
-| 2026-11-28 00:38 | SAP | candidate | other | active | 4 |  |  |  |  |  |
-| 2026-11-26 00:54 | MMM | control | other | active | 5 | +2% |  | +1% |  |  |
-| 2026-11-26 00:54 | HON | control | other | active | 5 | +6% |  | +5% |  |  |
-| 2026-11-26 00:54 | MEDP | control | other | active | 5 | +5% |  | +3% |  |  |
-| 2026-11-26 00:54 | WWD | control | other | active | 5 | +9% |  | +8% |  |  |
-| 2026-11-26 00:54 | WAB | control | other | active | 5 | +6% |  | +5% |  |  |
-| 2026-11-26 00:54 | STLD | control | other | active | 5 | +6% |  | +4% |  |  |
-| 2026-11-26 00:54 | AAPL | candidate | other | active | 5 | +1% |  | -2% |  |  |
-| 2026-11-26 00:54 | META | candidate | other | active | 5 | +7% |  | +2% |  |  |
-| 2026-11-26 00:54 | VTI | candidate | other | active | 5 | +3% |  | +3% |  |  |
-| 2026-11-26 00:44 | REVB | control | low_float_runner | active | 5 | +5% |  | -7% |  |  |
-| 2026-11-26 00:44 | INTS | control | low_float_runner | active | 5 | +9% |  | -1% |  |  |
-| 2026-11-26 00:44 | SEPN | control | other | active | 5 | +17% |  | +13% |  |  |
-| 2026-11-26 00:44 | OCFC | control | other | active | 5 | +1% |  | -5% |  |  |
-| 2026-11-26 00:44 | EXE | control | other | active | 5 | +2% |  | -1% |  |  |
-| 2026-11-26 00:44 | PACS | control | other | active | 5 | +4% |  | +4% |  |  |
-| 2026-11-26 00:44 | NRSN | candidate | low_float_runner | active | 5 | +12% |  | -42% |  |  |
-| 2026-11-26 00:44 | SOXL | candidate | other | active | 5 | +46% |  | +42% |  |  |
-| 2026-11-26 00:44 | SOXS | candidate | other | active | 5 | +5% |  | -35% |  |  |
-| 2026-11-25 21:55 | ATRC | control | other | active | 5 | -3% |  | -8% |  |  |
-| 2026-11-25 21:55 | BILL | control | other | active | 5 | +1% |  | +1% |  |  |
-| 2026-11-25 21:55 | SGOV | candidate | other | active | 5 | +0% |  | -0% |  |  |
-| 2026-11-25 00:43 | BMR | control | other | active | 6 | +39% |  | +35% |  |  |
-| 2026-11-25 00:43 | OBAI | control | other | active | 6 | +0% |  | -34% |  |  |
-| 2026-11-25 00:43 | BENF | candidate | other | active | 6 | +49% |  | -9% |  |  |
-| 2026-11-24 21:15 | ETN | control | other | active | 6 | +12% |  | +10% |  |  |
-| 2026-11-24 21:15 | HCA | control | other | active | 6 | +5% |  | -5% |  |  |
-| 2026-11-24 21:15 | DELL | candidate | other | active | 6 | +25% |  | +23% |  |  |
-| 2026-11-24 00:45 | MNKD | control | other | active | 7 | +5% |  | +3% |  |  |
-| 2026-11-24 00:45 | FINV | control | other | active | 7 | +14% |  | +12% |  |  |
-| 2026-11-24 00:45 | EQT | control | other | active | 7 | +10% |  | +8% |  |  |
-| 2026-11-24 00:45 | TRP | control | other | active | 7 | +6% |  | +6% |  |  |
-| 2026-11-24 00:45 | LAB | control | other | active | 7 | +9% |  | +0% |  |  |
-| 2026-11-24 00:45 | HTLM | control | other | active | 7 | +12% |  | -8% |  |  |
-| 2026-11-24 00:45 | ENLV | control | low_float_runner | active | 7 | +42% |  | +29% |  |  |
-| 2026-11-24 00:45 | ADGM | control | low_float_runner | active | 7 | -2% |  | -15% |  |  |
-| 2026-11-24 00:45 | TTC | control | other | active | 7 | +3% |  | +2% |  |  |
-| 2026-11-24 00:45 | FUTU | control | other | active | 7 | +5% |  | +4% |  |  |
-| 2026-11-24 00:45 | DYAI | control | other | active | 7 | +0% |  | -16% |  |  |
-| 2026-11-24 00:45 | VHUB | control | other | active | 7 | +36% |  | -0% |  |  |
-| 2026-11-24 00:45 | DJT | candidate | other | active | 7 | +24% |  | +19% |  |  |
-| 2026-11-24 00:45 | HPE | candidate | other | active | 7 | +5% |  | +5% |  |  |
-| 2026-11-24 00:45 | IVVD | candidate | other | active | 7 | +34% |  | +30% |  |  |
-| 2026-11-24 00:45 | MSS | candidate | low_float_runner | active | 7 | +11% |  | -23% |  |  |
-| 2026-11-24 00:45 | NYT | candidate | other | active | 7 | +7% |  | +2% |  |  |
-| 2026-11-24 00:45 | SOAR | candidate | other | active | 7 | +7% |  | +4% |  |  |
-| 2026-11-23 00:51 | JHX | control | other | active | 8 | +11% |  | +8% |  |  |
-| 2026-11-23 00:51 | RF | control | other | active | 8 | +5% |  | +3% |  |  |
-| 2026-11-23 00:51 | SMCI | candidate | other | active | 8 | +19% |  | +7% |  |  |
-| 2026-11-22 00:48 | RYAAY | control | other | active | 8 | +7% |  | +3% |  |  |
-| 2026-11-22 00:48 | HONA | control | other | active | 8 | +13% |  | +10% |  |  |
-| 2026-11-22 00:48 | DT | control | other | active | 8 | +9% |  | +5% |  |  |
-| 2026-11-22 00:48 | TRMB | control | other | active | 8 | +10% |  | +8% |  |  |
-| 2026-11-22 00:48 | MSTR | candidate | other | active | 8 | +15% |  | +0% |  |  |
-| 2026-11-22 00:48 | NYT | candidate | other | active | 8 | +6% |  | +4% |  |  |
-| 2026-11-21 03:02 | ESLT | control | other | active | 8 | +7% |  | +7% |  |  |
-| 2026-11-21 03:02 | GHC | control | other | active | 8 | +2% |  | +1% |  |  |
-| 2026-11-21 03:02 | ASML | candidate | other | active | 8 | +10% |  | +2% |  |  |
-| 2026-11-21 00:55 | SCCO | control | other | active | 8 | +8% |  | +7% |  |  |
-| 2026-11-21 00:55 | GILD | control | other | active | 8 | +8% |  | +5% |  |  |
-| 2026-11-21 00:55 | WWD | control | other | active | 8 | +9% |  | +8% |  |  |
-| 2026-11-21 00:55 | SPOT | control | other | active | 8 | +9% |  | +8% |  |  |
-| 2026-11-21 00:55 | CRWD | candidate | other | active | 8 | +8% |  | +8% |  |  |
-| 2026-11-21 00:55 | VOO | candidate | other | active | 8 | +5% |  | +5% |  |  |
-| 2026-11-21 00:46 | KMB | control | other | active | 8 | +4% |  | +2% |  |  |
-| 2026-11-21 00:46 | NDAQ | control | other | active | 8 | +7% |  | +6% |  |  |
-| 2026-11-21 00:46 | OGEN | control | other | active | 8 | +2% |  | -31% |  |  |
-| 2026-11-21 00:46 | EDVA | control | other | active | 8 | +19% |  | +11% |  |  |
-| 2026-11-21 00:46 | SNDK | candidate | other | active | 8 | +22% |  | +11% |  |  |
-| 2026-11-21 00:46 | VWAV | candidate | other | active | 8 | +19% |  | -87% |  |  |
-| 2026-11-20 18:35 | WLFC | control | other | active | 9 | +5% |  | -3% |  |  |
-| 2026-11-20 18:35 | FEIM | control | other | active | 9 | +10% |  | +7% |  |  |
-| 2026-11-20 18:35 | TLT | candidate | other | active | 9 | +2% |  | -0% |  |  |
-| 2026-11-20 17:56 | WMB | control | other | active | 9 | +4% |  | +3% |  |  |
-| 2026-11-20 17:56 | COP | control | other | active | 9 | +1% |  | -0% |  |  |
-| 2026-11-20 17:56 | ORCL | candidate | other | active | 9 | +16% |  | +5% |  |  |
-| 2026-11-20 14:10 | PLPC | control | other | active | 9 | +10% |  | +4% |  |  |
-| 2026-11-20 14:10 | DE | control | other | active | 9 | +7% |  | +5% |  |  |
-| 2026-11-20 14:10 | NGVT | control | other | active | 9 | +5% |  | +5% |  |  |
-| 2026-11-20 14:10 | H | control | other | active | 9 | +2% |  | +2% |  |  |
-| 2026-11-20 14:10 | AMD | candidate | other | active | 9 | +2% |  | -9% |  |  |
-| 2026-11-20 14:10 | SGOV | candidate | other | active | 9 | +0% |  | +0% |  |  |
-| 2026-11-20 03:06 | ADSK | control | other | active | 9 | +8% |  | +3% |  |  |
-| 2026-11-20 03:06 | ICE | control | other | active | 9 | +5% |  | +5% |  |  |
-| 2026-11-20 03:06 | CAI | control | other | active | 9 | +6% |  | -3% |  |  |
-| 2026-11-20 03:06 | GLIBA | control | other | active | 9 | +4% |  | +3% |  |  |
-| 2026-11-20 03:06 | INTU | candidate | other | active | 9 | +7% |  | -3% |  |  |
-| 2026-11-20 03:06 | ROPE | candidate | other | active | 9 | +3% |  | +3% |  |  |
-| 2026-11-20 00:51 | TX | control | other | active | 9 | +9% |  | +8% |  |  |
-| 2026-11-20 00:51 | FMS | control | other | active | 9 | +6% |  | +4% |  |  |
-| 2026-11-20 00:51 | PACB | control | other | active | 9 | +4% |  | -10% |  |  |
-| 2026-11-20 00:51 | CDXS | control | other | active | 9 | +5% |  | +0% |  |  |
-| 2026-11-20 00:51 | GME | candidate | other | active | 9 | +2% |  | -3% |  |  |
-| 2026-11-20 00:51 | OPEX | candidate | other | active | 9 | +11% |  | -35% |  |  |
-| 2026-11-19 03:02 | GILD | control | other | active | 10 | +6% |  | +5% |  | 0 |
-| 2026-11-19 03:02 | RY | control | other | active | 10 | +0% |  | -1% |  | 3 |
-| 2026-11-19 03:02 | CRWD | candidate | other | active | 10 | +2% |  | -17% |  | 2 |
-| 2026-11-19 01:56 | JLL | control | other | active | 10 | +3% |  | +3% |  | 0 |
-| 2026-11-19 01:56 | SITM | control | other | active | 10 | +5% |  | -10% |  | 0 |
-| 2026-11-19 01:56 | MU | candidate | other | active | 10 | +6% |  | -16% |  | 0 |
-| 2026-11-19 00:49 | BPOP | control | other | active | 10 | +0% |  | -4% |  | 0 |
-| 2026-11-19 00:49 | WINA | control | other | active | 10 | +0% |  | -4% |  | 0 |
-| 2026-11-19 00:49 | AGCO | control | other | active | 10 | +0% |  | +0% |  | 1 |
-| 2026-11-19 00:49 | KNX | control | other | active | 10 | +1% |  | -0% |  | 0 |
-| 2026-11-19 00:49 | NNI | control | other | active | 10 | -0% |  | -2% |  | 0 |
-| 2026-11-19 00:49 | WRLD | control | other | active | 10 | +0% |  | -8% |  | 0 |
-| 2026-11-19 00:49 | AMZN | candidate | other | active | 10 | +1% |  | -10% |  | 0 |
-| 2026-11-19 00:49 | LULU | candidate | other | active | 10 | +0% |  | -2% |  | 0 |
-| 2026-11-19 00:49 | SPCX | candidate | other | active | 10 | +2% |  | -12% |  | 0 |
-| 2026-11-19 00:42 | CI | control | other | active | 10 | -0% |  | -5% |  | 0 |
-| 2026-11-19 00:42 | CTAS | control | other | active | 10 | +3% |  | +3% |  | 0 |
-| 2026-11-19 00:42 | ODFL | control | other | active | 10 | +1% |  | -0% |  | 1 |
-| 2026-11-19 00:42 | EXPE | control | other | active | 10 | +1% |  | -2% |  | 0 |
+| 2026-12-04 20:23 | SHEL | control | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 20:23 | MRK | control | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 20:23 | ORCL | candidate | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 00:41 | VTEX | control | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 00:41 | SGML | control | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 00:41 | EXEL | control | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 00:41 | BEN | control | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 00:41 | PONY | control | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 00:41 | WB | control | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 00:41 | VYLR | control | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 00:41 | ROIV | control | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 00:41 | ECC | candidate | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 00:41 | IONQ | candidate | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 00:41 | LAES | candidate | other | active | 1 |  |  |  |  |  |
+| 2026-12-04 00:41 | MSTR | candidate | other | active | 1 |  |  |  |  |  |
+| 2026-12-03 00:53 | MPWR | control | other | active | 2 |  |  |  |  |  |
+| 2026-12-03 00:53 | UI | control | other | active | 2 |  |  |  |  |  |
+| 2026-12-03 00:53 | MRSH | control | other | active | 2 |  |  |  |  |  |
+| 2026-12-03 00:53 | NET | control | other | active | 2 |  |  |  |  |  |
+| 2026-12-03 00:53 | ASML | candidate | other | active | 2 |  |  |  |  |  |
+| 2026-12-03 00:53 | CRM | candidate | other | active | 2 |  |  |  |  |  |
+| 2026-12-03 00:46 | DLR | control | other | active | 2 |  |  |  |  |  |
+| 2026-12-03 00:46 | TROW | control | other | active | 2 |  |  |  |  |  |
+| 2026-12-03 00:46 | ALAB | candidate | other | active | 2 |  |  |  |  |  |
+| 2026-12-02 01:39 | IESC | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 01:39 | ALGN | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 01:39 | AMZN | candidate | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:46 | RVTY | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:46 | TSN | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:46 | RDDT | candidate | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | POOL | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | APD | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | LOAR | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | WIX | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | NCLH | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | FHN | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | SOHU | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | RPT | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | PRAX | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | CI | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | MRK | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | PG | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | CHKP | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | AKAM | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | HOMB | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | FSLY | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | CASH | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | DAC | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | AVGO | candidate | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | INTC | candidate | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | IREN | candidate | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | JEM | candidate | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | MSFT | candidate | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | PLTR | candidate | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | RBRK | candidate | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | SLS | candidate | other | active | 3 |  |  |  |  |  |
+| 2026-12-02 00:40 | USO | candidate | other | active | 3 |  |  |  |  |  |
+| 2026-12-01 21:53 | LNT | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-01 21:53 | L | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-01 21:53 | CI | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-01 21:53 | BNS | control | other | active | 3 |  |  |  |  |  |
+| 2026-12-01 21:53 | CRDO | candidate | other | active | 3 |  |  |  |  |  |
+| 2026-12-01 21:53 | MRVL | candidate | other | active | 3 |  |  |  |  |  |
+| 2026-12-01 17:14 | SN | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 17:14 | ODFL | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 17:14 | CBRS | candidate | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 13:41 | GRMN | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 13:41 | KEYS | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 13:41 | BE | candidate | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | MKTX | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | CMI | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | FSV | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | SBAC | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | VLTO | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | GFI | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | RVTY | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | DG | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | MA | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | WELL | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | TJX | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | MTB | control | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | GOOG | candidate | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | GOOGL | candidate | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | HOOD | candidate | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | MSTR | candidate | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | PANW | candidate | other | active | 4 |  |  |  |  |  |
+| 2026-12-01 00:44 | SPCX | candidate | other | active | 4 |  |  |  |  |  |
+| 2026-11-30 18:54 | CERS | control | other | active | 5 | +14% |  | +12% |  |  |
+| 2026-11-30 18:54 | DSX | control | other | active | 5 | +5% |  | +2% |  |  |
+| 2026-11-30 18:54 | LAES | candidate | other | active | 5 | +148% |  | +95% |  |  |
+| 2026-11-30 15:22 | NOC | control | other | active | 5 | +7% |  | +5% |  |  |
+| 2026-11-30 15:22 | ALX | control | other | active | 5 | +1% |  | -1% |  |  |
+| 2026-11-30 15:22 | TSLA | candidate | other | active | 5 | +6% |  | +1% |  |  |
+| 2026-11-28 00:38 | ISRG | control | other | active | 5 | +0% |  | -2% |  |  |
+| 2026-11-28 00:38 | SYK | control | other | active | 5 | +0% |  | -5% |  |  |
+| 2026-11-28 00:38 | SAP | candidate | other | active | 5 | -1% |  | -4% |  |  |
+| 2026-11-26 00:54 | MMM | control | other | active | 6 | +2% |  | +1% |  |  |
+| 2026-11-26 00:54 | HON | control | other | active | 6 | +6% |  | +5% |  |  |
+| 2026-11-26 00:54 | MEDP | control | other | active | 6 | +5% |  | +3% |  |  |
+| 2026-11-26 00:54 | WWD | control | other | active | 6 | +9% |  | +8% |  |  |
+| 2026-11-26 00:54 | WAB | control | other | active | 6 | +6% |  | +5% |  |  |
+| 2026-11-26 00:54 | STLD | control | other | active | 6 | +6% |  | +4% |  |  |
+| 2026-11-26 00:54 | AAPL | candidate | other | active | 6 | +1% |  | -2% |  |  |
+| 2026-11-26 00:54 | META | candidate | other | active | 6 | +7% |  | +2% |  |  |
+| 2026-11-26 00:54 | VTI | candidate | other | active | 6 | +3% |  | +3% |  |  |
+| 2026-11-26 00:44 | REVB | control | low_float_runner | active | 6 | +5% |  | -7% |  |  |
+| 2026-11-26 00:44 | INTS | control | low_float_runner | active | 6 | +9% |  | -1% |  |  |
+| 2026-11-26 00:44 | SEPN | control | other | active | 6 | +17% |  | +13% |  |  |
+| 2026-11-26 00:44 | OCFC | control | other | active | 6 | +1% |  | -5% |  |  |
+| 2026-11-26 00:44 | EXE | control | other | active | 6 | +2% |  | -1% |  |  |
+| 2026-11-26 00:44 | PACS | control | other | active | 6 | +4% |  | +4% |  |  |
+| 2026-11-26 00:44 | NRSN | candidate | low_float_runner | active | 6 | +12% |  | -42% |  |  |
+| 2026-11-26 00:44 | SOXL | candidate | other | active | 6 | +46% |  | +42% |  |  |
+| 2026-11-26 00:44 | SOXS | candidate | other | active | 6 | +5% |  | -35% |  |  |
+| 2026-11-25 21:55 | ATRC | control | other | active | 6 | -3% |  | -8% |  |  |
+| 2026-11-25 21:55 | BILL | control | other | active | 6 | +1% |  | +1% |  |  |
+| 2026-11-25 21:55 | SGOV | candidate | other | active | 6 | +0% |  | -0% |  |  |
+| 2026-11-25 00:43 | BMR | control | other | active | 7 | +39% |  | +35% |  |  |
+| 2026-11-25 00:43 | OBAI | control | other | active | 7 | +0% |  | -34% |  |  |
+| 2026-11-25 00:43 | BENF | candidate | other | active | 7 | +49% |  | -9% |  |  |
+| 2026-11-24 21:15 | ETN | control | other | active | 7 | +12% |  | +10% |  |  |
+| 2026-11-24 21:15 | HCA | control | other | active | 7 | +5% |  | -5% |  |  |
+| 2026-11-24 21:15 | DELL | candidate | other | active | 7 | +25% |  | +23% |  |  |
+| 2026-11-24 00:45 | MNKD | control | other | active | 8 | +5% |  | +3% |  |  |
+| 2026-11-24 00:45 | FINV | control | other | active | 8 | +14% |  | +12% |  |  |
+| 2026-11-24 00:45 | EQT | control | other | active | 8 | +10% |  | +8% |  |  |
+| 2026-11-24 00:45 | TRP | control | other | active | 8 | +6% |  | +6% |  |  |
+| 2026-11-24 00:45 | LAB | control | other | active | 8 | +9% |  | +0% |  |  |
+| 2026-11-24 00:45 | HTLM | control | other | active | 8 | +12% |  | -8% |  |  |
+| 2026-11-24 00:45 | ENLV | control | low_float_runner | active | 8 | +42% |  | +29% |  |  |
+| 2026-11-24 00:45 | ADGM | control | low_float_runner | active | 8 | -2% |  | -15% |  |  |
+| 2026-11-24 00:45 | TTC | control | other | active | 8 | +3% |  | +2% |  |  |
+| 2026-11-24 00:45 | FUTU | control | other | active | 8 | +5% |  | +4% |  |  |
+| 2026-11-24 00:45 | DYAI | control | other | active | 8 | +0% |  | -16% |  |  |
+| 2026-11-24 00:45 | VHUB | control | other | active | 8 | +36% |  | -0% |  |  |
+| 2026-11-24 00:45 | DJT | candidate | other | active | 8 | +24% |  | +19% |  |  |
+| 2026-11-24 00:45 | HPE | candidate | other | active | 8 | +5% |  | +5% |  |  |
+| 2026-11-24 00:45 | IVVD | candidate | other | active | 8 | +34% |  | +30% |  |  |
+| 2026-11-24 00:45 | MSS | candidate | low_float_runner | active | 8 | +11% |  | -23% |  |  |
+| 2026-11-24 00:45 | NYT | candidate | other | active | 8 | +7% |  | +2% |  |  |
+| 2026-11-24 00:45 | SOAR | candidate | other | active | 8 | +7% |  | +4% |  |  |
+| 2026-11-23 00:51 | JHX | control | other | active | 9 | +11% |  | +8% |  |  |
+| 2026-11-23 00:51 | RF | control | other | active | 9 | +5% |  | +3% |  |  |
+| 2026-11-23 00:51 | SMCI | candidate | other | active | 9 | +19% |  | +7% |  |  |
+| 2026-11-22 00:48 | RYAAY | control | other | active | 9 | +7% |  | +3% |  |  |
+| 2026-11-22 00:48 | HONA | control | other | active | 9 | +13% |  | +10% |  |  |
+| 2026-11-22 00:48 | DT | control | other | active | 9 | +9% |  | +5% |  |  |
+| 2026-11-22 00:48 | TRMB | control | other | active | 9 | +10% |  | +8% |  |  |
+| 2026-11-22 00:48 | MSTR | candidate | other | active | 9 | +15% |  | +0% |  |  |
+| 2026-11-22 00:48 | NYT | candidate | other | active | 9 | +6% |  | +4% |  |  |
+| 2026-11-21 03:02 | ESLT | control | other | active | 9 | +7% |  | +7% |  |  |
+| 2026-11-21 03:02 | GHC | control | other | active | 9 | +2% |  | +1% |  |  |
+| 2026-11-21 03:02 | ASML | candidate | other | active | 9 | +10% |  | +2% |  |  |
+| 2026-11-21 00:55 | SCCO | control | other | active | 9 | +8% |  | +7% |  |  |
+| 2026-11-21 00:55 | GILD | control | other | active | 9 | +8% |  | +5% |  |  |
+| 2026-11-21 00:55 | WWD | control | other | active | 9 | +9% |  | +8% |  |  |
+| 2026-11-21 00:55 | SPOT | control | other | active | 9 | +9% |  | +8% |  |  |
+| 2026-11-21 00:55 | CRWD | candidate | other | active | 9 | +8% |  | +8% |  |  |
+| 2026-11-21 00:55 | VOO | candidate | other | active | 9 | +5% |  | +5% |  |  |
+| 2026-11-21 00:46 | KMB | control | other | active | 9 | +4% |  | +2% |  |  |
+| 2026-11-21 00:46 | NDAQ | control | other | active | 9 | +7% |  | +6% |  |  |
+| 2026-11-21 00:46 | OGEN | control | other | active | 9 | +2% |  | -31% |  |  |
+| 2026-11-21 00:46 | EDVA | control | other | active | 9 | +19% |  | +11% |  |  |
+| 2026-11-21 00:46 | SNDK | candidate | other | active | 9 | +22% |  | +11% |  |  |
+| 2026-11-21 00:46 | VWAV | candidate | other | active | 9 | +19% |  | -87% |  |  |
+| 2026-11-20 18:35 | WLFC | control | other | active | 10 | +5% |  | -3% |  | 0 |
+| 2026-11-20 18:35 | FEIM | control | other | active | 10 | +10% |  | +7% |  | 0 |
+| 2026-11-20 18:35 | TLT | candidate | other | active | 10 | +2% |  | -0% |  | 0 |
+| 2026-11-20 17:56 | WMB | control | other | active | 10 | +4% |  | +3% |  | 0 |
+| 2026-11-20 17:56 | COP | control | other | active | 10 | +1% |  | -0% |  | 0 |
+| 2026-11-20 17:56 | ORCL | candidate | other | active | 10 | +16% |  | +5% |  | 1 |
+| 2026-11-20 14:10 | PLPC | control | other | active | 10 | +10% |  | +4% |  | 0 |
+| 2026-11-20 14:10 | DE | control | other | active | 10 | +7% |  | +5% |  | 2 |
+| 2026-11-20 14:10 | NGVT | control | other | active | 10 | +5% |  | +5% |  | 0 |
+| 2026-11-20 14:10 | H | control | other | active | 10 | +2% |  | +2% |  | 0 |
+| 2026-11-20 14:10 | AMD | candidate | other | active | 10 | +2% |  | -9% |  | 1 |
+| 2026-11-20 14:10 | SGOV | candidate | other | active | 10 | +0% |  | +0% |  | 0 |
+| 2026-11-20 03:06 | ADSK | control | other | active | 10 | +8% |  | +3% |  | 1 |
+| 2026-11-20 03:06 | ICE | control | other | active | 10 | +5% |  | +5% |  | 0 |
+| 2026-11-20 03:06 | CAI | control | other | active | 10 | +6% |  | -3% |  | 0 |
+| 2026-11-20 03:06 | GLIBA | control | other | active | 10 | +4% |  | +3% |  | 0 |
+| 2026-11-20 03:06 | INTU | candidate | other | active | 10 | +7% |  | -3% |  | 0 |
+| 2026-11-20 03:06 | ROPE | candidate | other | active | 10 | +3% |  | +3% |  | 0 |
+| 2026-11-20 00:51 | TX | control | other | active | 10 | +9% |  | +8% |  | 0 |
+| 2026-11-20 00:51 | FMS | control | other | active | 10 | +6% |  | +4% |  | 0 |
+| 2026-11-20 00:51 | PACB | control | other | active | 10 | +4% |  | -10% |  | 0 |
+| 2026-11-20 00:51 | CDXS | control | other | active | 10 | +5% |  | +0% |  | 0 |
+| 2026-11-20 00:51 | GME | candidate | other | active | 10 | +2% |  | -3% |  | 1 |
+| 2026-11-20 00:51 | OPEX | candidate | other | active | 10 | +11% |  | -35% |  | 0 |
+| 2026-11-19 03:02 | GILD | control | other | active | 11 | +6% |  | +5% |  | 0 |
+| 2026-11-19 03:02 | RY | control | other | active | 11 | +0% | -5% | -1% |  | 3 |
+| 2026-11-19 03:02 | CRWD | candidate | other | active | 11 | +2% | -24% | -17% |  | 2 |
+| 2026-11-19 01:56 | JLL | control | other | active | 11 | +3% |  | +3% |  | 0 |
+| 2026-11-19 01:56 | SITM | control | other | active | 11 | +5% | -24% | -10% |  | 0 |
+| 2026-11-19 01:56 | MU | candidate | other | active | 11 | +6% | -28% | -16% |  | 0 |
+| 2026-11-19 00:49 | BPOP | control | other | active | 11 | +0% | -8% | -4% |  | 0 |
+| 2026-11-19 00:49 | WINA | control | other | active | 11 | +0% | -14% | -4% |  | 0 |
+| 2026-11-19 00:49 | AGCO | control | other | active | 11 | +0% |  | +0% |  | 1 |
+| 2026-11-19 00:49 | KNX | control | other | active | 11 | +1% | -6% | -0% |  | 0 |
+| 2026-11-19 00:49 | NNI | control | other | active | 11 | -0% | -6% | -2% |  | 0 |
+| 2026-11-19 00:49 | WRLD | control | other | active | 11 | +0% | -15% | -8% |  | 0 |
+| 2026-11-19 00:49 | AMZN | candidate | other | active | 11 | +1% | -14% | -10% |  | 0 |
+| 2026-11-19 00:49 | LULU | candidate | other | active | 11 | +0% | -9% | -2% |  | 0 |
+| 2026-11-19 00:49 | SPCX | candidate | other | active | 11 | +2% | -23% | -12% |  | 0 |
+| 2026-11-19 00:42 | CI | control | other | active | 11 | -0% | -7% | -5% |  | 0 |
+| 2026-11-19 00:42 | CTAS | control | other | active | 11 | +3% |  | +3% |  | 0 |
+| 2026-11-19 00:42 | ODFL | control | other | active | 11 | +1% | -7% | -0% |  | 1 |
+| 2026-11-19 00:42 | EXPE | control | other | active | 11 | +1% | -7% | -2% |  | 0 |
 | 2026-11-19 00:42 | ANT | candidate | unknown | no_price | 0 |  |  |  |  |  |
-| 2026-11-19 00:42 | GLD | candidate | other | active | 10 | -1% |  | -5% |  | 0 |
-| 2026-11-19 00:42 | TTWO | candidate | other | active | 10 | +2% |  | +2% |  | 1 |
-| 2026-11-18 21:40 | RY | control | other | active | 10 | +1% |  | -0% |  | 3 |
-| 2026-11-18 21:40 | RTX | control | other | active | 10 | +0% |  | -1% |  | 0 |
-| 2026-11-18 21:40 | PANW | candidate | other | active | 10 | -1% |  | -5% |  | 0 |
-| 2026-11-18 17:15 | RY | control | other | active | 11 | +2% | -7% | -1% |  | 0 |
-| 2026-11-18 17:15 | RTX | control | other | active | 11 | +1% | -5% | -0% |  | 0 |
-| 2026-11-18 17:15 | UNH | candidate | other | active | 11 | +9% | -18% | -4% |  | 0 |
-| 2026-11-17 23:46 | COCO | control | other | active | 11 | +9% | -18% | -7% |  | 1 |
-| 2026-11-17 23:46 | OSW | control | other | active | 11 | +3% | -6% | +1% |  | 0 |
-| 2026-11-17 23:46 | AAOI | candidate | other | active | 11 | +5% |  | -8% |  | 0 |
-| 2026-11-17 21:20 | CCZ | control | other | active | 7 | +0% |  | +0% |  |  |
-| 2026-11-17 21:20 | COP | control | other | active | 11 | -0% | -6% | -4% |  | 0 |
-| 2026-11-17 21:20 | HSBC | candidate | other | active | 11 | -1% | -8% | -6% |  | 13 |
-| 2026-11-17 18:16 | TD | control | other | active | 12 | +1% | -7% | -3% |  | 0 |
-| 2026-11-17 18:16 | CHEF | control | other | active | 12 | +3% | -7% | +2% |  | 0 |
-| 2026-11-17 18:16 | SOXX | candidate | other | active | 12 | +7% |  | +1% |  | 0 |
-| 2026-11-17 16:08 | CAR | control | other | active | 12 | +5% |  | +1% |  | 0 |
-| 2026-11-17 16:08 | AUGO | control | other | active | 12 | +4% | -21% | -8% |  | 2 |
-| 2026-11-17 16:08 | SPCX | candidate | other | active | 12 | +5% |  | -5% |  | 0 |
-| 2026-11-17 14:06 | OFS | control | low_float_runner | active | 12 | +4% |  | -5% |  | 0 |
-| 2026-11-17 14:06 | NUCL | control | low_float_runner | active | 12 | +3% | -35% | -23% |  | 0 |
-| 2026-11-17 14:06 | SPAI | candidate | low_float_runner | active | 12 | +13% | -39% | -22% |  | 0 |
-| 2026-11-17 12:33 | MAX | control | other | active | 12 | +0% | -16% | -10% |  | 0 |
-| 2026-11-17 12:33 | CLOV | control | other | active | 12 | +1% | -29% | -22% |  | 0 |
-| 2026-11-17 12:33 | SLS | candidate | other | active | 12 | +211% | -52% | +66% |  | 1 |
-| 2026-11-17 10:45 | APC | control | other | active | 12 | +1% | -18% | -6% |  | 0 |
-| 2026-11-17 10:45 | GO | control | other | active | 12 | +2% | -18% | -8% |  | 0 |
-| 2026-11-17 10:45 | SHAZ | candidate | other | active | 12 | +27% | -41% | +0% |  | 1 |
-| 2026-11-17 10:05 | NXPI | control | other | active | 12 | +3% |  | +1% |  | 4 |
-| 2026-11-17 10:05 | PAYC | control | other | active | 12 | -1% | -7% | -5% |  | 0 |
-| 2026-11-17 10:05 | PWR | control | other | active | 12 | +6% |  | +5% |  | 0 |
-| 2026-11-17 10:05 | RACE | control | other | active | 12 | +2% | -5% | -1% |  | 2 |
-| 2026-11-17 10:05 | JPM | candidate | other | active | 12 | +0% | -8% | -6% |  | 1 |
-| 2026-11-17 10:05 | SNDK | candidate | other | active | 12 | +6% |  | -12% |  | 2 |
-| 2026-11-17 06:59 | TPG | control | other | active | 12 | +1% | -7% | -2% |  | 1 |
-| 2026-11-17 06:59 | ARX | control | other | active | 12 | +0% |  | +0% |  | 0 |
-| 2026-11-17 06:59 | ROPE | candidate | other | active | 12 | -0% | -5% | -3% |  | 0 |
-| 2026-11-17 03:38 | HII | control | other | active | 12 | +2% | -8% | -4% |  | 0 |
-| 2026-11-17 03:38 | NUTX | control | other | active | 12 | +6% | -14% | +0% |  | 1 |
-| 2026-11-17 03:38 | RSP | candidate | other | active | 12 | +0% | -6% | -3% |  | 0 |
-| 2026-11-17 03:28 | FFIN | control | other | active | 12 | +0% | -6% | -3% |  | 0 |
-| 2026-11-17 03:28 | MMED | control | other | active | 12 | -0% | -14% | -10% |  | 1 |
-| 2026-11-17 03:28 | ASTS | candidate | other | active | 12 | +2% | -23% | -10% |  | 2 |
-| 2026-11-17 01:13 | VVV | control | other | active | 12 | +11% |  | +10% |  | 1 |
-| 2026-11-17 01:13 | CLMB | control | other | active | 12 | +2% |  | -1% |  | 0 |
-| 2026-11-17 01:13 | TQQQ | candidate | other | active | 12 | +6% |  | -8% |  | 0 |
-| 2026-11-17 00:48 | ULH | control | other | active | 12 | +6% |  | -6% |  | 0 |
-| 2026-11-17 00:48 | COO | control | other | active | 12 | +0% | -6% | -3% |  | 0 |
-| 2026-11-17 00:48 | INTC | candidate | other | active | 12 | +12% |  | +12% |  | 0 |
-| 2026-11-17 00:31 | ETN | control | other | active | 12 | +3% |  | +0% |  | 0 |
-| 2026-11-17 00:31 | LII | control | other | active | 12 | +6% |  | +2% |  | 0 |
-| 2026-11-17 00:31 | VOO | candidate | other | active | 12 | -0% |  | -2% |  | 0 |
-| 2026-11-16 23:04 | PM | control | other | active | 12 | +2% | -10% | -7% |  | 0 |
-| 2026-11-16 23:04 | RY | control | other | active | 12 | -1% | -8% | -6% |  | 0 |
-| 2026-11-16 23:04 | PLTR | candidate | other | active | 12 | +4% |  | -1% |  | 0 |
-| 2026-11-16 22:11 | ELVA | control | other | active | 12 | +1% | -25% | -11% |  | 1 |
-| 2026-11-16 22:11 | ENTX | control | other | active | 12 | +17% |  | +14% |  | 1 |
-| 2026-11-16 22:11 | RCAT | candidate | other | active | 12 | +0% | -43% | -30% |  | 0 |
-| 2026-11-16 20:09 | BNC | control | other | active | 13 | +5% | -29% | -15% |  | 0 |
-| 2026-11-16 20:09 | TLSI | control | other | active | 13 | +19% | -19% | +4% |  | 0 |
-| 2026-11-16 20:09 | LXEO | candidate | other | active | 13 | +32% | -36% | -9% |  | 0 |
-| 2026-11-16 18:57 | AGI | control | other | active | 13 | +2% | -16% | -12% |  | 3 |
-| 2026-11-16 18:57 | CAI | control | other | active | 13 | +5% | -25% | -18% |  | 0 |
-| 2026-11-16 18:57 | IREN | candidate | other | active | 13 | +4% | -34% | -28% |  | 0 |
+| 2026-11-19 00:42 | GLD | candidate | other | active | 11 | -1% | -8% | -5% |  | 0 |
+| 2026-11-19 00:42 | TTWO | candidate | other | active | 11 | +2% |  | +2% |  | 1 |
+| 2026-11-18 21:40 | RY | control | other | active | 11 | +1% | -5% | -0% |  | 3 |
+| 2026-11-18 21:40 | RTX | control | other | active | 11 | +0% | -4% | -1% |  | 0 |
+| 2026-11-18 21:40 | PANW | candidate | other | active | 11 | -1% | -9% | -5% |  | 0 |
+| 2026-11-18 17:15 | RY | control | other | active | 12 | +2% | -7% | -1% |  | 0 |
+| 2026-11-18 17:15 | RTX | control | other | active | 12 | +1% | -5% | -0% |  | 0 |
+| 2026-11-18 17:15 | UNH | candidate | other | active | 12 | +9% | -18% | -4% |  | 0 |
+| 2026-11-17 23:46 | COCO | control | other | active | 12 | +9% | -18% | -7% |  | 1 |
+| 2026-11-17 23:46 | OSW | control | other | active | 12 | +3% | -6% | +1% |  | 0 |
+| 2026-11-17 23:46 | AAOI | candidate | other | active | 12 | +5% | -25% | -8% |  | 0 |
+| 2026-11-17 21:20 | CCZ | control | other | active | 8 | +0% |  | +0% |  |  |
+| 2026-11-17 21:20 | COP | control | other | active | 12 | -0% | -6% | -4% |  | 0 |
+| 2026-11-17 21:20 | HSBC | candidate | other | active | 12 | -1% | -8% | -6% |  | 13 |
+| 2026-11-17 18:16 | TD | control | other | active | 13 | +1% | -7% | -3% |  | 0 |
+| 2026-11-17 18:16 | CHEF | control | other | active | 13 | +3% | -7% | +2% |  | 0 |
+| 2026-11-17 18:16 | SOXX | candidate | other | active | 13 | +7% | -20% | +1% |  | 0 |
+| 2026-11-17 16:08 | CAR | control | other | active | 13 | +5% |  | +1% |  | 0 |
+| 2026-11-17 16:08 | AUGO | control | other | active | 13 | +4% | -21% | -8% |  | 2 |
+| 2026-11-17 16:08 | SPCX | candidate | other | active | 13 | +5% | -23% | -5% |  | 0 |
+| 2026-11-17 14:06 | OFS | control | low_float_runner | active | 13 | +4% |  | -5% |  | 0 |
+| 2026-11-17 14:06 | NUCL | control | low_float_runner | active | 13 | +3% | -35% | -23% |  | 0 |
+| 2026-11-17 14:06 | SPAI | candidate | low_float_runner | active | 13 | +13% | -39% | -22% |  | 0 |
+| 2026-11-17 12:33 | MAX | control | other | active | 13 | +0% | -16% | -10% |  | 0 |
+| 2026-11-17 12:33 | CLOV | control | other | active | 13 | +1% | -29% | -22% |  | 0 |
+| 2026-11-17 12:33 | SLS | candidate | other | active | 13 | +211% | -52% | +66% |  | 1 |
+| 2026-11-17 10:45 | APC | control | other | active | 13 | +1% | -18% | -6% |  | 0 |
+| 2026-11-17 10:45 | GO | control | other | active | 13 | +2% | -18% | -8% |  | 0 |
+| 2026-11-17 10:45 | SHAZ | candidate | other | active | 13 | +27% | -41% | +0% |  | 1 |
+| 2026-11-17 10:05 | NXPI | control | other | active | 13 | +3% | -13% | +1% |  | 4 |
+| 2026-11-17 10:05 | PAYC | control | other | active | 13 | -1% | -7% | -5% |  | 0 |
+| 2026-11-17 10:05 | PWR | control | other | active | 13 | +6% | -13% | +5% |  | 0 |
+| 2026-11-17 10:05 | RACE | control | other | active | 13 | +2% | -5% | -1% |  | 2 |
+| 2026-11-17 10:05 | JPM | candidate | other | active | 13 | +0% | -8% | -6% |  | 1 |
+| 2026-11-17 10:05 | SNDK | candidate | other | active | 13 | +6% | -37% | -12% |  | 2 |
+| 2026-11-17 06:59 | TPG | control | other | active | 13 | +1% | -7% | -2% |  | 1 |
+| 2026-11-17 06:59 | ARX | control | other | active | 13 | +0% | -0% | +0% |  | 0 |
+| 2026-11-17 06:59 | ROPE | candidate | other | active | 13 | -0% | -5% | -3% |  | 0 |
+| 2026-11-17 03:38 | HII | control | other | active | 13 | +2% | -8% | -4% |  | 0 |
+| 2026-11-17 03:38 | NUTX | control | other | active | 13 | +6% | -14% | +0% |  | 1 |
+| 2026-11-17 03:38 | RSP | candidate | other | active | 13 | +0% | -6% | -3% |  | 0 |
+| 2026-11-17 03:28 | FFIN | control | other | active | 13 | +0% | -6% | -3% |  | 0 |
+| 2026-11-17 03:28 | MMED | control | other | active | 13 | -0% | -14% | -10% |  | 1 |
+| 2026-11-17 03:28 | ASTS | candidate | other | active | 13 | +2% | -23% | -10% |  | 2 |
+| 2026-11-17 01:13 | VVV | control | other | active | 13 | +11% |  | +10% |  | 1 |
+| 2026-11-17 01:13 | CLMB | control | other | active | 13 | +2% | -9% | -1% |  | 0 |
+| 2026-11-17 01:13 | TQQQ | candidate | other | active | 13 | +6% | -30% | -8% |  | 0 |
+| 2026-11-17 00:48 | ULH | control | other | active | 13 | +6% | -16% | -6% |  | 0 |
+| 2026-11-17 00:48 | COO | control | other | active | 13 | +0% | -6% | -3% |  | 0 |
+| 2026-11-17 00:48 | INTC | candidate | other | active | 13 | +12% |  | +12% |  | 0 |
+| 2026-11-17 00:31 | ETN | control | other | active | 13 | +3% | -13% | +0% |  | 0 |
+| 2026-11-17 00:31 | LII | control | other | active | 13 | +6% |  | +2% |  | 0 |
+| 2026-11-17 00:31 | VOO | candidate | other | active | 13 | -0% | -7% | -2% |  | 0 |
+| 2026-11-16 23:04 | PM | control | other | active | 13 | +2% | -10% | -7% |  | 0 |
+| 2026-11-16 23:04 | RY | control | other | active | 13 | -1% | -8% | -6% |  | 0 |
+| 2026-11-16 23:04 | PLTR | candidate | other | active | 13 | +4% | -15% | -1% |  | 0 |
+| 2026-11-16 22:11 | ELVA | control | other | active | 13 | +1% | -25% | -11% |  | 1 |
+| 2026-11-16 22:11 | ENTX | control | other | active | 13 | +17% |  | +14% |  | 1 |
+| 2026-11-16 22:11 | RCAT | candidate | other | active | 13 | +0% | -43% | -30% |  | 0 |
+| 2026-11-16 20:09 | BNC | control | other | active | 14 | +5% | -29% | -15% |  | 0 |
+| 2026-11-16 20:09 | TLSI | control | other | active | 14 | +19% | -19% | +4% |  | 0 |
+| 2026-11-16 20:09 | LXEO | candidate | other | active | 14 | +32% | -36% | -9% |  | 0 |
+| 2026-11-16 18:57 | AGI | control | other | active | 14 | +2% | -16% | -12% |  | 3 |
+| 2026-11-16 18:57 | CAI | control | other | active | 14 | +5% | -25% | -18% |  | 0 |
+| 2026-11-16 18:57 | IREN | candidate | other | active | 14 | +4% | -34% | -28% |  | 0 |
 | 2026-11-16 16:34 | ANT | candidate | unknown | no_price | 0 |  |  |  |  |  |
-| 2026-11-16 15:08 | BKR | control | other | active | 13 | +2% | -9% | -7% |  | 1 |
-| 2026-11-16 15:08 | SYY | control | other | active | 13 | +3% |  | +1% |  | 2 |
-| 2026-11-16 15:08 | HOOD | candidate | other | active | 13 | +1% | -19% | -17% |  | 0 |
-| 2026-11-16 07:17 | JBHT | control | other | active | 13 | +0% | -8% | -6% |  | 0 |
-| 2026-11-16 07:17 | PRU | control | other | active | 13 | +1% | -6% | -5% |  | 2 |
-| 2026-11-16 07:17 | WMT | candidate | other | active | 13 | +2% |  | +0% |  | 2 |
-| 2026-11-15 23:05 | MKL | control | other | active | 13 | +1% | -3% | -2% |  | 1 |
-| 2026-11-15 23:05 | FIX | control | other | active | 13 | +8% |  | -5% |  | 1 |
-| 2026-11-15 23:05 | ASML | candidate | other | active | 13 | -2% | -15% | -14% |  | 0 |
-| 2026-11-15 21:05 | GIB | control | other | active | 13 | +1% | -5% | -3% |  | 0 |
-| 2026-11-15 21:05 | NVT | control | other | active | 13 | +2% |  | -10% |  | 0 |
-| 2026-11-15 21:05 | COIN | candidate | other | active | 13 | -2% | -23% | -19% |  | 0 |
-| 2026-11-15 07:52 | MANH | control | other | active | 13 | +1% | -6% | -6% |  | 0 |
-| 2026-11-15 07:52 | MATX | control | other | active | 13 | +4% | -14% | -4% |  | 1 |
-| 2026-11-15 07:52 | TSM | candidate | other | active | 13 | -2% | -17% | -19% |  | 2 |
-| 2026-11-14 23:53 | PDFS | control | other | active | 13 | +2% |  | -18% |  | 0 |
-| 2026-11-14 23:53 | PTA | control | other | active | 13 | +0% | -3% | -2% |  | 0 |
-| 2026-11-14 23:53 | DXYZ | candidate | other | active | 13 | +6% | -19% | -10% |  | 0 |
-| 2026-11-14 03:08 | WST | control | other | active | 13 | +1% | -14% | -6% |  | 0 |
-| 2026-11-14 03:08 | WAB | control | other | active | 13 | -0% | -10% | -10% |  | 1 |
-| 2026-11-14 03:08 | LHX | candidate | other | active | 13 | +3% | -7% | -5% |  | 1 |
-| 2026-11-14 02:06 | DLR | control | other | active | 13 | -1% | -11% | -11% |  | 0 |
-| 2026-11-14 02:06 | WMS | control | other | active | 13 | -0% | -12% | -12% |  | 0 |
-| 2026-11-14 02:06 | WMT | candidate | other | active | 13 | +2% |  | +0% |  | 2 |
-| 2026-11-14 01:03 | CCZ | control | other | active | 9 | +0% |  | +0% |  |  |
-| 2026-11-14 01:03 | APH | control | other | active | 13 | +2% |  | -10% |  | 1 |
-| 2026-11-14 01:03 | HSBC | candidate | other | active | 13 | +1% | -12% | -10% |  | 14 |
-| 2026-11-14 00:36 | ALG | control | other | active | 13 | +0% | -10% | -10% |  | 0 |
-| 2026-11-14 00:36 | NGG | control | other | active | 13 | +1% | -6% | -5% |  | 5 |
-| 2026-11-14 00:36 | DHS | candidate | other | active | 13 | +0% | -6% | -5% |  | 0 |
-| 2026-11-13 23:41 | VTMX | control | other | active | 13 | +1% | -10% | -8% |  | 1 |
-| 2026-11-13 23:41 | LAUR | control | other | active | 13 | +2% | -11% | -8% |  | 0 |
-| 2026-11-13 23:41 | NWS | candidate | other | active | 13 | +1% | -9% | -7% |  | 10 |
-| 2026-11-13 22:10 | OMDA | control | other | active | 13 | +4% | -24% | -17% |  | 1 |
-| 2026-11-13 22:10 | MCHB | control | other | active | 13 | +2% | -7% | -3% |  | 1 |
-| 2026-11-13 22:10 | ATC | candidate | other | active | 13 | -7% | -14% | -20% |  | 0 |
-| 2026-11-13 19:02 | BURL | control | other | active | 14 | +4% | -10% | +1% |  | 1 |
-| 2026-11-13 19:02 | VSEC | control | other | active | 14 | +3% | -11% | -0% |  | 0 |
-| 2026-11-13 19:02 | IWM | candidate | other | active | 14 | +1% | -8% | -5% |  | 0 |
-| 2026-11-13 16:24 | ROLR | control | low_float_runner | active | 14 | +8% | -39% | -24% |  | 1 |
-| 2026-11-13 16:24 | KLXE | control | other | active | 14 | +13% | -35% | -3% |  | 1 |
-| 2026-11-13 16:24 | XLAB | candidate | other | active | 14 | +49% | -58% | -28% |  | 0 |
-| 2026-11-13 15:04 | RMD | control | other | active | 14 | +2% | -6% | -2% |  | 1 |
-| 2026-11-13 15:04 | VRSN | control | other | active | 14 | +1% | -6% | -3% |  | 0 |
-| 2026-11-13 15:04 | TSLA | candidate | other | active | 14 | +3% | -15% | -4% |  | 0 |
-| 2026-11-13 14:07 | WIA | control | other | active | 14 | -0% | -2% | -2% |  | 0 |
-| 2026-11-13 14:07 | MFIC | control | other | active | 14 | +1% | -4% | -3% |  | 0 |
-| 2026-11-13 14:07 | SMU | candidate | other | active | 14 | -1% | -64% | -40% |  | 0 |
-| 2026-11-13 13:30 | ACXP | control | low_float_runner | active | 14 | +3% |  | -4% |  | 2 |
-| 2026-11-13 13:30 | LGPS | control | other | active | 14 | +6% | -16% | -8% |  | 0 |
-| 2026-11-13 13:30 | AIMD | candidate | other | active | 14 | +60% | -45% | +22% |  | 3 |
-| 2026-11-13 13:15 | CB | control | other | active | 14 | +3% | -4% | -0% |  | 0 |
-| 2026-11-13 13:15 | BKNG | control | other | active | 14 | +1% | -12% | -9% |  | 1 |
-| 2026-11-13 13:15 | ARM | candidate | other | active | 14 | -0% | -28% | -12% |  | 1 |
-| 2026-11-13 10:58 | SCCO | control | other | active | 14 | +0% | -22% | -15% |  | 0 |
-| 2026-11-13 10:58 | TD | control | other | active | 14 | +0% | -9% | -7% |  | 0 |
-| 2026-11-13 10:58 | CRWD | candidate | other | active | 14 | +9% |  | +3% |  | 2 |
-| 2026-11-13 06:20 | BDX | control | other | active | 14 | +2% | -4% | -1% |  | 0 |
-| 2026-11-13 06:20 | PFG | control | other | active | 14 | +1% | -9% | -5% |  | 0 |
-| 2026-11-13 06:20 | MSTR | candidate | other | active | 14 | -1% | -38% | -24% |  | 2 |
-| 2026-11-13 01:09 | AHCO | control | other | active | 14 | +2% | -16% | -8% |  | 0 |
-| 2026-11-13 01:09 | ADEA | control | other | active | 14 | -0% | -24% | -13% |  | 0 |
-| 2026-11-13 01:09 | SLS | candidate | other | active | 14 | +158% | -52% | +54% |  | 2 |
-| 2026-11-13 00:27 | TD | control | other | active | 14 | +0% | -9% | -7% |  | 0 |
-| 2026-11-13 00:27 | MS | control | other | active | 14 | +1% | -15% | -8% |  | 1 |
-| 2026-11-13 00:27 | TTE | control | other | active | 14 | +1% | -8% | -4% |  | 0 |
-| 2026-11-13 00:27 | C | control | other | active | 14 | +1% | -12% | -8% |  | 0 |
-| 2026-11-13 00:27 | IBM | candidate | other | active | 14 | +1% | -10% | -9% |  | 1 |
-| 2026-11-13 00:27 | NFLX | candidate | other | active | 14 | +2% | -12% | -7% |  | 0 |
-| 2026-11-12 21:20 | MRK | control | other | active | 14 | +2% | -12% | -10% |  | 1 |
-| 2026-11-12 21:20 | PG | control | other | active | 14 | +3% | -4% | -0% |  | 0 |
-| 2026-11-12 21:20 | CSCO | candidate | other | active | 14 | -4% | -11% | -9% |  | 0 |
-| 2026-11-12 20:54 | CACI | control | other | active | 15 | +2% | -10% | -5% |  | 0 |
-| 2026-11-12 20:54 | AMP | control | other | active | 15 | +2% | -8% | -2% |  | 0 |
-| 2026-11-12 20:54 | MSFT | candidate | other | active | 15 | +1% | -10% | -3% |  | 0 |
-| 2026-11-12 20:43 | TDG | control | other | active | 15 | +3% | -11% | -2% |  | 0 |
-| 2026-11-12 20:43 | FIX | control | other | active | 15 | +4% | -13% | +1% |  | 1 |
-| 2026-11-12 20:43 | ASML | candidate | other | active | 15 | +3% | -19% | -7% |  | 0 |
-| 2026-11-12 18:42 | DJCO | control | other | active | 15 | +3% | -25% | -12% |  | 0 |
-| 2026-11-12 18:42 | NSC | control | other | active | 15 | +1% | -8% | -3% |  | 0 |
-| 2026-11-12 18:42 | AMAT | candidate | other | active | 15 | +1% | -27% | -10% |  | 1 |
-| 2026-11-12 18:15 | LIN | control | other | active | 15 | +1% | -6% | -3% |  | 1 |
-| 2026-11-12 18:15 | WM | control | other | active | 15 | +2% | -5% | -1% |  | 0 |
-| 2026-11-12 18:15 | GLD | candidate | other | active | 15 | +1% | -12% | -4% |  | 0 |
-| 2026-11-12 17:47 | ELAN | control | other | active | 15 | +2% | -7% | -0% |  | 0 |
-| 2026-11-12 17:47 | KT | control | other | active | 15 | +2% | -17% | -7% |  | 0 |
-| 2026-11-12 17:47 | SMCI | candidate | other | active | 15 | +8% | -28% | -10% |  | 0 |
-| 2026-11-12 17:34 | PMN | control | low_float_runner | active | 15 | +4% | -21% | -14% |  | 1 |
-| 2026-11-12 17:34 | IMUX | control | low_float_runner | active | 15 | +2% | -14% | -5% |  | 1 |
-| 2026-11-12 17:34 | TRT | candidate | low_float_runner | active | 15 | +4% | -37% | -18% |  | 0 |
-| 2026-11-12 17:04 | AUID | control | other | active | 15 | +3% | -34% | -11% |  | 0 |
-| 2026-11-12 17:04 | AIDX | control | other | active | 15 | +6% | -29% | -10% |  | 1 |
-| 2026-11-12 17:04 | PARA | candidate | other | active | 15 | +41% | -87% | -44% |  | 0 |
-| 2026-11-12 16:56 | PCOR | control | other | active | 15 | +1% | -9% | -2% |  | 1 |
-| 2026-11-12 16:56 | BBIO | control | other | active | 15 | +1% | -8% | -3% |  | 1 |
-| 2026-11-12 16:56 | CBRS | candidate | other | active | 15 | +19% | -33% | -7% |  | 1 |
-| 2026-11-12 16:04 | CVM | control | low_float_runner | active | 15 | +71% | -46% | +10% |  | 1 |
-| 2026-11-12 16:04 | NPT | control | low_float_runner | active | 15 | +10% | -13% | +10% |  | 0 |
+| 2026-11-16 15:08 | BKR | control | other | active | 14 | +2% | -9% | -7% |  | 1 |
+| 2026-11-16 15:08 | SYY | control | other | active | 14 | +3% |  | +1% |  | 2 |
+| 2026-11-16 15:08 | HOOD | candidate | other | active | 14 | +1% | -19% | -17% |  | 0 |
+| 2026-11-16 07:17 | JBHT | control | other | active | 14 | +0% | -8% | -6% |  | 0 |
+| 2026-11-16 07:17 | PRU | control | other | active | 14 | +1% | -6% | -5% |  | 2 |
+| 2026-11-16 07:17 | WMT | candidate | other | active | 14 | +2% |  | +0% |  | 2 |
+| 2026-11-15 23:05 | MKL | control | other | active | 14 | +1% | -3% | -2% |  | 1 |
+| 2026-11-15 23:05 | FIX | control | other | active | 14 | +8% | -14% | -5% |  | 1 |
+| 2026-11-15 23:05 | ASML | candidate | other | active | 14 | -2% | -15% | -14% |  | 0 |
+| 2026-11-15 21:05 | GIB | control | other | active | 14 | +1% | -5% | -3% |  | 0 |
+| 2026-11-15 21:05 | NVT | control | other | active | 14 | +2% | -16% | -10% |  | 0 |
+| 2026-11-15 21:05 | COIN | candidate | other | active | 14 | -2% | -23% | -19% |  | 0 |
+| 2026-11-15 07:52 | MANH | control | other | active | 14 | +1% | -6% | -6% |  | 0 |
+| 2026-11-15 07:52 | MATX | control | other | active | 14 | +4% | -14% | -4% |  | 1 |
+| 2026-11-15 07:52 | TSM | candidate | other | active | 14 | -2% | -17% | -19% |  | 2 |
+| 2026-11-14 23:53 | PDFS | control | other | active | 14 | +2% | -20% | -18% |  | 0 |
+| 2026-11-14 23:53 | PTA | control | other | active | 14 | +0% | -3% | -2% |  | 0 |
+| 2026-11-14 23:53 | DXYZ | candidate | other | active | 14 | +6% | -19% | -10% |  | 0 |
+| 2026-11-14 03:08 | WST | control | other | active | 14 | +1% | -14% | -6% |  | 0 |
+| 2026-11-14 03:08 | WAB | control | other | active | 14 | -0% | -10% | -10% |  | 1 |
+| 2026-11-14 03:08 | LHX | candidate | other | active | 14 | +3% | -7% | -5% |  | 1 |
+| 2026-11-14 02:06 | DLR | control | other | active | 14 | -1% | -11% | -11% |  | 0 |
+| 2026-11-14 02:06 | WMS | control | other | active | 14 | -0% | -12% | -12% |  | 0 |
+| 2026-11-14 02:06 | WMT | candidate | other | active | 14 | +2% |  | +0% |  | 2 |
+| 2026-11-14 01:03 | CCZ | control | other | active | 10 | +0% |  | +0% |  | 0 |
+| 2026-11-14 01:03 | APH | control | other | active | 14 | +2% | -14% | -10% |  | 1 |
+| 2026-11-14 01:03 | HSBC | candidate | other | active | 14 | +1% | -12% | -10% |  | 14 |
+| 2026-11-14 00:36 | ALG | control | other | active | 14 | +0% | -10% | -10% |  | 0 |
+| 2026-11-14 00:36 | NGG | control | other | active | 14 | +1% | -6% | -5% |  | 5 |
+| 2026-11-14 00:36 | DHS | candidate | other | active | 14 | +0% | -6% | -5% |  | 0 |
+| 2026-11-13 23:41 | VTMX | control | other | active | 14 | +1% | -10% | -8% |  | 1 |
+| 2026-11-13 23:41 | LAUR | control | other | active | 14 | +2% | -11% | -8% |  | 0 |
+| 2026-11-13 23:41 | NWS | candidate | other | active | 14 | +1% | -9% | -7% |  | 10 |
+| 2026-11-13 22:10 | OMDA | control | other | active | 14 | +4% | -24% | -17% |  | 1 |
+| 2026-11-13 22:10 | MCHB | control | other | active | 14 | +2% | -7% | -3% |  | 1 |
+| 2026-11-13 22:10 | ATC | candidate | other | active | 14 | -7% | -14% | -20% |  | 0 |
+| 2026-11-13 19:02 | BURL | control | other | active | 15 | +4% | -10% | +1% |  | 1 |
+| 2026-11-13 19:02 | VSEC | control | other | active | 15 | +3% | -11% | -0% |  | 0 |
+| 2026-11-13 19:02 | IWM | candidate | other | active | 15 | +1% | -8% | -5% |  | 0 |
+| 2026-11-13 16:24 | ROLR | control | low_float_runner | active | 15 | +8% | -39% | -24% |  | 1 |
+| 2026-11-13 16:24 | KLXE | control | other | active | 15 | +13% | -35% | -3% |  | 1 |
+| 2026-11-13 16:24 | XLAB | candidate | other | active | 15 | +49% | -58% | -28% |  | 0 |
+| 2026-11-13 15:04 | RMD | control | other | active | 15 | +2% | -6% | -2% |  | 1 |
+| 2026-11-13 15:04 | VRSN | control | other | active | 15 | +1% | -6% | -3% |  | 0 |
+| 2026-11-13 15:04 | TSLA | candidate | other | active | 15 | +3% | -15% | -4% |  | 0 |
+| 2026-11-13 14:07 | WIA | control | other | active | 15 | -0% | -2% | -2% |  | 0 |
+| 2026-11-13 14:07 | MFIC | control | other | active | 15 | +1% | -4% | -3% |  | 0 |
+| 2026-11-13 14:07 | SMU | candidate | other | active | 15 | -1% | -64% | -40% |  | 0 |
+| 2026-11-13 13:30 | ACXP | control | low_float_runner | active | 15 | +3% | -15% | -4% |  | 2 |
+| 2026-11-13 13:30 | LGPS | control | other | active | 15 | +6% | -16% | -8% |  | 0 |
+| 2026-11-13 13:30 | AIMD | candidate | other | active | 15 | +60% | -45% | +22% |  | 3 |
+| 2026-11-13 13:15 | CB | control | other | active | 15 | +3% | -4% | -0% |  | 0 |
+| 2026-11-13 13:15 | BKNG | control | other | active | 15 | +1% | -12% | -9% |  | 1 |
+| 2026-11-13 13:15 | ARM | candidate | other | active | 15 | -0% | -28% | -12% |  | 1 |
+| 2026-11-13 10:58 | SCCO | control | other | active | 15 | +0% | -22% | -15% |  | 0 |
+| 2026-11-13 10:58 | TD | control | other | active | 15 | +0% | -9% | -7% |  | 0 |
+| 2026-11-13 10:58 | CRWD | candidate | other | active | 15 | +9% | -24% | +3% |  | 2 |
+| 2026-11-13 06:20 | BDX | control | other | active | 15 | +2% | -4% | -1% |  | 0 |
+| 2026-11-13 06:20 | PFG | control | other | active | 15 | +1% | -9% | -5% |  | 0 |
+| 2026-11-13 06:20 | MSTR | candidate | other | active | 15 | -1% | -38% | -24% |  | 2 |
+| 2026-11-13 01:09 | AHCO | control | other | active | 15 | +2% | -16% | -8% |  | 0 |
+| 2026-11-13 01:09 | ADEA | control | other | active | 15 | -0% | -24% | -13% |  | 0 |
+| 2026-11-13 01:09 | SLS | candidate | other | active | 15 | +158% | -52% | +54% |  | 2 |
+| 2026-11-13 00:27 | TD | control | other | active | 15 | +0% | -9% | -7% |  | 0 |
+| 2026-11-13 00:27 | MS | control | other | active | 15 | +1% | -15% | -8% |  | 1 |
+| 2026-11-13 00:27 | TTE | control | other | active | 15 | +1% | -8% | -4% |  | 0 |
+| 2026-11-13 00:27 | C | control | other | active | 15 | +1% | -12% | -8% |  | 0 |
+| 2026-11-13 00:27 | IBM | candidate | other | active | 15 | +1% | -10% | -9% |  | 1 |
+| 2026-11-13 00:27 | NFLX | candidate | other | active | 15 | +2% | -12% | -7% |  | 0 |
+| 2026-11-12 21:20 | MRK | control | other | active | 15 | +2% | -12% | -10% |  | 1 |
+| 2026-11-12 21:20 | PG | control | other | active | 15 | +3% | -4% | -0% |  | 0 |
+| 2026-11-12 21:20 | CSCO | candidate | other | active | 15 | -4% | -11% | -9% |  | 0 |
+| 2026-11-12 20:54 | CACI | control | other | active | 16 | +2% | -10% | -5% |  | 0 |
+| 2026-11-12 20:54 | AMP | control | other | active | 16 | +2% | -8% | -2% |  | 0 |
+| 2026-11-12 20:54 | MSFT | candidate | other | active | 16 | +1% | -10% | -3% |  | 0 |
+| 2026-11-12 20:43 | TDG | control | other | active | 16 | +3% | -11% | -2% |  | 0 |
+| 2026-11-12 20:43 | FIX | control | other | active | 16 | +4% | -13% | +1% |  | 1 |
+| 2026-11-12 20:43 | ASML | candidate | other | active | 16 | +3% | -19% | -7% |  | 0 |
+| 2026-11-12 18:42 | DJCO | control | other | active | 16 | +3% | -25% | -12% |  | 0 |
+| 2026-11-12 18:42 | NSC | control | other | active | 16 | +1% | -8% | -3% |  | 0 |
+| 2026-11-12 18:42 | AMAT | candidate | other | active | 16 | +1% | -27% | -10% |  | 1 |
+| 2026-11-12 18:15 | LIN | control | other | active | 16 | +1% | -6% | -3% |  | 1 |
+| 2026-11-12 18:15 | WM | control | other | active | 16 | +2% | -5% | -1% |  | 0 |
+| 2026-11-12 18:15 | GLD | candidate | other | active | 16 | +1% | -12% | -4% |  | 0 |
+| 2026-11-12 17:47 | ELAN | control | other | active | 16 | +2% | -7% | -0% |  | 0 |
+| 2026-11-12 17:47 | KT | control | other | active | 16 | +2% | -17% | -7% |  | 0 |
+| 2026-11-12 17:47 | SMCI | candidate | other | active | 16 | +8% | -28% | -10% |  | 0 |
+| 2026-11-12 17:34 | PMN | control | low_float_runner | active | 16 | +4% | -21% | -14% |  | 1 |
+| 2026-11-12 17:34 | IMUX | control | low_float_runner | active | 16 | +2% | -14% | -5% |  | 1 |
+| 2026-11-12 17:34 | TRT | candidate | low_float_runner | active | 16 | +4% | -37% | -18% |  | 0 |
+| 2026-11-12 17:04 | AUID | control | other | active | 16 | +3% | -34% | -11% |  | 0 |
+| 2026-11-12 17:04 | AIDX | control | other | active | 16 | +6% | -29% | -10% |  | 1 |
+| 2026-11-12 17:04 | PARA | candidate | other | active | 16 | +41% | -87% | -44% |  | 0 |
+| 2026-11-12 16:56 | PCOR | control | other | active | 16 | +1% | -9% | -2% |  | 1 |
+| 2026-11-12 16:56 | BBIO | control | other | active | 16 | +1% | -8% | -3% |  | 1 |
+| 2026-11-12 16:56 | CBRS | candidate | other | active | 16 | +19% | -33% | -7% |  | 1 |
+| 2026-11-12 16:04 | CVM | control | low_float_runner | active | 16 | +71% | -46% | +10% |  | 1 |
+| 2026-11-12 16:04 | NPT | control | low_float_runner | active | 16 | +10% | -13% | +10% |  | 0 |
 | 2026-11-12 16:04 | PLCE | candidate | other | active | 15 | +28% | -86% | -48% |  | 3 |
-| 2026-11-12 14:43 | REPL | control | other | active | 15 | +3% | -16% | -8% |  | 0 |
-| 2026-11-12 14:43 | MUJ | control | other | active | 15 | +1% | -6% | -4% |  | 0 |
-| 2026-11-12 14:43 | LUNR | candidate | other | active | 15 | +5% | -45% | -28% |  | 0 |
-| 2026-11-12 05:40 | NNDM | control | other | active | 15 | +0% | -22% | -14% |  | 2 |
-| 2026-11-12 05:40 | TII | control | other | active | 15 | +5% | -39% | -23% |  | 1 |
-| 2026-11-12 05:40 | SLI | candidate | other | active | 15 | +1% | -36% | -21% |  | 2 |
-| 2026-11-12 05:14 | RNR | control | other | active | 15 | +1% | -6% | -2% |  | 2 |
-| 2026-11-12 05:14 | TLN | control | other | active | 15 | +4% | -17% | -4% |  | 1 |
-| 2026-11-12 05:14 | AMD | candidate | other | active | 15 | +3% | -38% | -8% |  | 2 |
-| 2026-11-12 03:27 | LXEH | control | low_float_runner | active | 15 | +10% | -17% | +10% |  | 0 |
-| 2026-11-12 03:27 | JUNS | control | low_float_runner | active | 15 | +9% | -49% | -29% |  | 0 |
-| 2026-11-12 03:27 | NXXT | candidate | low_float_runner | active | 15 | -2% | -66% | -51% |  | 1 |
-| 2026-11-12 01:54 | UBSI | control | other | active | 15 | +0% | -5% | -2% |  | 0 |
-| 2026-11-12 01:54 | GJS | control | other | active | 15 | +2% | -2% | +2% |  | 0 |
-| 2026-11-12 01:54 | GME | candidate | other | active | 15 | +7% | -6% | +6% |  | 0 |
-| 2026-11-12 01:02 | CAVA | control | other | active | 15 | +0% | -18% | -12% |  | 0 |
-| 2026-11-12 01:02 | EXEL | control | other | active | 15 | +1% | -9% | -2% |  | 0 |
-| 2026-11-12 01:02 | NBTB | control | other | active | 15 | +0% | -6% | -2% |  | 0 |
-| 2026-11-12 01:02 | HYMC | control | other | active | 15 | -3% | -35% | -18% |  | 0 |
-| 2026-11-12 01:02 | NYT | candidate | other | active | 15 | +4% | -9% | -0% |  | 0 |
-| 2026-11-12 01:02 | OUST | candidate | other | active | 15 | +2% | -42% | -22% |  | 0 |
-| 2026-11-11 15:26 | ISRG | control | other | active | 16 | +1% | -12% | -4% |  | 0 |
-| 2026-11-11 15:26 | LAD | control | other | active | 16 | +5% | -10% | -3% |  | 0 |
-| 2026-11-11 15:26 | MSFT | candidate | other | active | 16 | +3% | -11% | -3% |  | 0 |
-| 2026-11-11 12:32 | BR | control | other | active | 16 | +2% | -8% | -2% |  | 0 |
-| 2026-11-11 12:32 | PCAR | control | other | active | 16 | +4% | -7% | -0% |  | 0 |
-| 2026-11-11 12:32 | NBIS | candidate | other | active | 16 | +4% | -53% | -31% |  | 2 |
+| 2026-11-12 14:43 | REPL | control | other | active | 16 | +3% | -16% | -8% |  | 0 |
+| 2026-11-12 14:43 | MUJ | control | other | active | 16 | +1% | -6% | -4% |  | 0 |
+| 2026-11-12 14:43 | LUNR | candidate | other | active | 16 | +5% | -45% | -28% |  | 0 |
+| 2026-11-12 05:40 | NNDM | control | other | active | 16 | +0% | -22% | -14% |  | 2 |
+| 2026-11-12 05:40 | TII | control | other | active | 16 | +5% | -39% | -23% |  | 1 |
+| 2026-11-12 05:40 | SLI | candidate | other | active | 16 | +1% | -36% | -21% |  | 2 |
+| 2026-11-12 05:14 | RNR | control | other | active | 16 | +1% | -6% | -2% |  | 2 |
+| 2026-11-12 05:14 | TLN | control | other | active | 16 | +4% | -17% | -4% |  | 1 |
+| 2026-11-12 05:14 | AMD | candidate | other | active | 16 | +3% | -38% | -8% |  | 2 |
+| 2026-11-12 03:27 | LXEH | control | low_float_runner | active | 16 | +10% | -17% | +10% |  | 0 |
+| 2026-11-12 03:27 | JUNS | control | low_float_runner | active | 16 | +9% | -49% | -29% |  | 0 |
+| 2026-11-12 03:27 | NXXT | candidate | low_float_runner | active | 16 | -2% | -66% | -51% |  | 1 |
+| 2026-11-12 01:54 | UBSI | control | other | active | 16 | +0% | -5% | -2% |  | 0 |
+| 2026-11-12 01:54 | GJS | control | other | active | 16 | +2% | -2% | +2% |  | 0 |
+| 2026-11-12 01:54 | GME | candidate | other | active | 16 | +7% | -6% | +6% |  | 0 |
+| 2026-11-12 01:02 | CAVA | control | other | active | 16 | +0% | -18% | -12% |  | 0 |
+| 2026-11-12 01:02 | EXEL | control | other | active | 16 | +1% | -9% | -2% |  | 0 |
+| 2026-11-12 01:02 | NBTB | control | other | active | 16 | +0% | -6% | -2% |  | 0 |
+| 2026-11-12 01:02 | HYMC | control | other | active | 16 | -3% | -35% | -18% |  | 0 |
+| 2026-11-12 01:02 | NYT | candidate | other | active | 16 | +4% | -9% | -0% |  | 0 |
+| 2026-11-12 01:02 | OUST | candidate | other | active | 16 | +2% | -42% | -22% |  | 0 |
+| 2026-11-11 15:26 | ISRG | control | other | active | 17 | +1% | -12% | -4% |  | 0 |
+| 2026-11-11 15:26 | LAD | control | other | active | 17 | +5% | -10% | -3% |  | 0 |
+| 2026-11-11 15:26 | MSFT | candidate | other | active | 17 | +3% | -11% | -3% |  | 0 |
+| 2026-11-11 12:32 | BR | control | other | active | 17 | +2% | -8% | -2% |  | 0 |
+| 2026-11-11 12:32 | PCAR | control | other | active | 17 | +4% | -7% | -0% |  | 0 |
+| 2026-11-11 12:32 | NBIS | candidate | other | active | 17 | +4% | -53% | -31% |  | 2 |
 | 2026-11-11 07:39 | MIAC | control | other | active | 16 | +0% | -0% | -0% |  | 0 |
-| 2026-11-11 07:39 | FTRE | control | other | active | 16 | +1% | -15% | -8% |  | 0 |
-| 2026-11-11 07:39 | NVDL | candidate | other | active | 16 | +8% | -53% | -17% |  | 0 |
-| 2026-11-10 21:21 | FLYW | control | other | active | 16 | +1% | -8% | -5% |  | 0 |
-| 2026-11-10 21:21 | BGC | control | other | active | 16 | +3% | -4% | +0% |  | 1 |
-| 2026-11-10 21:21 | RGTI | candidate | other | active | 16 | +13% | -47% | -26% |  | 0 |
-| 2026-11-10 20:00 | RYAN | control | other | active | 17 | +2% | -6% | +1% |  | 0 |
-| 2026-11-10 20:00 | ROL | control | other | active | 17 | +3% | -7% | +2% |  | 0 |
-| 2026-11-10 20:00 | CRWV | candidate | other | active | 17 | +31% | -40% | +5% |  | 1 |
-| 2026-11-10 19:20 | ED | control | other | active | 17 | +3% | -5% | +2% |  | 2 |
-| 2026-11-10 19:20 | DRI | control | other | active | 17 | +2% | -4% | +1% |  | 0 |
-| 2026-11-10 19:20 | MSTR | candidate | other | active | 17 | +5% | -39% | -14% |  | 2 |
-| 2026-11-10 17:08 | HLT | control | other | active | 17 | +1% | -7% | -0% |  | 0 |
-| 2026-11-10 17:08 | CI | control | other | active | 17 | +1% | -12% | -0% |  | 0 |
-| 2026-11-10 17:08 | GLD | candidate | other | active | 17 | +1% | -14% | -4% |  | 0 |
-| 2026-11-10 16:24 | DOV | control | other | active | 17 | +1% | -10% | -3% |  | 0 |
-| 2026-11-10 16:24 | XPO | control | other | active | 17 | +4% | -13% | +2% |  | 0 |
-| 2026-11-10 16:24 | TTWO | candidate | other | active | 17 | +8% | -16% | -3% |  | 1 |
-| 2026-11-10 15:44 | PH | control | other | active | 17 | +3% | -12% | -2% |  | 0 |
-| 2026-11-10 15:44 | AMGN | control | other | active | 17 | +2% | -8% | -0% |  | 0 |
-| 2026-11-10 15:44 | GEV | candidate | other | active | 17 | +9% | -20% | -1% |  | 0 |
+| 2026-11-11 07:39 | FTRE | control | other | active | 17 | +1% | -15% | -8% |  | 0 |
+| 2026-11-11 07:39 | NVDL | candidate | other | active | 17 | +8% | -53% | -17% |  | 0 |
+| 2026-11-10 21:21 | FLYW | control | other | active | 17 | +1% | -8% | -5% |  | 0 |
+| 2026-11-10 21:21 | BGC | control | other | active | 17 | +3% | -4% | +0% |  | 1 |
+| 2026-11-10 21:21 | RGTI | candidate | other | active | 17 | +13% | -47% | -26% |  | 0 |
+| 2026-11-10 20:00 | RYAN | control | other | active | 18 | +2% | -6% | +1% |  | 0 |
+| 2026-11-10 20:00 | ROL | control | other | active | 18 | +3% | -7% | +2% |  | 0 |
+| 2026-11-10 20:00 | CRWV | candidate | other | active | 18 | +31% | -40% | +5% |  | 1 |
+| 2026-11-10 19:20 | ED | control | other | active | 18 | +3% | -5% | +2% |  | 2 |
+| 2026-11-10 19:20 | DRI | control | other | active | 18 | +2% | -4% | +1% |  | 0 |
+| 2026-11-10 19:20 | MSTR | candidate | other | active | 18 | +5% | -39% | -14% |  | 2 |
+| 2026-11-10 17:08 | HLT | control | other | active | 18 | +1% | -7% | -0% |  | 0 |
+| 2026-11-10 17:08 | CI | control | other | active | 18 | +1% | -12% | -0% |  | 0 |
+| 2026-11-10 17:08 | GLD | candidate | other | active | 18 | +1% | -14% | -4% |  | 0 |
+| 2026-11-10 16:24 | DOV | control | other | active | 18 | +1% | -10% | -3% |  | 0 |
+| 2026-11-10 16:24 | XPO | control | other | active | 18 | +4% | -13% | +2% |  | 0 |
+| 2026-11-10 16:24 | TTWO | candidate | other | active | 18 | +8% | -16% | -3% |  | 1 |
+| 2026-11-10 15:44 | PH | control | other | active | 18 | +3% | -12% | -2% |  | 0 |
+| 2026-11-10 15:44 | AMGN | control | other | active | 18 | +2% | -8% | -0% |  | 0 |
+| 2026-11-10 15:44 | GEV | candidate | other | active | 18 | +9% | -20% | -1% |  | 0 |
 | 2026-11-10 14:52 | ANT | candidate | unknown | no_price | 0 |  |  |  |  |  |
-| 2026-11-09 23:23 | CSAI | control | low_float_runner | active | 17 | -10% | -77% | -35% |  | 1 |
-| 2026-11-09 23:23 | RUBI | control | low_float_runner | active | 17 | -27% | -58% | -58% |  | 2 |
-| 2026-11-09 23:23 | MSS | candidate | other | active | 17 | +5% | -36% | -21% |  | 1 |
-| 2026-11-09 22:33 | COLB | control | other | active | 17 | +0% | -8% | -2% |  | 1 |
-| 2026-11-09 22:33 | FHN | control | other | active | 17 | +1% | -9% | -1% |  | 0 |
-| 2026-11-09 22:33 | ASTS | candidate | other | active | 17 | -1% | -39% | -23% |  | 3 |
-| 2026-11-09 22:18 | TDG | control | other | active | 17 | +4% | -12% | -1% |  | 1 |
-| 2026-11-09 22:18 | MPWR | control | other | active | 17 | +9% | -28% | -5% |  | 0 |
-| 2026-11-09 22:18 | EZGO | control | low_float_runner | active | 17 | -4% | -27% | -16% |  | 0 |
-| 2026-11-09 22:18 | GNPX | control | low_float_runner | active | 17 | +16% | -40% | -8% |  | 0 |
-| 2026-11-09 22:18 | ASML | candidate | other | active | 17 | +3% | -21% | -8% |  | 0 |
-| 2026-11-09 22:18 | IVF | candidate | low_float_runner | active | 17 | +21% | -42% | +4% |  | 1 |
-| 2026-11-09 21:25 | PAY | control | other | active | 17 | +2% | -12% | +0% |  | 0 |
-| 2026-11-09 21:25 | ASB | control | other | active | 17 | +1% | -7% | -1% |  | 0 |
-| 2026-11-09 21:25 | XYZ | control | other | active | 17 | +1% | -22% | -6% |  | 0 |
-| 2026-11-09 21:25 | FTS | control | other | active | 17 | +1% | -4% | +1% |  | 0 |
-| 2026-11-09 21:25 | HIMS | candidate | other | active | 17 | +0% | -35% | -17% |  | 0 |
-| 2026-11-09 21:25 | RKLB | candidate | other | active | 17 | +24% | -38% | +4% |  | 0 |
-| 2026-11-09 21:11 | WPP | control | other | active | 17 | +1% | -10% | -1% |  | 0 |
-| 2026-11-09 21:11 | MAT | control | other | active | 17 | +4% | -16% | -2% |  | 0 |
-| 2026-11-09 21:11 | TTD | candidate | other | active | 17 | -13% | -19% | -21% |  | 0 |
-| 2026-11-09 20:48 | AUBN | control | other | active | 18 | +2% | -12% | -1% |  | 1 |
-| 2026-11-09 20:48 | RGS | control | other | active | 18 | +1% | -28% | -5% |  | 1 |
-| 2026-11-09 20:48 | LBTYK | control | other | active | 18 | +10% | -10% | +9% |  | 1 |
-| 2026-11-09 20:48 | CCU | control | other | active | 18 | +2% | -11% | -0% |  | 0 |
-| 2026-11-09 20:48 | OMH | candidate | other | active | 18 | +169% | -97% | -86% |  | 1 |
-| 2026-11-09 20:48 | ONDS | candidate | other | active | 18 | +2% | -39% | -14% |  | 2 |
-| 2026-11-09 15:56 | AIT | control | other | active | 18 | +3% | -10% | +1% |  | 0 |
-| 2026-11-09 15:56 | PVLA | control | other | active | 18 | +2% | -22% | -14% |  | 1 |
-| 2026-11-09 15:56 | AVGO | candidate | other | active | 18 | +16% | -25% | +9% |  | 0 |
-| 2026-11-09 15:04 | GXO | control | other | active | 18 | +1% | -10% | -4% |  | 1 |
-| 2026-11-09 15:04 | BETA | control | other | active | 18 | +5% | -44% | -15% |  | 0 |
-| 2026-11-09 15:04 | NNN | candidate | other | active | 18 | +2% | -5% | -0% |  | 0 |
-| 2026-11-09 13:52 | MFC | control | other | active | 18 | +2% | -9% | +1% |  | 1 |
-| 2026-11-09 13:52 | BUD | control | other | active | 18 | +3% | -9% | +1% |  | 0 |
-| 2026-11-09 13:52 | CVS | candidate | other | active | 18 | +7% | -14% | +5% |  | 0 |
-| 2026-11-09 11:01 | FLR | control | other | active | 18 | +11% | -17% | +5% |  | 0 |
-| 2026-11-09 11:01 | FR | control | other | active | 18 | +3% | -5% | +3% |  | 0 |
-| 2026-11-09 11:01 | NYT | candidate | other | active | 18 | +7% | -8% | +6% |  | 0 |
-| 2026-11-09 00:16 | LCII | control | other | active | 18 | +4% | -6% | +0% |  | 4 |
-| 2026-11-09 00:16 | PEN | control | other | active | 18 | +1% | -1% | +1% |  | 0 |
-| 2026-11-09 00:16 | NVDA | candidate | other | active | 18 | -5% | -31% | -14% |  | 2 |
-| 2026-11-07 11:05 | CPB | control | other | active | 18 | -0% | -6% | -2% |  | 1 |
-| 2026-11-07 11:05 | RF | control | other | active | 18 | +3% | -9% | +2% |  | 0 |
-| 2026-11-07 11:05 | GME | candidate | other | active | 18 | +6% | -5% | +3% |  | 0 |
-| 2026-11-07 03:40 | EXE | control | other | active | 18 | +5% | -10% | +5% |  | 0 |
-| 2026-11-07 03:40 | KDP | control | other | active | 18 | +5% | -11% | -1% |  | 1 |
-| 2026-11-07 03:40 | RKLB | candidate | other | active | 18 | +27% | -38% | +15% |  | 1 |
-| 2026-11-07 02:18 | TMCI | control | other | active | 18 | +32% | -31% | +28% |  | 0 |
-| 2026-11-07 02:18 | RCKT | control | other | active | 18 | +8% | -25% | -4% |  | 1 |
-| 2026-11-07 02:18 | SPCE | candidate | other | active | 18 | +7% | -68% | -33% |  | 2 |
-| 2026-11-06 20:47 | TALO | control | other | active | 19 | +8% | -10% | +7% |  | 0 |
-| 2026-11-06 20:47 | LBTYA | control | other | active | 19 | +9% | -9% | +8% |  | 1 |
-| 2026-11-06 20:47 | LUNR | candidate | other | active | 19 | +40% | -45% | +25% |  | 1 |
-| 2026-11-06 18:22 | CNTB | control | other | active | 19 | +12% | -31% | -7% |  | 1 |
-| 2026-11-06 18:22 | TRX | control | other | active | 19 | +9% | -34% | -4% |  | 0 |
-| 2026-11-06 18:22 | VIVK | candidate | other | active | 19 | +88% | -80% | -55% |  | 2 |
-| 2026-11-06 18:13 | BSVN | control | other | active | 19 | +3% | -7% | +1% |  | 0 |
-| 2026-11-06 18:13 | MGA | control | other | active | 19 | +1% | -8% | -1% |  | 1 |
-| 2026-11-06 18:13 | ORCL | candidate | other | active | 19 | +15% | -24% | +12% |  | 0 |
-| 2026-11-06 18:01 | ZLAB | control | other | active | 19 | +14% | -31% | +3% |  | 0 |
-| 2026-11-06 18:01 | PFS | control | other | active | 19 | +3% | -9% | +0% |  | 0 |
-| 2026-11-06 18:01 | GRND | candidate | other | active | 19 | +8% | -10% | +7% |  | 0 |
-| 2026-11-06 16:54 | NXPI | control | other | active | 19 | +10% | -17% | +7% |  | 2 |
-| 2026-11-06 16:54 | SPG | control | other | active | 19 | +4% | -6% | +3% |  | 0 |
-| 2026-11-06 16:54 | WDC | candidate | other | active | 19 | +22% | -23% | +19% |  | 1 |
-| 2026-11-06 15:46 | JBSS | control | other | active | 19 | +6% | -4% | +3% |  | 1 |
-| 2026-11-06 15:46 | LBRX | control | other | active | 19 | +16% | -16% | +8% |  | 0 |
-| 2026-11-06 15:46 | INOD | candidate | other | active | 19 | +14% | -32% | +2% |  | 0 |
-| 2026-11-06 14:52 | EGO | control | other | active | 19 | +10% | -35% | -8% |  | 0 |
-| 2026-11-06 14:52 | ALGM | control | other | active | 19 | +15% | -23% | +12% |  | 0 |
-| 2026-11-06 14:52 | DKNG | candidate | other | active | 19 | +16% | -22% | +12% |  | 0 |
-| 2026-11-06 09:05 | CCAP | control | other | active | 19 | +10% | -6% | +7% |  | 2 |
-| 2026-11-06 09:05 | DCH | control | other | active | 19 | +8% | -23% | +3% |  | 1 |
-| 2026-11-06 09:05 | KORU | candidate | other | active | 19 | +25% | -51% | +13% |  | 0 |
-| 2026-11-06 07:56 | KBR | control | other | active | 19 | +4% | -21% | -7% |  | 3 |
-| 2026-11-06 07:56 | WHD | control | other | active | 19 | +14% | -10% | +12% |  | 0 |
-| 2026-11-06 07:56 | ESTA | control | other | active | 19 | +11% | -9% | +7% |  | 0 |
-| 2026-11-06 07:56 | WFG | control | other | active | 19 | +1% | -11% | -5% |  | 0 |
-| 2026-11-06 07:56 | ASTS | candidate | other | active | 19 | +24% | -41% | +12% |  | 5 |
-| 2026-11-06 07:56 | TQQQ | candidate | other | active | 19 | +21% | -36% | +17% |  | 0 |
-| 2026-11-06 04:28 | GP | control | other | active | 19 | +137% | -45% | +98% |  | 1 |
-| 2026-11-06 04:28 | AIRE | control | other | active | 19 | +9% | -25% | -3% |  | 2 |
-| 2026-11-06 04:28 | LABT | candidate | other | active | 19 | -4% | -61% | -30% |  | 2 |
-| 2026-11-06 03:36 | KRC | control | other | active | 19 | +2% | -7% | -1% |  | 0 |
-| 2026-11-06 03:36 | AROC | control | other | active | 19 | +10% | -14% | +2% |  | 1 |
-| 2026-11-06 03:36 | UVXY | candidate | other | active | 19 | +0% | -29% | -25% |  | 0 |
-| 2026-11-06 02:44 | TDG | control | other | active | 19 | +6% | -12% | +1% |  | 1 |
-| 2026-11-06 02:44 | CSL | control | other | active | 19 | +6% | -6% | +4% |  | 0 |
-| 2026-11-06 02:44 | QQQ | candidate | other | active | 19 | +7% | -13% | +6% |  | 0 |
-| 2026-11-06 00:59 | FRHC | control | other | active | 19 | +4% | -28% | -11% |  | 0 |
-| 2026-11-06 00:59 | THO | control | other | active | 19 | +1% | -10% | -6% |  | 0 |
-| 2026-11-06 00:59 | WST | control | other | active | 19 | +8% | -11% | +7% |  | 0 |
-| 2026-11-06 00:59 | CVCO | control | other | active | 19 | +6% | -10% | -0% |  | 0 |
-| 2026-11-06 00:59 | EWY | candidate | other | active | 19 | +13% | -19% | +9% |  | 0 |
-| 2026-11-06 00:59 | SPY | candidate | other | active | 19 | +4% | -10% | +3% |  | 0 |
-| 2026-11-05 23:26 | DTE | control | other | active | 19 | +4% | -4% | +3% |  | 2 |
-| 2026-11-05 23:26 | DVA | control | other | active | 19 | -1% | -21% | -11% |  | 0 |
-| 2026-11-05 23:26 | SGOV | candidate | other | active | 19 | +0% | +0% | +0% |  | 0 |
-| 2026-11-05 23:10 | TEL | control | other | active | 19 | +9% | -11% | +6% |  | 0 |
-| 2026-11-05 23:10 | AZN | control | other | active | 19 | +2% | -8% | -1% |  | 4 |
-| 2026-11-05 23:10 | VTI | candidate | other | active | 19 | +5% | -10% | +4% |  | 0 |
-| 2026-11-05 22:33 | BX | control | other | active | 19 | +5% | -12% | -0% |  | 0 |
-| 2026-11-05 22:33 | SNOW | control | other | active | 19 | +16% | -19% | +12% |  | 0 |
-| 2026-11-05 22:33 | HBM | control | other | active | 19 | +12% | -31% | +5% |  | 2 |
-| 2026-11-05 22:33 | HRB | control | other | active | 19 | -2% | -15% | -8% |  | 2 |
-| 2026-11-05 22:33 | ABNB | candidate | other | active | 19 | +6% | -15% | -3% |  | 0 |
-| 2026-11-05 22:33 | IONQ | candidate | other | active | 19 | +33% | -44% | +13% |  | 1 |
-| 2026-11-05 22:19 | ROP | control | other | active | 19 | -1% | -6% | -3% |  | 0 |
-| 2026-11-05 22:19 | NEU | control | other | active | 19 | +2% | -2% | +1% |  | 0 |
-| 2026-11-05 22:19 | VOO | candidate | other | active | 19 | +4% | -10% | +4% |  | 0 |
+| 2026-11-09 23:23 | CSAI | control | low_float_runner | active | 18 | -10% | -77% | -35% |  | 1 |
+| 2026-11-09 23:23 | RUBI | control | low_float_runner | active | 18 | -27% | -58% | -58% |  | 2 |
+| 2026-11-09 23:23 | MSS | candidate | other | active | 18 | +5% | -36% | -21% |  | 1 |
+| 2026-11-09 22:33 | COLB | control | other | active | 18 | +0% | -8% | -2% |  | 1 |
+| 2026-11-09 22:33 | FHN | control | other | active | 18 | +1% | -9% | -1% |  | 0 |
+| 2026-11-09 22:33 | ASTS | candidate | other | active | 18 | -1% | -39% | -23% |  | 3 |
+| 2026-11-09 22:18 | TDG | control | other | active | 18 | +4% | -12% | -1% |  | 1 |
+| 2026-11-09 22:18 | MPWR | control | other | active | 18 | +9% | -28% | -5% |  | 0 |
+| 2026-11-09 22:18 | EZGO | control | low_float_runner | active | 18 | -4% | -27% | -16% |  | 0 |
+| 2026-11-09 22:18 | GNPX | control | low_float_runner | active | 18 | +16% | -40% | -8% |  | 0 |
+| 2026-11-09 22:18 | ASML | candidate | other | active | 18 | +3% | -21% | -8% |  | 0 |
+| 2026-11-09 22:18 | IVF | candidate | low_float_runner | active | 18 | +21% | -42% | +4% |  | 1 |
+| 2026-11-09 21:25 | PAY | control | other | active | 18 | +2% | -12% | +0% |  | 0 |
+| 2026-11-09 21:25 | ASB | control | other | active | 18 | +1% | -7% | -1% |  | 0 |
+| 2026-11-09 21:25 | XYZ | control | other | active | 18 | +1% | -22% | -6% |  | 0 |
+| 2026-11-09 21:25 | FTS | control | other | active | 18 | +1% | -4% | +1% |  | 0 |
+| 2026-11-09 21:25 | HIMS | candidate | other | active | 18 | +0% | -35% | -17% |  | 0 |
+| 2026-11-09 21:25 | RKLB | candidate | other | active | 18 | +24% | -38% | +4% |  | 0 |
+| 2026-11-09 21:11 | WPP | control | other | active | 18 | +1% | -10% | -1% |  | 0 |
+| 2026-11-09 21:11 | MAT | control | other | active | 18 | +4% | -16% | -2% |  | 0 |
+| 2026-11-09 21:11 | TTD | candidate | other | active | 18 | -13% | -19% | -21% |  | 0 |
+| 2026-11-09 20:48 | AUBN | control | other | active | 19 | +2% | -12% | -1% |  | 1 |
+| 2026-11-09 20:48 | RGS | control | other | active | 19 | +1% | -28% | -5% |  | 1 |
+| 2026-11-09 20:48 | LBTYK | control | other | active | 19 | +10% | -10% | +9% |  | 1 |
+| 2026-11-09 20:48 | CCU | control | other | active | 19 | +2% | -11% | -0% |  | 0 |
+| 2026-11-09 20:48 | OMH | candidate | other | active | 19 | +169% | -97% | -86% |  | 1 |
+| 2026-11-09 20:48 | ONDS | candidate | other | active | 19 | +2% | -39% | -14% |  | 2 |
+| 2026-11-09 15:56 | AIT | control | other | active | 19 | +3% | -10% | +1% |  | 0 |
+| 2026-11-09 15:56 | PVLA | control | other | active | 19 | +2% | -22% | -14% |  | 1 |
+| 2026-11-09 15:56 | AVGO | candidate | other | active | 19 | +16% | -25% | +9% |  | 0 |
+| 2026-11-09 15:04 | GXO | control | other | active | 19 | +1% | -10% | -4% |  | 1 |
+| 2026-11-09 15:04 | BETA | control | other | active | 19 | +5% | -44% | -15% |  | 0 |
+| 2026-11-09 15:04 | NNN | candidate | other | active | 19 | +2% | -5% | -0% |  | 0 |
+| 2026-11-09 13:52 | MFC | control | other | active | 19 | +2% | -9% | +1% |  | 1 |
+| 2026-11-09 13:52 | BUD | control | other | active | 19 | +3% | -9% | +1% |  | 0 |
+| 2026-11-09 13:52 | CVS | candidate | other | active | 19 | +7% | -14% | +5% |  | 0 |
+| 2026-11-09 11:01 | FLR | control | other | active | 19 | +11% | -17% | +5% |  | 0 |
+| 2026-11-09 11:01 | FR | control | other | active | 19 | +3% | -5% | +3% |  | 0 |
+| 2026-11-09 11:01 | NYT | candidate | other | active | 19 | +7% | -8% | +6% |  | 0 |
+| 2026-11-09 00:16 | LCII | control | other | active | 19 | +4% | -6% | +0% |  | 4 |
+| 2026-11-09 00:16 | PEN | control | other | active | 19 | +1% | -1% | +1% |  | 0 |
+| 2026-11-09 00:16 | NVDA | candidate | other | active | 19 | -5% | -31% | -14% |  | 2 |
+| 2026-11-07 11:05 | CPB | control | other | active | 19 | -0% | -6% | -2% |  | 1 |
+| 2026-11-07 11:05 | RF | control | other | active | 19 | +3% | -9% | +2% |  | 0 |
+| 2026-11-07 11:05 | GME | candidate | other | active | 19 | +6% | -5% | +3% |  | 0 |
+| 2026-11-07 03:40 | EXE | control | other | active | 19 | +5% | -10% | +5% |  | 0 |
+| 2026-11-07 03:40 | KDP | control | other | active | 19 | +5% | -11% | -1% |  | 1 |
+| 2026-11-07 03:40 | RKLB | candidate | other | active | 19 | +27% | -38% | +15% |  | 1 |
+| 2026-11-07 02:18 | TMCI | control | other | active | 19 | +32% | -31% | +28% |  | 0 |
+| 2026-11-07 02:18 | RCKT | control | other | active | 19 | +8% | -25% | -4% |  | 1 |
+| 2026-11-07 02:18 | SPCE | candidate | other | active | 19 | +7% | -68% | -33% |  | 2 |
+| 2026-11-06 20:47 | TALO | control | other | done | 20 | +8% | -10% | +7% | -3% | 0 |
+| 2026-11-06 20:47 | LBTYA | control | other | done | 20 | +9% | -9% | +8% | +7% | 1 |
+| 2026-11-06 20:47 | LUNR | candidate | other | done | 20 | +40% | -45% | +25% | +0% | 1 |
+| 2026-11-06 18:22 | CNTB | control | other | done | 20 | +12% | -31% | -7% | -6% | 1 |
+| 2026-11-06 18:22 | TRX | control | other | done | 20 | +9% | -34% | -4% | -16% | 0 |
+| 2026-11-06 18:22 | VIVK | candidate | other | done | 20 | +88% | -80% | -55% | -84% | 2 |
+| 2026-11-06 18:13 | BSVN | control | other | done | 20 | +3% | -7% | +1% | -6% | 0 |
+| 2026-11-06 18:13 | MGA | control | other | done | 20 | +1% | -8% | -1% | +3% | 1 |
+| 2026-11-06 18:13 | ORCL | candidate | other | done | 20 | +15% | -24% | +12% | -14% | 0 |
+| 2026-11-06 18:01 | ZLAB | control | other | done | 20 | +14% | -31% | +3% | -7% | 0 |
+| 2026-11-06 18:01 | PFS | control | other | done | 20 | +3% | -9% | +0% | -9% | 0 |
+| 2026-11-06 18:01 | GRND | candidate | other | done | 20 | +8% | -10% | +7% | +13% | 0 |
+| 2026-11-06 16:54 | NXPI | control | other | done | 20 | +10% | -17% | +7% | +8% | 2 |
+| 2026-11-06 16:54 | SPG | control | other | done | 20 | +4% | -6% | +3% | +2% | 0 |
+| 2026-11-06 16:54 | WDC | candidate | other | done | 20 | +22% | -23% | +19% | +20% | 1 |
+| 2026-11-06 15:46 | JBSS | control | other | done | 20 | +6% | -4% | +3% | +9% | 1 |
+| 2026-11-06 15:46 | LBRX | control | other | done | 20 | +16% | -16% | +8% | +11% | 0 |
+| 2026-11-06 15:46 | INOD | candidate | other | done | 20 | +14% | -32% | +2% | -12% | 0 |
+| 2026-11-06 14:52 | EGO | control | other | done | 20 | +10% | -35% | -8% | -9% | 0 |
+| 2026-11-06 14:52 | ALGM | control | other | done | 20 | +15% | -23% | +12% | +8% | 0 |
+| 2026-11-06 14:52 | DKNG | candidate | other | done | 20 | +16% | -22% | +12% | +3% | 0 |
+| 2026-11-06 09:05 | CCAP | control | other | done | 20 | +10% | -6% | +7% | +2% | 2 |
+| 2026-11-06 09:05 | DCH | control | other | done | 20 | +8% | -23% | +3% | -7% | 1 |
+| 2026-11-06 09:05 | KORU | candidate | other | done | 20 | +25% | -51% | +13% | +6% | 0 |
+| 2026-11-06 07:56 | KBR | control | other | done | 20 | +4% | -21% | -7% | -1% | 3 |
+| 2026-11-06 07:56 | WHD | control | other | done | 20 | +14% | -10% | +12% | +14% | 0 |
+| 2026-11-06 07:56 | ESTA | control | other | done | 20 | +11% | -9% | +7% | +9% | 0 |
+| 2026-11-06 07:56 | WFG | control | other | done | 20 | +1% | -11% | -5% | -1% | 0 |
+| 2026-11-06 07:56 | ASTS | candidate | other | done | 20 | +24% | -41% | +12% | -9% | 5 |
+| 2026-11-06 07:56 | TQQQ | candidate | other | done | 20 | +21% | -36% | +17% | -3% | 0 |
+| 2026-11-06 04:28 | GP | control | other | done | 20 | +137% | -45% | +98% | +147% | 1 |
+| 2026-11-06 04:28 | AIRE | control | other | done | 20 | +9% | -25% | -3% | +25% | 2 |
+| 2026-11-06 04:28 | LABT | candidate | other | done | 20 | -4% | -61% | -30% | -69% | 2 |
+| 2026-11-06 03:36 | KRC | control | other | done | 20 | +2% | -7% | -1% | -6% | 0 |
+| 2026-11-06 03:36 | AROC | control | other | done | 20 | +10% | -14% | +2% | +7% | 1 |
+| 2026-11-06 03:36 | UVXY | candidate | other | done | 20 | +0% | -29% | -25% | -14% | 0 |
+| 2026-11-06 02:44 | TDG | control | other | done | 20 | +6% | -12% | +1% | +2% | 1 |
+| 2026-11-06 02:44 | CSL | control | other | done | 20 | +6% | -6% | +4% | +11% | 0 |
+| 2026-11-06 02:44 | QQQ | candidate | other | done | 20 | +7% | -13% | +6% | +0% | 0 |
+| 2026-11-06 00:59 | FRHC | control | other | done | 20 | +4% | -28% | -11% | -27% | 0 |
+| 2026-11-06 00:59 | THO | control | other | done | 20 | +1% | -10% | -6% | -10% | 0 |
+| 2026-11-06 00:59 | WST | control | other | done | 20 | +8% | -11% | +7% | -5% | 0 |
+| 2026-11-06 00:59 | CVCO | control | other | done | 20 | +6% | -10% | -0% | +9% | 0 |
+| 2026-11-06 00:59 | EWY | candidate | other | done | 20 | +13% | -19% | +9% | +11% | 0 |
+| 2026-11-06 00:59 | SPY | candidate | other | done | 20 | +4% | -10% | +3% | -1% | 0 |
+| 2026-11-05 23:26 | DTE | control | other | done | 20 | +4% | -4% | +3% | +2% | 2 |
+| 2026-11-05 23:26 | DVA | control | other | done | 20 | -1% | -21% | -11% | -15% | 0 |
+| 2026-11-05 23:26 | SGOV | candidate | other | done | 20 | +0% | +0% | +0% | +0% | 0 |
+| 2026-11-05 23:10 | TEL | control | other | done | 20 | +9% | -11% | +6% | +5% | 0 |
+| 2026-11-05 23:10 | AZN | control | other | done | 20 | +2% | -8% | -1% | +1% | 4 |
+| 2026-11-05 23:10 | VTI | candidate | other | done | 20 | +5% | -10% | +4% | +0% | 0 |
+| 2026-11-05 22:33 | BX | control | other | done | 20 | +5% | -12% | -0% | +2% | 0 |
+| 2026-11-05 22:33 | SNOW | control | other | done | 20 | +16% | -19% | +12% | +10% | 0 |
+| 2026-11-05 22:33 | HBM | control | other | done | 20 | +12% | -31% | +5% | -4% | 2 |
+| 2026-11-05 22:33 | HRB | control | other | done | 20 | -2% | -15% | -8% | -11% | 2 |
+| 2026-11-05 22:33 | ABNB | candidate | other | done | 20 | +6% | -15% | -3% | -3% | 0 |
+| 2026-11-05 22:33 | IONQ | candidate | other | done | 20 | +33% | -44% | +13% | +14% | 1 |
+| 2026-11-05 22:19 | ROP | control | other | done | 20 | -1% | -6% | -3% | +0% | 0 |
+| 2026-11-05 22:19 | NEU | control | other | done | 20 | +2% | -2% | +1% | +2% | 0 |
+| 2026-11-05 22:19 | VOO | candidate | other | done | 20 | +4% | -10% | +4% | -0% | 0 |
 | 2026-11-05 22:06 | ANT | candidate | unknown | no_price | 0 |  |  |  |  |  |
-| 2026-11-05 21:12 | MCO | control | other | active | 19 | +1% | -10% | -2% |  | 1 |
-| 2026-11-05 21:12 | NOC | control | other | active | 19 | +7% | -5% | +5% |  | 0 |
-| 2026-11-05 21:12 | SNDK | candidate | other | active | 19 | +25% | -47% | +16% |  | 1 |
+| 2026-11-05 21:12 | MCO | control | other | done | 20 | +1% | -10% | -2% | -5% | 1 |
+| 2026-11-05 21:12 | NOC | control | other | done | 20 | +7% | -5% | +5% | +12% | 0 |
+| 2026-11-05 21:12 | SNDK | candidate | other | done | 20 | +25% | -47% | +16% | +1% | 1 |
 | 2026-11-05 20:49 | MCFT | control | other | done | 20 | +11% | -13% | +2% | +4% | 1 |
 | 2026-11-05 20:49 | CPRI | control | other | done | 20 | +3% | -16% | -1% | -15% | 1 |
 | 2026-11-05 20:49 | ROPE | candidate | other | done | 20 | +2% | -5% | +2% | +0% | 0 |
@@ -624,7 +627,7 @@ Updated 2026-12-04T11:21:31Z. Each candidate and control is followed for 20 trad
 | 2026-11-04 15:47 | DUOL | candidate | other | done | 20 | +5% | -13% | -7% | -10% | 0 |
 | 2026-11-04 15:47 | VST | candidate | other | done | 20 | +13% | -15% | +10% | +12% | 4 |
 | 2026-11-04 15:35 | NEE | control | other | done | 20 | +3% | -8% | -1% | +0% | 1 |
-| 2026-11-04 15:35 | CCZ | control | other | active | 17 | +0% | -2% | -2% |  | 0 |
+| 2026-11-04 15:35 | CCZ | control | other | active | 18 | +0% | -2% | -2% |  | 0 |
 | 2026-11-04 15:35 | UBER | candidate | other | done | 20 | +1% | -8% | -2% | -8% | 0 |
 | 2026-11-04 14:40 | ALMS | control | other | done | 20 | +1% | -35% | -4% | -27% | 1 |
 | 2026-11-04 14:40 | AMBP | control | other | done | 20 | +3% | -11% | +0% | -3% | 0 |
