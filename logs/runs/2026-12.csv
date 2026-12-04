@@ -3713,3 +3713,13 @@ run_id,run_started_at_utc,stream,mode,after_utc,fetched,new,pages,complete,curso
 47250836066,2026-12-04T02:20:52Z,smallstreetbets/comments,feed,2026-11-26T02:20:52Z,0,0,0,0,2026-11-17T17:48:25Z,,,HTTP 404 for Reddit RSS comments r/smallstreetbets
 47250836066,2026-12-04T02:20:52Z,pennystocks/comments,feed,2026-11-26T02:20:52Z,0,0,0,0,2026-11-17T17:48:47Z,,,HTTP 404 for Reddit RSS comments r/pennystocks
 47250836066,2026-12-04T02:20:52Z,wallstreetbets/comments,late,2026-12-02T23:22:17Z,0,0,0,0,,,,"HTTP 422 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
+47252560243,2026-12-04T02:34:07Z,pennystocks/posts,live,2026-12-03T19:50:06Z,6,0,1,1,2026-12-03T22:50:06Z,14.5,,
+47252560243,2026-12-04T02:34:07Z,smallstreetbets/posts,live,2026-12-03T23:14:01Z,4,2,1,1,2026-12-04T02:30:36Z,10.0,374.8,
+47252560243,2026-12-04T02:34:07Z,wallstreetbets/posts,live,2026-12-03T23:19:52Z,36,4,1,1,2026-12-04T02:26:19Z,15.0,721.2,
+47252560243,2026-12-04T02:34:07Z,pennystocks/comments,live,2026-12-03T23:04:31Z,2,0,1,1,2026-12-03T23:34:31Z,2569.5,,
+47252560243,2026-12-04T02:34:07Z,smallstreetbets/comments,live,2026-12-04T01:44:02Z,2,0,1,1,2026-12-04T02:14:02Z,76.5,,
+47252560243,2026-12-04T02:34:07Z,wallstreetbets/comments,live,2026-12-04T01:40:24Z,23,15,1,1,2026-12-04T02:22:22Z,308.0,921.3,
+47252560243,2026-12-04T02:34:07Z,wallstreetbets/comments,feed,2026-11-26T02:34:07Z,0,0,0,0,2026-11-17T17:47:31Z,,,HTTP 404 for Reddit RSS comments r/wallstreetbets
+47252560243,2026-12-04T02:34:07Z,smallstreetbets/comments,feed,2026-11-26T02:34:07Z,0,0,0,0,2026-11-17T17:48:25Z,,,HTTP 404 for Reddit RSS comments r/smallstreetbets
+47252560243,2026-12-04T02:34:07Z,pennystocks/comments,feed,2026-11-26T02:34:07Z,0,0,0,0,2026-11-17T17:48:47Z,,,HTTP 404 for Reddit RSS comments r/pennystocks
+47252560243,2026-12-04T02:34:07Z,wallstreetbets/comments,late,2026-12-02T23:22:17Z,0,0,0,0,,,,"HTTP 422 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
