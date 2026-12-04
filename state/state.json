@@ -26,8 +26,8 @@
     "ECC": {
       "episode_id": "ECC-20261204T004107Z",
       "first_flagged_at": 1796344867.9964411,
-      "last_flagged_at": 1796359747.3278456,
-      "n_flags": 20,
+      "last_flagged_at": 1796360526.3293805,
+      "n_flags": 21,
       "peak_mentions": 16,
       "peak_z": 3.92,
       "reasons_seen": [
@@ -37,8 +37,8 @@
     "IONQ": {
       "episode_id": "IONQ-20261204T004107Z",
       "first_flagged_at": 1796344867.9964411,
-      "last_flagged_at": 1796359747.3278456,
-      "n_flags": 20,
+      "last_flagged_at": 1796360526.3293805,
+      "n_flags": 21,
       "peak_mentions": 10,
       "peak_z": 9.429,
       "reasons_seen": [
@@ -59,8 +59,8 @@
     "MSTR": {
       "episode_id": "MSTR-20261204T004107Z",
       "first_flagged_at": 1796344867.9964411,
-      "last_flagged_at": 1796359747.3278456,
-      "n_flags": 20,
+      "last_flagged_at": 1796360526.3293805,
+      "n_flags": 21,
       "peak_mentions": 62,
       "peak_z": 3.256,
       "reasons_seen": [
@@ -69,10 +69,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1796359747.3597147,
-    "new_docs": 4,
-    "run_id": "47269042007",
-    "started_at": 1796359613.7075467
+    "finished_at": 1796360526.3530655,
+    "new_docs": 34,
+    "run_id": "47270575723",
+    "started_at": 1796360408.775699
   },
   "late_done_for": "2026-12-02",
   "live_since": 1791153669.8332794,
@@ -84,7 +84,7 @@
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796359623.1732628,
+      "last_complete_at": 1796360417.8103175,
       "last_error": "Arctic Shift's archive stalled at 2026-12-04T03:59:42Z",
       "last_error_at": 1796358828.1808956
     },
@@ -95,18 +95,18 @@
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796359619.3084466,
+      "last_complete_at": 1796360413.3812642,
       "last_error": "Arctic Shift's archive stalled at 2026-12-04T03:59:42Z",
       "last_error_at": 1796358820.7027395
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796354453,
+      "cursor": 1796359538,
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796359624.1419415,
+      "last_complete_at": 1796360418.970814,
       "last_error": "Arctic Shift's archive stalled at 2026-12-04T03:59:42Z",
       "last_error_at": 1796358829.5712416
     },
@@ -117,29 +117,29 @@
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796359620.5397577,
+      "last_complete_at": 1796360414.7365353,
       "last_error": "Arctic Shift's archive stalled at 2026-12-04T03:59:42Z",
       "last_error_at": 1796358822.1026828
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796359535,
+      "cursor": 1796360119,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796359625.2648613,
+      "last_complete_at": 1796360422.7565608,
       "last_error": "Arctic Shift's archive stalled at 2026-12-04T03:59:42Z",
       "last_error_at": 1796358830.7017715
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796359422,
+      "cursor": 1796360203,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796359621.943142,
+      "last_complete_at": 1796360416.4160204,
       "last_error": "Arctic Shift's archive stalled at 2026-12-04T03:59:42Z",
       "last_error_at": 1796358826.354253
     }
