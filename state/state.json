@@ -1,17 +1,6 @@
 {
   "daily_done_for": "2026-12-03",
   "episodes": {
-    "ALAB": {
-      "episode_id": "ALAB-20261203T004610Z",
-      "first_flagged_at": 1796258770.2526147,
-      "last_flagged_at": 1796259210.0263288,
-      "n_flags": 2,
-      "peak_mentions": 10,
-      "peak_z": 6.246,
-      "reasons_seen": [
-        "mention_spike"
-      ]
-    },
     "ASML": {
       "episode_id": "ASML-20261203T005330Z",
       "first_flagged_at": 1796259210.0263288,
@@ -37,8 +26,8 @@
     "ECC": {
       "episode_id": "ECC-20261204T004107Z",
       "first_flagged_at": 1796344867.9964411,
-      "last_flagged_at": 1796345406.9693344,
-      "n_flags": 2,
+      "last_flagged_at": 1796346270.414932,
+      "n_flags": 3,
       "peak_mentions": 16,
       "peak_z": 3.92,
       "reasons_seen": [
@@ -48,8 +37,8 @@
     "IONQ": {
       "episode_id": "IONQ-20261204T004107Z",
       "first_flagged_at": 1796344867.9964411,
-      "last_flagged_at": 1796345406.9693344,
-      "n_flags": 2,
+      "last_flagged_at": 1796346270.414932,
+      "n_flags": 3,
       "peak_mentions": 10,
       "peak_z": 9.429,
       "reasons_seen": [
@@ -70,8 +59,8 @@
     "LAES": {
       "episode_id": "LAES-20261204T004107Z",
       "first_flagged_at": 1796344867.9964411,
-      "last_flagged_at": 1796345406.9693344,
-      "n_flags": 2,
+      "last_flagged_at": 1796346270.414932,
+      "n_flags": 3,
       "peak_mentions": 40,
       "peak_z": 2.174,
       "reasons_seen": [
@@ -81,20 +70,20 @@
     "MSTR": {
       "episode_id": "MSTR-20261204T004107Z",
       "first_flagged_at": 1796344867.9964411,
-      "last_flagged_at": 1796345406.9693344,
-      "n_flags": 2,
+      "last_flagged_at": 1796346270.414932,
+      "n_flags": 3,
       "peak_mentions": 61,
-      "peak_z": 3.013,
+      "peak_z": 3.028,
       "reasons_seen": [
         "mention_spike"
       ]
     }
   },
   "last_run": {
-    "finished_at": 1796345407.0022597,
-    "new_docs": 0,
-    "run_id": "47238294683",
-    "started_at": 1796345080.2640133
+    "finished_at": 1796346270.44556,
+    "new_docs": 20,
+    "run_id": "47239716188",
+    "started_at": 1796345889.4075806
   },
   "late": {
     "after": {
@@ -119,69 +108,69 @@
   "streams": {
     "pennystocks/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1796340871,
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796344252.0322187,
-      "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
-      "last_error_at": 1796345146.5305002
+      "last_error": "Arctic Shift's archive stalled at 2026-12-04T00:36:28Z",
+      "last_error_at": 1796345901.3463626
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1796338206,
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796344247.401493,
-      "last_error": "HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'}",
-      "last_error_at": 1796345146.530333
+      "last_error": "Arctic Shift's archive stalled at 2026-12-04T00:36:28Z",
+      "last_error_at": 1796345894.3694189
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1796341816,
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796344253.4195733,
-      "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
-      "last_error_at": 1796345146.5305333
+      "last_error": "Arctic Shift's archive stalled at 2026-12-04T00:36:28Z",
+      "last_error_at": 1796345903.24027
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1796340942,
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796344248.8066914,
-      "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
-      "last_error_at": 1796345146.530421
+      "last_error": "Arctic Shift's archive stalled at 2026-12-04T00:36:28Z",
+      "last_error_at": 1796345896.0897858
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
-      "cursor": 1796343996,
+      "consecutive_errors": 0,
+      "cursor": 1796344588,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796344254.6405306,
-      "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
-      "last_error_at": 1796345146.530565
+      "last_error": "Arctic Shift's archive stalled at 2026-12-04T00:36:28Z",
+      "last_error_at": 1796345904.544637
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
-      "cursor": 1796344137,
+      "consecutive_errors": 0,
+      "cursor": 1796345697,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796344250.3925457,
-      "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
-      "last_error_at": 1796345146.530464
+      "last_error": "Arctic Shift's archive stalled at 2026-12-04T00:36:28Z",
+      "last_error_at": 1796345900.0600543
     }
   },
   "symbols_refresh_errors": 0,
