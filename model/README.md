@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-04T00:18:10Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-04T00:58:11Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-11-30)
 
@@ -19,6 +19,10 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 
 | Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
 |---|---|---|---|---|---|---|
+| 2026-12-04 00:41 | ECC | other | 0.3% | 0.0% | 0% / 0% / 0% / 0% | All documents discuss cryptographic concepts (ECC, RSA, quantum computing) unrelated to the stock Eagle Point Credit Company. |
+| 2026-12-04 00:41 | IONQ | other | 3.5% | 0.1% | 100% / 20% / 0% / 0% | Users discuss IONQ, with some urging purchases and others shorting or selling. |
+| 2026-12-04 00:41 | LAES | other | **35%** | 0.6% | 100% / 22% / 5.0% / 0% | Users discuss LAES stock, citing post-quantum security news and price surges, with mixed bullish hype and bearish warnings. |
+| 2026-12-04 00:41 | MSTR | other | 1.4% | 0.1% | 100% / 2.5% / 7.5% / 0% | Chatter discusses MSTR price drops, shorting, and skepticism about the stock's value and potential for a dump. |
 | 2026-12-03 00:53 | ASML | other | 0.4% | 0.0% | 100% / 29% / 0% / 21% | Users discuss ASML's role in chip manufacturing, China's supply chain, and a fabricated news story about a massive machine purchase. |
 | 2026-12-03 00:53 | CRM | other | 0.2% | 0.0% | 100% / 0% / 0% / 0% | Users discuss CRM's earnings beat and subsequent price drop, debating the validity of the move and comparing it to SNOW. |
 | 2026-12-03 00:46 | ALAB | other | 2.2% | 0.2% | 100% / 10% / 0% / 30% | Users discuss ALAB's potential S&P 500 inclusion and subsequent price movements. |
