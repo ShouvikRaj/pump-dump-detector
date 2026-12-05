@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-04T00:58:11Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-05T00:17:25Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-11-30)
 
@@ -19,6 +19,8 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 
 | Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
 |---|---|---|---|---|---|---|
+| 2026-12-04 23:12 | VTI | other | 0.2% | 0.0% | 100% / 0% / 0% / 0% | Users discuss VTI as a safe, long-term index fund investment, contrasting it with riskier assets. |
+| 2026-12-04 20:23 | ORCL | other | 0.5% | 0.0% | 100% / 0% / 0% / 0% | Chatter discusses ORCL price levels, potential CDS ETFs, and unrelated OpenAI news. |
 | 2026-12-04 00:41 | ECC | other | 0.3% | 0.0% | 0% / 0% / 0% / 0% | All documents discuss cryptographic concepts (ECC, RSA, quantum computing) unrelated to the stock Eagle Point Credit Company. |
 | 2026-12-04 00:41 | IONQ | other | 3.5% | 0.1% | 100% / 20% / 0% / 0% | Users discuss IONQ, with some urging purchases and others shorting or selling. |
 | 2026-12-04 00:41 | LAES | other | **35%** | 0.6% | 100% / 22% / 5.0% / 0% | Users discuss LAES stock, citing post-quantum security news and price surges, with mixed bullish hype and bearish warnings. |
@@ -59,12 +61,12 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 182 | 15 | 8.2% | 20 | 55% | 73% | 0.63 | 6.7x | 0.74 | 0.90 |
+| all candidates | 189 | 15 | 7.9% | 20 | 55% | 73% | 0.63 | 6.9x | 0.74 | 0.90 |
 | low float runner | 6 | 3 | 50% | 5 | 60% | 100% | 0.75 | 1.2x | 1.00 | 1.00 |
-| other | 176 | 12 | 6.8% | 15 | 53% | 67% | 0.59 | 7.8x | 0.65 | 0.89 |
+| other | 183 | 12 | 6.6% | 15 | 53% | 67% | 0.59 | 8.1x | 0.65 | 0.89 |
 | pump types together | 6 | 3 | 50% | 5 | 60% | 100% | 0.75 | 1.2x | 1.00 | 1.00 |
 | weeks of 2026-11-02 to 2026-11-09 | 148 | 11 | 7.4% | 13 | 62% | 73% | 0.67 | 8.3x | 0.69 | 0.89 |
-| weeks of 2026-11-16 to 2026-11-23 | 33 | 3 | 9.1% | 6 | 33% | 67% | 0.44 | 3.7x | 0.79 | 0.94 |
+| weeks of 2026-11-16 to 2026-11-23 | 40 | 3 | 7.5% | 6 | 33% | 67% | 0.44 | 4.4x | 0.78 | 0.95 |
 | weeks of 2026-11-30 to 2026-11-30 | 1 | 1 | 100% | 1 | 100% | 100% | 1.00 | 1.0x | 1.00 | - |
 
 | Model | AP | Precision | Recall | F1 |
@@ -75,7 +77,7 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Robustness check | Result | Detail |
 |---|---|---|
-| beats the base rate | pass | precision 55% vs base rate 8.2%; AP 0.74 |
+| beats the base rate | pass | precision 55% vs base rate 7.9%; AP 0.74 |
 | separate periods | not enough data | needs 3 positives in each of three blocks of weeks |
 | per pump type | not enough data | needs 5 positives in a pump type |
 | beats the control group | pass | flagged 47% vs their controls 2.9% |
