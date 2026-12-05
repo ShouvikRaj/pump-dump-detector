@@ -1,6 +1,6 @@
 # Stage 3 tracking
 
-Updated 2026-12-05T03:54:28Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
+Updated 2026-12-05T22:53:00Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Status | Sessions | Max high, 5 sessions | Drop from that peak, 10 after | Close after 5 | Close after 20 | 8-Ks by 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -1148,7 +1148,7 @@ Updated 2026-12-05T03:54:28Z. Each candidate and control is followed for 20 trad
 | 2026-10-22 17:45 | AAOI | candidate | other | done | 20 | +22% | -45% | +22% | -40% | 0 |
 | 2026-10-22 17:45 | ORCL | candidate | other | done | 20 | +20% | -26% | +16% | -8% | 1 |
 | 2026-10-22 17:45 | TOGI | candidate | otc_penny | done | 20 | +9% | -8% | +9% | -4% | 0 |
-| 2026-10-22 17:45 | XXII | candidate | other | done | 20 | +76% | -92% | -61% | -97% | 3 |
+| 2026-10-22 17:45 | XXII | candidate | other | done | 20 | +76% | -93% | -61% | -97% | 3 |
 | 2026-10-22 16:39 | MWH | control | other | done | 20 | +8% | -3% | +8% | +25% | 0 |
 | 2026-10-22 16:39 | BBUC | control | other | done | 20 | +2% | -4% | +1% | +1% | 0 |
 | 2026-10-22 16:39 | FPS | candidate | other | done | 20 | +19% | -40% | +19% | -12% | 2 |
@@ -1287,7 +1287,7 @@ Updated 2026-12-05T03:54:28Z. Each candidate and control is followed for 20 trad
 | 2026-10-16 21:20 | OGEN | control | other | done | 20 | +0% | -21% | -7% | -55% | 0 |
 | 2026-10-16 21:20 | AMCI | control | low_float_runner | done | 20 | +4% | -28% | -21% | -62% | 0 |
 | 2026-10-16 21:20 | CSBR | control | low_float_runner | done | 20 | +10% | -10% | +0% | +0% | 0 |
-| 2026-10-16 21:20 | SGRX | candidate | other | done | 20 | -15% | -47% | -50% | -95% | 3 |
+| 2026-10-16 21:20 | SGRX | candidate | other | done | 20 | -15% | -47% | -50% | -54% | 3 |
 | 2026-10-16 21:20 | XLAB | candidate | other | done | 20 | +101% | -69% | +39% | -11% | 0 |
 | 2026-10-16 20:40 | UI | control | other | done | 20 | +2% | -13% | -2% | +11% | 0 |
 | 2026-10-16 20:40 | WEX | control | other | done | 20 | +9% | -11% | +8% | -1% | 1 |
