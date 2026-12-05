@@ -74,5 +74,6 @@ why the drop is measured only over sessions after the peak's.
   session's `k` is now at least 1 + the sessions already stored before it, and those two rows were set to k=10 by hand.
 - On a split day Yahoo's bar and its split list can disagree for a day: XXII (2026-11-05), PARA (11-23) and OPEX
   (12-02) were served post-split bars before the split was listed, and SGRX (11-13) had the split listed while its bar
-  was still pre-split (found by Stage 4). A new bar whose open or close is 4x above or below the last stored close now
+  was still pre-split (found by Stage 4). A new bar whose open or close is 4x above or below the last stored close (the
+  flag price for session 1) now
   waits until the next day's run and is then stored as served; the 5 bars were rescaled by hand on 2026-12-05.

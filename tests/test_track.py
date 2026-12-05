@@ -148,6 +148,15 @@ def test_a_split_day_bar_waits_until_yahoos_split_list_catches_up(tmp_path):
         ("2026-10-07", "3", "4.0", "10.0"), ("2026-10-08", "4", "4.0", "10.0")]
 
 
+def test_the_first_session_is_checked_against_the_flag_price(tmp_path):
+    # a flag the evening before a 1-for-10 reverse split, with the post-split bar served before the split is listed
+    bars = [(t, o * 10, h * 10, lo * 10, c * 10, v) for t, o, h, lo, c, v in path_bars([4.0])]
+    ds, src, clock, _ = setup(tmp_path, [snap()], [("GET", "https://query1.finance.yahoo.com", [(200, chart_json(bars))])],
+                              et(2026, 10, 5, 18))
+    track.run_track(ds, src, clock=clock.time)
+    assert ds.read_csv(track.DAILY) == []
+
+
 def test_a_real_5x_jump_is_stored_a_day_later(tmp_path):
     bars = path_bars([1.0, 1.0, 5.0, 5.5])
     ds, src, clock, _ = setup(tmp_path, [snap(price="1.0")], [("GET", "https://query1.finance.yahoo.com", [(200, chart_json(bars))])],

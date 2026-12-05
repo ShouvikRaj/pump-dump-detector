@@ -250,7 +250,7 @@ def run_track(ds: Datastore, src: MarketSources, clock: Callable[[], float] = ti
             s["k"] = max(s["k"], 1 + sum(1 for d in have[sid] if d < s["session"]))
             if s["k"] > SESSIONS:
                 continue
-            if _split_gap(s, last_close.get(sid)) and _close_ts(date.fromisoformat(s["session"])) + SPLIT_HOLD_S > now:
+            if _split_gap(s, last_close.get(sid) or ("flag", _num(snap.get("price_at_flag", "")))) and _close_ts(date.fromisoformat(s["session"])) + SPLIT_HOLD_S > now:
                 # on a split day Yahoo's bar and its split list can disagree for a day (2026-11: XXII, PARA, OPEX
                 # served post-split bars before listing the split; SGRX listed it before the bar changed)
                 summary["warnings"].append(f"{snap['ticker']}: {s['session']} jumps {SPLIT_GAP:g}x or more; held for the next run")
