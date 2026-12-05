@@ -125,8 +125,8 @@
     "SMCI": {
       "episode_id": "SMCI-20261205T005501Z",
       "first_flagged_at": 1796432101.5865939,
-      "last_flagged_at": 1796507827.9155142,
-      "n_flags": 95,
+      "last_flagged_at": 1796508605.5714526,
+      "n_flags": 96,
       "peak_mentions": 19,
       "peak_z": 10.634,
       "reasons_seen": [
@@ -168,10 +168,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1796507827.9456532,
-    "new_docs": 4,
-    "run_id": "47573824977",
-    "started_at": 1796507689.5655909
+    "finished_at": 1796508605.5952625,
+    "new_docs": 31,
+    "run_id": "47575095611",
+    "started_at": 1796508481.088849
   },
   "late_done_for": "2026-12-03",
   "live_since": 1791153669.8332794,
@@ -179,22 +179,22 @@
     "pennystocks/comments": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796505333,
+      "cursor": 1796508199,
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796507699.5973563,
+      "last_complete_at": 1796508496.8957827,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
       "last_error_at": 1796506694.558699
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796505319,
+      "cursor": 1796508180,
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796507695.0251188,
+      "last_complete_at": 1796508487.842869,
       "last_error": "HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'}",
       "last_error_at": 1796506694.558589
     },
@@ -205,7 +205,7 @@
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796507700.985649,
+      "last_complete_at": 1796508498.0137851,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
       "last_error_at": 1796506694.55872
     },
@@ -216,29 +216,29 @@
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796507696.6461778,
+      "last_complete_at": 1796508489.488597,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
       "last_error_at": 1796506694.5586545
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796506926,
+      "cursor": 1796507876,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796507702.74591,
+      "last_complete_at": 1796508499.5637443,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
       "last_error_at": 1796506694.5587385
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796507390,
+      "cursor": 1796508313,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796507697.942308,
+      "last_complete_at": 1796508493.4329643,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
       "last_error_at": 1796506694.5586784
     }
