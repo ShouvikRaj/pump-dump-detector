@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-05T21:43:06Z by run `47572190225`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-05T21:45:03Z by run `47572600288`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -17,9 +17,9 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | ASTS | 2026-12-05 01:01 | mention spike | 3 | 9.43 | 3 | 0 | wallstreetbets 3 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19tn6bdwikvwk/) |
 | GLD | 2026-12-05 00:55 | mention spike | 5 | 5.57 | 3 | 0 | wallstreetbets 5 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yd0nbo/) |
 | SOXS | 2026-12-05 00:55 | mention spike | 3 | 5.14 | 2 | 0 | wallstreetbets 3 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19tn5zn834ade/) |
-| AMD | 2026-12-05 00:55 | mention spike | 10 | 44.86 | 8 | 0 | wallstreetbets 9, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1yd3xix/) |
-| NVDA | 2026-12-05 00:55 | mention spike | 260 | 361.29 | 158 | 0 | wallstreetbets 258, smallstreetbets 2 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydon2c/) |
-| SCHD | 2026-12-05 00:55 | mention spike | 4 | 2.14 | 3 | 0 | wallstreetbets 4 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19tmvtjm24v44/) |
+| AMD | 2026-12-05 00:55 | mention spike | 11 | 44.86 | 9 | 0 | wallstreetbets 10, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1yd3xix/) |
+| NVDA | 2026-12-05 00:55 | mention spike | 260 | 361.43 | 158 | 0 | wallstreetbets 258, smallstreetbets 2 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydon2c/) |
+| SCHD | 2026-12-05 00:55 | mention spike | 2 | 2.43 | 2 | 0 | wallstreetbets 2 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19tmvtjm24v44/) |
 | IBIT | 2026-12-05 00:55 | mention spike | 4 | 3.57 | 4 | 0 | wallstreetbets 4 | Nasdaq | #15 | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19tmxuqv1rl34/) |
 | META | 2026-12-05 00:55 | mention spike | 2 | 10.86 | 2 | 0 | wallstreetbets 2 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19tmw98ngrog5/) |
 
