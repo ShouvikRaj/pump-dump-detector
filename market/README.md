@@ -1,13 +1,24 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-04T23:12:33Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-05T00:56:06Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-558 candidates and 1105 controls so far. Archetypes: other 534, low_float_runner 18, unknown 5, otc_penny 1.
+569 candidates and 1127 controls so far. Archetypes: other 545, low_float_runner 18, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| VOO | 2026-12-05 00:55 | other | listed | 666 | -0.5% | -0.1% | 0.6x |  |  |  |  |
+| SOXS | 2026-12-05 00:55 | other | listed | 48.92 | +5.4% | -12.3% | 1.1x |  |  |  |  |
+| SMCI | 2026-12-05 00:55 | other | listed | 23.89 | -2.6% | +3.2% | 0.6x | 560.0M | 14.9% | 0 |  |
+| SCHD | 2026-12-05 00:55 | other | listed | 35.73 | +0.0% | +0.1% | 0.9x |  |  |  |  |
+| RETO | 2026-12-05 00:55 | other | listed | 0.2354 | -42.3% | -92.6% | 15.1x | 0.2M | 45.4% | 3 |  |
+| NVDA | 2026-12-05 00:55 | other | listed | 133.9 | -3.5% | -7.8% | 0.9x | 23.14B | 1.3% | 0 |  |
+| META | 2026-12-05 00:55 | other | listed | 618 | -1.2% | -0.5% | 0.9x | 2.21B | 2.7% | 9 |  |
+| IBIT | 2026-12-05 00:55 | other | listed | 25.13 | -8.8% | -18.6% | 2.2x |  |  | 0 |  |
+| GLD | 2026-12-05 00:55 | other | listed | 347.1 | +0.0% | +3.7% | 1.2x |  |  | 0 |  |
+| AVGO | 2026-12-05 00:55 | other | listed | 312.5 | -1.5% | +1.5% | 0.8x | 4.72B | 1.2% | 1 |  |
+| AMD | 2026-12-05 00:55 | other | listed | 441.4 | -2.2% | +6.3% | 0.8x | 1.63B | 3.0% | 1 |  |
 | VTI | 2026-12-04 23:12 | other | listed | 359 | -0.2% | +0.1% | 0.8x |  |  |  |  |
 | ORCL | 2026-12-04 20:23 | other | listed | 97.39 | -9.6% | +3.7% | 0.8x | 1.89B | 2.8% | 5 |  |
 | MSTR | 2026-12-04 00:41 | other | listed | 72.1 | +1.6% | -11.3% | 4.1x | 401.8M | 6.8% | 5 |  |
@@ -27,14 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | JEM | 2026-12-02 00:40 | other | listed | 14.37 | +2.4% | +482.2% | 848.9x | 0.1M | 0.9% | 5 |  |
 | IREN | 2026-12-02 00:40 | other | listed | 15.67 | -0.7% | +7.8% | 1.1x | 408.1M | 28.2% | 0 |  |
 | INTC | 2026-12-02 00:40 | other | listed | 61.51 | -1.6% | +4.8% | 0.7x | 4.87B | 3.5% | 0 |  |
-| AVGO | 2026-12-02 00:40 | other | listed | 339.4 | -0.7% | +9.0% | 0.8x | 4.72B | 1.2% | 1 |  |
-| MRVL | 2026-12-01 21:53 | other | listed | 149 | -3.0% | +6.2% | 1.4x | 873.9M | 3.7% | 0 |  |
-| CRDO | 2026-12-01 21:53 | other | listed | 108.1 | -7.6% | -4.4% | 1.8x | 170.9M | 5.2% | 0 |  |
-| CBRS | 2026-12-01 17:14 | other | listed | 123.4 | +24.0% | +20.4% | 0.8x | 152.3M | 16.1% | 0 |  |
-| BE | 2026-12-01 13:41 | other | listed | 205.5 | +6.8% | +35.1% | 1.4x | 290.3M | 7.2% | 0 |  |
-| SPCX | 2026-12-01 00:44 | other | listed | 136.8 | -0.8% | +7.9% | 0.9x | 4.34B | 3.2% | 0 |  |
-| PANW | 2026-12-01 00:44 | other | listed | 395.8 | -2.0% | +17.7% | 1.5x | 815.5M | 2.5% | 0 |  |
-| MSTR | 2026-12-01 00:44 | other | listed | 82.51 | +3.7% | +2.2% | 2.4x | 401.8M | 6.8% | 5 |  |
-| HOOD | 2026-12-01 00:44 | other | listed | 72.06 | +4.0% | +11.5% | 0.9x | 786.2M | 4.7% | 0 |  |
-| GOOGL | 2026-12-01 00:44 | other | listed | 294.5 | -0.2% | +11.3% | 1.7x | 10.95B | 0.7% | 4 |  |
-| GOOG | 2026-12-01 00:44 | other | listed | 291.1 | -0.2% | +10.5% | 1.7x | 10.95B | 0.5% | 4 |  |
