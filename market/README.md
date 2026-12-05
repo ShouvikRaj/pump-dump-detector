@@ -1,13 +1,14 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-05T00:56:06Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-05T01:02:09Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-569 candidates and 1127 controls so far. Archetypes: other 545, low_float_runner 18, unknown 5, otc_penny 1.
+570 candidates and 1129 controls so far. Archetypes: other 546, low_float_runner 18, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| ASTS | 2026-12-05 01:01 | other | listed | 27.22 | -10.4% | +16.8% | 0.6x | 273.6M | 26.1% | 2 |  |
 | VOO | 2026-12-05 00:55 | other | listed | 666 | -0.5% | -0.1% | 0.6x |  |  |  |  |
 | SOXS | 2026-12-05 00:55 | other | listed | 48.92 | +5.4% | -12.3% | 1.1x |  |  |  |  |
 | SMCI | 2026-12-05 00:55 | other | listed | 23.89 | -2.6% | +3.2% | 0.6x | 560.0M | 14.9% | 0 |  |
@@ -37,4 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | MSFT | 2026-12-02 00:40 | other | listed | 476.4 | +0.2% | -3.5% | 1.2x | 7.42B | 0.9% | 2 |  |
 | JEM | 2026-12-02 00:40 | other | listed | 14.37 | +2.4% | +482.2% | 848.9x | 0.1M | 0.9% | 5 |  |
 | IREN | 2026-12-02 00:40 | other | listed | 15.67 | -0.7% | +7.8% | 1.1x | 408.1M | 28.2% | 0 |  |
-| INTC | 2026-12-02 00:40 | other | listed | 61.51 | -1.6% | +4.8% | 0.7x | 4.87B | 3.5% | 0 |  |
