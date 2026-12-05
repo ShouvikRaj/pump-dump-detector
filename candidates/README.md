@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-05T18:41:07Z by run `47554649433`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-05T18:51:05Z by run `47555935099`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -18,9 +18,9 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | GLD | 2026-12-05 00:55 | mention spike | 5 | 5.86 | 3 | 0 | wallstreetbets 5 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yd0nbo/) |
 | SOXS | 2026-12-05 00:55 | mention spike | 4 | 5.0 | 3 | 0 | wallstreetbets 4 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19tn5zn834ade/) |
 | AMD | 2026-12-05 00:55 | mention spike | 15 | 44.0 | 12 | 0 | wallstreetbets 14, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1yd3xix/) |
-| NVDA | 2026-12-05 00:55 | mention spike | 290 | 358.0 | 180 | 0 | wallstreetbets 288, smallstreetbets 2 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydon2c/) |
+| NVDA | 2026-12-05 00:55 | mention spike | 290 | 357.43 | 180 | 0 | wallstreetbets 288, smallstreetbets 2 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydon2c/) |
 | SCHD | 2026-12-05 00:55 | mention spike | 5 | 2.0 | 4 | 0 | wallstreetbets 5 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19tmvtjm24v44/) |
-| IBIT | 2026-12-05 00:55 | mention spike | 5 | 3.57 | 5 | 0 | wallstreetbets 5 | Nasdaq | #7 | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19tmxuqv1rl34/) |
+| IBIT | 2026-12-05 00:55 | mention spike | 5 | 3.57 | 5 | 0 | wallstreetbets 5 | Nasdaq | #9 | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19tmxuqv1rl34/) |
 | META | 2026-12-05 00:55 | mention spike | 3 | 10.71 | 2 | 0 | wallstreetbets 3 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19tmw98ngrog5/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).

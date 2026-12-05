@@ -125,8 +125,8 @@
     "SMCI": {
       "episode_id": "SMCI-20261205T005501Z",
       "first_flagged_at": 1796432101.5865939,
-      "last_flagged_at": 1796496067.6838698,
-      "n_flags": 79,
+      "last_flagged_at": 1796496665.1215389,
+      "n_flags": 80,
       "peak_mentions": 19,
       "peak_z": 10.634,
       "reasons_seen": [
@@ -147,8 +147,8 @@
     "VOO": {
       "episode_id": "VOO-20261205T005501Z",
       "first_flagged_at": 1796432101.5865939,
-      "last_flagged_at": 1796496067.6838698,
-      "n_flags": 79,
+      "last_flagged_at": 1796496665.1215389,
+      "n_flags": 80,
       "peak_mentions": 36,
       "peak_z": 5.085,
       "reasons_seen": [
@@ -158,8 +158,8 @@
     "VTI": {
       "episode_id": "VTI-20261204T231208Z",
       "first_flagged_at": 1796425928.0346458,
-      "last_flagged_at": 1796496067.6838698,
-      "n_flags": 85,
+      "last_flagged_at": 1796496665.1215389,
+      "n_flags": 86,
       "peak_mentions": 15,
       "peak_z": 9.192,
       "reasons_seen": [
@@ -168,10 +168,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1796496067.7158308,
-    "new_docs": 3,
-    "run_id": "47554649433",
-    "started_at": 1796495758.7368653
+    "finished_at": 1796496665.1428254,
+    "new_docs": 17,
+    "run_id": "47555935099",
+    "started_at": 1796496563.6540468
   },
   "late_done_for": "2026-12-03",
   "live_since": 1791153669.8332794,
@@ -183,7 +183,7 @@
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796492585.4188583,
+      "last_complete_at": 1796496572.6301765,
       "last_error": "Arctic Shift's archive stalled at 2026-12-05T17:29:54Z",
       "last_error_at": 1796495772.0072277
     },
@@ -194,7 +194,7 @@
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796492579.8340516,
+      "last_complete_at": 1796496567.8412478,
       "last_error": "Arctic Shift's archive stalled at 2026-12-05T17:29:54Z",
       "last_error_at": 1796495764.3774755
     },
@@ -205,40 +205,40 @@
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796492587.0184267,
+      "last_complete_at": 1796496574.2259064,
       "last_error": "Arctic Shift's archive stalled at 2026-12-05T17:29:54Z",
       "last_error_at": 1796495774.0172691
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796492351,
+      "cursor": 1796496375,
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796492581.440011,
+      "last_complete_at": 1796496569.664024,
       "last_error": "Arctic Shift's archive stalled at 2026-12-05T17:29:54Z",
       "last_error_at": 1796495766.4621873
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796491794,
+      "cursor": 1796495977,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796492588.5413296,
+      "last_complete_at": 1796496575.695117,
       "last_error": "Arctic Shift's archive stalled at 2026-12-05T17:29:54Z",
       "last_error_at": 1796495777.7741117
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796495663,
+      "cursor": 1796496345,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796492583.637992,
+      "last_complete_at": 1796496571.2073312,
       "last_error": "Arctic Shift's archive stalled at 2026-12-05T17:29:54Z",
       "last_error_at": 1796495767.7751627
     }
