@@ -131,6 +131,35 @@ def test_sessions_keep_their_number_when_yahoo_serves_only_part_of_the_history(t
     assert ds.read_csv(track.OUTCOMES)[0]["ret_close_1"] == "0.0"
 
 
+def test_a_split_day_bar_waits_until_yahoos_split_list_catches_up(tmp_path):
+    # 2026-11-05 XXII: Yahoo served the post-split bar (x58) before it listed the 1-for-58 split
+    bars = path_bars([4.0, 4.0, 4.0, 4.0])
+    raw = [(t, o * 10, h * 10, lo * 10, c * 10, v) if i >= 2 else (t, o, h, lo, c, v) for i, (t, o, h, lo, c, v) in enumerate(bars)]
+    ds, src, clock, http = setup(tmp_path, [snap()], [("GET", "https://query1.finance.yahoo.com", [(200, chart_json(raw[:3]))])],
+                                 et(2026, 10, 7, 18))
+    summary = track.run_track(ds, src, clock=clock.time)
+    assert [r["session"] for r in ds.read_csv(track.DAILY)] == ["2026-10-05", "2026-10-06"]
+    assert any("held" in w for w in summary["warnings"])
+    http.add("GET", "https://query1.finance.yahoo.com", (200, chart_json(raw, splits=[(raw[2][0], 1, 10)])))
+    clock.now = et(2026, 10, 8, 18)
+    track.run_track(ds, src, clock=clock.time)
+    rows = ds.read_csv(track.DAILY)
+    assert [(r["session"], r["k"], r["close"], r["adj_factor"]) for r in rows[2:]] == [
+        ("2026-10-07", "3", "4.0", "10.0"), ("2026-10-08", "4", "4.0", "10.0")]
+
+
+def test_a_real_5x_jump_is_stored_a_day_later(tmp_path):
+    bars = path_bars([1.0, 1.0, 5.0, 5.5])
+    ds, src, clock, _ = setup(tmp_path, [snap(price="1.0")], [("GET", "https://query1.finance.yahoo.com", [(200, chart_json(bars))])],
+                              et(2026, 10, 7, 18))
+    track.run_track(ds, src, clock=clock.time)
+    assert len(ds.read_csv(track.DAILY)) == 2
+    clock.now = et(2026, 10, 8, 23, 30)
+    track.run_track(ds, src, clock=clock.time)
+    assert [(r["session"], r["k"], r["close"]) for r in ds.read_csv(track.DAILY)][2:] == [
+        ("2026-10-07", "3", "5.0"), ("2026-10-08", "4", "5.5")]
+
+
 def test_gives_up_on_a_ticker_yahoo_no_longer_knows(tmp_path):
     ds, src, clock, http = setup(tmp_path, [snap()], [("GET", "https://query1.finance.yahoo.com", [(404, CHART_404)])],
                                  et(2026, 10, 7, 12))

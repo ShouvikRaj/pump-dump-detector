@@ -27,6 +27,8 @@ TRACK_VERSION = "track-v1"
 SESSIONS = 20  # sessions followed after the flag
 MAX_DAYS = 45  # calendar days after the flag before a ticker is dropped (delisted, halted, no data)
 SETTLE_S = 3600  # a session is recorded once its close is an hour old
+SPLIT_GAP = 4.0  # a new bar 4x above or below the last stored close may be in the wrong split terms...
+SPLIT_HOLD_S = 30 * 3600  # ...so it waits until its close is this old (the next day's run), then is stored as served
 
 DAILY = "track/daily.csv"
 FILINGS = "track/filings.csv"
@@ -82,6 +84,13 @@ def sessions_after(chart: dict, as_of: float, now: float) -> list[dict]:
         out.append({"session": day.isoformat(), "k": len(out) + 1, "open": _div(o, factor), "high": _div(h, factor),
                     "low": _div(low, factor), "close": _div(c, factor), "volume": v, "adj_factor": round(factor, 6)})
     return out[:SESSIONS]
+
+
+def _split_gap(bar: dict, last: tuple | None) -> bool:
+    """True when the bar's open or close is SPLIT_GAP times above or below the last stored close."""
+    if not last or not last[1]:
+        return False
+    return any(v and not 1 / SPLIT_GAP < v / last[1] < SPLIT_GAP for v in (bar["open"], bar["close"]))
 
 
 def _div(v, f):
@@ -197,8 +206,11 @@ def run_track(ds: Datastore, src: MarketSources, clock: Callable[[], float] = ti
     daily, filings = ds.read_csv(DAILY), ds.read_csv(FILINGS)
     state = json.loads(ds.path(STATE).read_text()) if ds.path(STATE).exists() else {}
     have: dict[str, set] = defaultdict(set)
+    last_close: dict[str, tuple] = {}
     for r in daily:
         have[r["snapshot_id"]].add(r["session"])
+        if r["snapshot_id"] not in last_close or r["session"] > last_close[r["snapshot_id"]][0]:
+            last_close[r["snapshot_id"]] = (r["session"], _num(r["close"]))
     cleaned = clean_filings(filings, {s["snapshot_id"]: s for s in snaps})
     upgrade = bool(filings) and (len(cleaned) != len(filings) or "accession" not in filings[0])
     filings = cleaned
@@ -238,7 +250,13 @@ def run_track(ds: Datastore, src: MarketSources, clock: Callable[[], float] = ti
             s["k"] = max(s["k"], 1 + sum(1 for d in have[sid] if d < s["session"]))
             if s["k"] > SESSIONS:
                 continue
+            if _split_gap(s, last_close.get(sid)) and _close_ts(date.fromisoformat(s["session"])) + SPLIT_HOLD_S > now:
+                # on a split day Yahoo's bar and its split list can disagree for a day (2026-11: XXII, PARA, OPEX
+                # served post-split bars before listing the split; SGRX listed it before the bar changed)
+                summary["warnings"].append(f"{snap['ticker']}: {s['session']} jumps {SPLIT_GAP:g}x or more; held for the next run")
+                break
             have[sid].add(s["session"])
+            last_close[sid] = (s["session"], s["close"])
             added.append(s)
         for s in added:
             new_daily.append({**key, **s, **stamp})
