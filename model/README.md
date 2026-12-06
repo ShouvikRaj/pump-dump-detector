@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-06T00:21:38Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-06T07:19:23Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-11-30)
 
@@ -19,6 +19,8 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 
 | Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
 |---|---|---|---|---|---|---|
+| 2026-12-06 00:54 | ECC | other | 0.4% | 0.0% | 0% / 0% / 0% / 0% | All documents discuss cryptographic vulnerabilities in ECC encryption related to Bitcoin, not the stock Eagle Point Credit Company. |
+| 2026-12-06 00:45 | DJT | other | 6.9% | 0.1% | 100% / 0% / 0% / 33% | Users discuss DJT's Bitcoin-backed loans, margin calls, and potential liquidation risks. |
 | 2026-12-05 01:01 | ASTS | other | 1.6% | 0.1% | 100% / 6.7% / 0% / 0% | Users discuss ASTS losses, meme status, and potential rallies without specific company events. |
 | 2026-12-05 00:55 | AMD | other | 7.4% | 0.1% | 100% / 0% / 0% / 0% | Chatter focuses on AMD's stock price drop, comparisons to Nvidia, and speculation about insider selling and AI chip deals. |
 | 2026-12-05 00:55 | AVGO | other | 0.5% | 0.0% | 100% / 0% / 0% / 23% | Users discuss upcoming AVGO earnings, express bearish views on the stock, and speculate on AI sector volatility. |
@@ -57,8 +59,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-12-01 13:41 | BE | other | 3.3% | 0.0% | 100% / 0% / 0% / 20% | Chatter focuses on a SpaceX contract announcement driving a massive price surge in Bloom Energy stock. |
 | 2026-12-01 00:44 | GOOG | other | 1.2% | 0.0% | 100% / 40% / 0% / 0% | Users express extreme bullishness, set price targets, and joke about GOOG rising, with no specific corporate events mentioned. |
 | 2026-12-01 00:44 | GOOGL | other | 0.4% | 0.0% | 100% / 0% / 0% / 0% | Users discuss GOOGL price movements, volume, and rumors of insider news or government backing. |
-| 2026-12-01 00:44 | HOOD | other | 0.9% | 0.0% | 100% / 0% / 0% / 5.9% | Users discuss weekend trading launch rumors, price targets, and general bullish sentiment for HOOD. |
-| 2026-12-01 00:44 | MSTR | other | 1.8% | 0.0% | 100% / 0% / 0% / 6.2% | Chatter focuses on MSTR's removal from MSCI indexes, potential selling pressure, and mixed price reactions. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
