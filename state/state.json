@@ -48,8 +48,8 @@
     "ECC": {
       "episode_id": "ECC-20261206T005400Z",
       "first_flagged_at": 1796518440.4293535,
-      "last_flagged_at": 1796527685.9800994,
-      "n_flags": 14,
+      "last_flagged_at": 1796528647.3438764,
+      "n_flags": 15,
       "peak_mentions": 28,
       "peak_z": 3.527,
       "reasons_seen": [
@@ -74,17 +74,6 @@
       "n_flags": 94,
       "peak_mentions": 118,
       "peak_z": 3.746,
-      "reasons_seen": [
-        "mention_spike"
-      ]
-    },
-    "NVDA": {
-      "episode_id": "NVDA-20261205T005501Z",
-      "first_flagged_at": 1796432101.5865939,
-      "last_flagged_at": 1796442028.639539,
-      "n_flags": 12,
-      "peak_mentions": 746,
-      "peak_z": 2.079,
       "reasons_seen": [
         "mention_spike"
       ]
@@ -157,10 +146,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1796527686.010211,
-    "new_docs": 74,
-    "run_id": "47603195182",
-    "started_at": 1796527564.4369018
+    "finished_at": 1796528647.37943,
+    "new_docs": 2,
+    "run_id": "47604335940",
+    "started_at": 1796528359.4695807
   },
   "late_done_for": "2026-12-04",
   "live_since": 1791153669.8332794,
@@ -173,8 +162,8 @@
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796527577.2801213,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-06T02:05:38Z",
-      "last_error_at": 1796526790.1196496
+      "last_error": "Arctic Shift's archive stalled at 2026-12-06T03:16:24Z",
+      "last_error_at": 1796528373.918735
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
@@ -184,8 +173,8 @@
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796527569.247331,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-06T02:05:38Z",
-      "last_error_at": 1796526782.9584885
+      "last_error": "Arctic Shift's archive stalled at 2026-12-06T03:16:24Z",
+      "last_error_at": 1796528364.4877045
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
@@ -195,8 +184,8 @@
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796527578.9661229,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-06T02:05:38Z",
-      "last_error_at": 1796526791.7318914
+      "last_error": "Arctic Shift's archive stalled at 2026-12-06T03:16:24Z",
+      "last_error_at": 1796528378.3286479
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
@@ -206,8 +195,8 @@
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796527573.983523,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-06T02:05:38Z",
-      "last_error_at": 1796526784.3079193
+      "last_error": "Arctic Shift's archive stalled at 2026-12-06T03:16:24Z",
+      "last_error_at": 1796528368.6073716
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
@@ -217,19 +206,19 @@
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796527580.3254452,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-06T02:05:38Z",
-      "last_error_at": 1796526793.263909
+      "last_error": "Arctic Shift's archive stalled at 2026-12-06T03:16:24Z",
+      "last_error_at": 1796528386.9406555
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796527274,
+      "cursor": 1796527870,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796527575.5089562,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-06T02:05:38Z",
-      "last_error_at": 1796526788.702102
+      "last_error": "Arctic Shift's archive stalled at 2026-12-06T03:16:24Z",
+      "last_error_at": 1796528372.5301526
     }
   },
   "symbols_refresh_errors": 0,
