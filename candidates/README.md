@@ -1,19 +1,18 @@
 # Stage 1 candidates
 
-Updated 2026-12-06T14:07:07Z by run `47658436179`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-06T14:21:05Z by run `47659771451`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
 
 | Ticker | Flagged since (UTC) | Why | Mentions 24h | Baseline/day | Authors | Hype posts | Subreddits | Exchange | StockTwits | Example |
 |---|---|---|---|---|---|---|---|---|---|---|
-| ECC | 2026-12-06 00:54 | mention spike | 22 | 6.29 | 17 | 0 | wallstreetbets 22 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yd4vc2/comment/19totslan4b7n/) |
+| ECC | 2026-12-06 00:54 | mention spike | 21 | 6.43 | 17 | 0 | wallstreetbets 21 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yd4vc2/comment/19totslan4b7n/) |
 | DJT | 2026-12-06 00:45 | mention spike | 7 | 7.29 | 6 | 0 | wallstreetbets 6, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydphgp/) |
 | SMCI | 2026-12-05 00:55 | mention spike | 3 | 6.71 | 3 | 0 | wallstreetbets 3 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19to88ajbkf42/) |
 | VTI | 2026-12-04 23:12 | mention spike | 0 |  | 0 | 0 |  | NYSE Arca |  |  |
 | VOO | 2026-12-05 00:55 | mention spike | 10 | 19.0 | 10 | 0 | wallstreetbets 9, smallstreetbets 1 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydseio/comment/19toxtdh0hb4x/) |
 | AVGO | 2026-12-05 00:55 | mention spike | 4 | 11.14 | 4 | 0 | wallstreetbets 4 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydon2c/) |
-| MSTR | 2026-12-04 00:41 | mention spike | 44 | 58.86 | 37 | 0 | wallstreetbets 40, smallstreetbets 4 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydq014/) |
-| RETO | 2026-12-05 00:55 | mention spike | 0 |  | 0 | 0 |  | Nasdaq |  |  |
+| MSTR | 2026-12-04 00:41 | mention spike | 43 | 59.0 | 37 | 0 | wallstreetbets 40, smallstreetbets 3 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydq014/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
