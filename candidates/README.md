@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-06T09:26:05Z by run `47632885874`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-06T09:42:06Z by run `47634073890`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -13,7 +13,7 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | VTI | 2026-12-04 23:12 | mention spike | 1 | 5.29 | 1 | 0 | wallstreetbets 1 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycwxto/comment/19tnvaampbc1t/) |
 | VOO | 2026-12-05 00:55 | mention spike | 14 | 18.57 | 14 | 0 | wallstreetbets 13, smallstreetbets 1 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydseio/comment/19toxtdh0hb4x/) |
 | AVGO | 2026-12-05 00:55 | mention spike | 4 | 11.57 | 4 | 0 | wallstreetbets 4 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydon2c/) |
-| MSTR | 2026-12-04 00:41 | mention spike | 60 | 57.14 | 49 | 0 | wallstreetbets 56, smallstreetbets 4 | Nasdaq | #20 | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydq014/) |
+| MSTR | 2026-12-04 00:41 | mention spike | 60 | 57.14 | 49 | 0 | wallstreetbets 56, smallstreetbets 4 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydq014/) |
 | RETO | 2026-12-05 00:55 | mention spike | 0 |  | 0 | 0 |  | Nasdaq |  |  |
 | ORCL | 2026-12-04 20:23 | mention spike | 4 | 13.86 | 4 | 0 | wallstreetbets 4 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19tojetpzyzr8/) |
 
