@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-06T04:10:06Z by run `47606480673`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-06T04:24:05Z by run `47607590170`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -19,6 +19,5 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | ASTS | 2026-12-05 01:01 | mention spike | 6 | 10.43 | 6 | 0 | wallstreetbets 6 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19tohjsvxv3ic/) |
 | GLD | 2026-12-05 00:55 | mention spike | 5 | 8.43 | 3 | 0 | wallstreetbets 5 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19to7b4ttwx37/) |
 | SOXS | 2026-12-05 00:55 | mention spike | 2 | 5.71 | 2 | 0 | wallstreetbets 2 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ycza0g/comment/19to699ng9bwh/) |
-| AMD | 2026-12-05 00:55 | mention spike | 17 | 48.43 | 15 | 0 | wallstreetbets 17 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ydve4n/comment/19tovn7oa4kat/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
