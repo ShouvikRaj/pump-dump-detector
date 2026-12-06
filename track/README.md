@@ -1,9 +1,15 @@
 # Stage 3 tracking
 
-Updated 2026-12-05T22:53:00Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
+Updated 2026-12-06T03:35:50Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Status | Sessions | Max high, 5 sessions | Drop from that peak, 10 after | Close after 5 | Close after 20 | 8-Ks by 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-06 00:54 | LSAK | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-06 00:54 | AGNT | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-06 00:54 | ECC | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-06 00:45 | ANGX | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-06 00:45 | CTKB | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-06 00:45 | DJT | candidate | other | active | 0 |  |  |  |  |  |
 | 2026-12-05 01:01 | BAX | control | other | active | 0 |  |  |  |  |  |
 | 2026-12-05 01:01 | BWA | control | other | active | 0 |  |  |  |  |  |
 | 2026-12-05 01:01 | ASTS | candidate | other | active | 0 |  |  |  |  |  |
