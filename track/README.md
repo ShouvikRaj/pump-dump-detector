@@ -1,6 +1,6 @@
 # Stage 3 tracking
 
-Updated 2026-12-06T03:35:50Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
+Updated 2026-12-06T22:58:01Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Status | Sessions | Max high, 5 sessions | Drop from that peak, 10 after | Close after 5 | Close after 20 | 8-Ks by 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -1119,7 +1119,7 @@ Updated 2026-12-06T03:35:50Z. Each candidate and control is followed for 20 trad
 | 2026-10-22 22:06 | FRAF | control | other | done | 20 | +13% | -5% | +11% | +7% | 2 |
 | 2026-10-22 22:06 | LMT | candidate | other | done | 20 | +10% | -13% | +9% | -3% | 0 |
 | 2026-10-22 22:06 | SQQQ | candidate | other | done | 20 | +1% | -10% | -5% | +25% | 0 |
-| 2026-10-22 21:18 | NWE | control | other | active | 17 | +4% | -2% | +3% |  | 1 |
+| 2026-10-22 21:18 | NWE | control | other | expired | 17 | +4% | -2% | +3% |  | 1 |
 | 2026-10-22 21:18 | DIOD | control | other | done | 20 | +10% | -25% | +8% | -1% | 0 |
 | 2026-10-22 21:18 | INTC | candidate | other | done | 20 | +12% | -46% | +8% | -35% | 1 |
 | 2026-10-22 21:05 | RSI | control | other | done | 20 | +2% | -33% | -17% | -30% | 1 |
