@@ -88,7 +88,11 @@ jobs:
           --summary "$GITHUB_STEP_SUMMARY" --github-output "$GITHUB_OUTPUT"
 
       - name: Paper trading (docs/paper-trading.md)
+        id: paper
         if: ${{ !inputs.llm_probe }}
+        # a failure here mustn't cost the run its ratings and scores: they are still pushed, and the last step then
+        # fails the run
+        continue-on-error: true
         run: python -m pumpdump paper --datastore datastore --summary "$GITHUB_STEP_SUMMARY"
 
       - name: Show the LLM server's timings
@@ -108,3 +112,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: gh workflow disable model.yml
+
+      - name: Fail the run if paper trading failed
+        if: ${{ steps.paper.outcome == 'failure' }}
+        run: |
+          echo "::error::Paper trading failed (see its step above); the model's own outputs were pushed anyway"
+          exit 1
