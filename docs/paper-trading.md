@@ -1,6 +1,6 @@
-# Paper trading rule (`paper-v1`)
+# Paper trading rule (`paper-v2`)
 
-Written down on 2026-10-07, before any model was trained and before any Stage 3 outcome or Stage 4 label row was
+`paper-v2` (2026-12-07, below) changed only the short-sale restriction. `paper-v1` was written down on 2026-10-07, before any model was trained and before any Stage 3 outcome or Stage 4 label row was
 opened, so the trades can't be fitted to results. Change it only as a new version written here first, with the
 reason. Research behind each choice: `research/trading-risk-findings.md` in the project files.
 
@@ -18,7 +18,7 @@ move within days, so the trade is a short after the spike has started to fail, h
 |---|---|
 | Which candidates | flagged by the crash model (score at least twice the base rate, docs/stage5.md); listed (not OTC); price $1 or more at entry; 20-day average dollar volume $1M or more |
 | Entry | the open of the session after the first red day: the first session among sessions 0-5 after the flag (session 0 = the flag's own session if it hadn't closed yet) whose close is below the close before it. No red day by session 5 means no trade |
-| Skip | if SSR (SEC Rule 201) is in force at entry: the red day's low was 10% or more below the close before it |
+| Short-sale restriction (`paper-v2`) | SSR (SEC Rule 201) is in force at a session's open when the session before it fell 10% or more below its own previous close (low vs that close). If SSR is in force at the planned entry, the entry moves to the open of the next session without it, at most 3 sessions after the red day; otherwise no trade. The stop is then the highest high from the flag to the session before entry |
 | Stop (upper barrier) | the highest high from the flag to the entry; a trade whose stop would be more than 30% above the entry is skipped |
 | Profit target (lower barrier) | 30% below the entry |
 | Time exit (vertical barrier) | the close of session 10 after entry |
@@ -56,6 +56,17 @@ candidate), its fee replaces the base case and the stress stays at 200%.
   beats both comparison groups. Fewer than 30 trades is "not enough data yet", not a failure.
 - Trades on hold-out candidates (flagged from 2027-01-04) are reported separately, once, with the model's hold-out
   evaluation.
+
+## Changes
+
+### `paper-v2` (2026-12-07)
+
+`paper-v1` skipped every trade with SSR in force at entry. The first run of the simulator (2026-12-07, all trades
+still shadow) skipped 20 of the 28 flagged candidates for that reason: a stock that is crashing usually falls 10% on
+its red day, so the rule threw away the names the model is best at. Rule 201 doesn't forbid shorting; it lasts the
+rest of the trigger day and the next day, so waiting it out is the realistic trade. shouvik chose this on a decision
+card. What had been seen: the counts of skipped trades by reason, the one flagged shadow trade (SNDK, stopped out)
+and the shadow results of the comparison groups. No return of any SSR-skipped trade had been worked out or looked at.
 
 ## How the code reads the rule (`paper.py`, 2026-12-07)
 
