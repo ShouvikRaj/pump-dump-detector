@@ -7269,3 +7269,14 @@ run_id,run_started_at_utc,stream,mode,after_utc,fetched,new,pages,complete,curso
 47720776367,2026-12-07T00:12:07Z,pennystocks/comments,late,2026-12-04T23:59:59Z,31,7,1,1,,,91196.9,
 47720776367,2026-12-07T00:12:07Z,smallstreetbets/comments,late,2026-12-04T23:59:59Z,298,35,3,0,,,100109.3,"HTTP 422 for comments r/smallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
 47720776367,2026-12-07T00:12:07Z,wallstreetbets/comments,late,2026-12-04T23:59:59Z,2172,0,22,0,,,,
+47722255244,2026-12-07T00:25:20Z,pennystocks/posts,live,2026-12-06T20:50:35Z,1,0,1,1,2026-12-06T23:50:35Z,20.0,,
+47722255244,2026-12-07T00:25:20Z,smallstreetbets/posts,live,2026-12-06T12:24:54Z,1,0,1,1,2026-12-06T15:24:54Z,6.0,,
+47722255244,2026-12-07T00:25:20Z,wallstreetbets/posts,live,2026-12-06T21:06:57Z,12,0,1,1,2026-12-07T00:06:57Z,12.5,,
+47722255244,2026-12-07T00:25:20Z,pennystocks/comments,live,2026-12-06T23:20:46Z,2,0,1,1,2026-12-06T23:50:46Z,25.0,,
+47722255244,2026-12-07T00:25:20Z,smallstreetbets/comments,live,2026-12-06T20:51:51Z,3,0,1,1,2026-12-06T21:21:51Z,1113.0,,
+47722255244,2026-12-07T00:25:20Z,wallstreetbets/comments,live,2026-12-06T23:01:13Z,620,1,7,1,2026-12-07T00:25:02Z,1025.5,51.9,
+47722255244,2026-12-07T00:25:20Z,wallstreetbets/comments,feed,2026-11-29T00:25:20Z,0,0,0,0,2026-11-17T17:47:31Z,,,HTTP 404 for Reddit RSS comments r/wallstreetbets
+47722255244,2026-12-07T00:25:20Z,smallstreetbets/comments,feed,2026-11-29T00:25:20Z,0,0,0,0,2026-11-17T17:48:25Z,,,HTTP 404 for Reddit RSS comments r/smallstreetbets
+47722255244,2026-12-07T00:25:20Z,pennystocks/comments,feed,2026-11-29T00:25:20Z,0,0,0,0,2026-11-17T17:48:47Z,,,HTTP 404 for Reddit RSS comments r/pennystocks
+47722255244,2026-12-07T00:25:20Z,smallstreetbets/comments,late,2026-12-05T23:30:51Z,0,0,0,0,,,,"HTTP 422 for comments r/smallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
+47722255244,2026-12-07T00:25:20Z,wallstreetbets/comments,late,2026-12-05T01:16:35Z,4444,10,45,0,,,165074.2,
