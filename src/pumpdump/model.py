@@ -86,6 +86,7 @@ README = "model/README.md"
 HOLDOUT_MD = "model/holdout.md"
 HOLDOUT_CSV = "model/holdout.csv"
 STATE = "model/state.json"
+ROBUST = "model/robust.json"
 KEY_FIELDS = ["snapshot_id", "episode_id", "ticker", "as_of_utc", "archetype"]
 PREDICTION_FIELDS = [*KEY_FIELDS, "week_utc", "target", "score", "threshold", "flagged", "n_train", "n_pos", "groups",
                      "holdout", "note", "scored_at_utc", "model_version"]
@@ -844,6 +845,8 @@ def run_model(ds: Datastore, llm=None, clock: Callable[[], float] = time.time, r
     trainer = Trainer(rows)
     dev = development(trainer, rows)
     deployed = {t: dev[t]["deployed"] for t in TARGETS}
+    # the paper-trading gate (docs/paper-trading.md): whether each target's signal passed all five checks this run
+    ds.write_text(ROBUST, json.dumps({t: is_robust(dev[t]["checks"]) for t in TARGETS} | {"updated_at_utc": iso(now)}))
     rated = {r["episode_id"] for r in ds.read_csv(text.LLM)}
     new = score_new(ds, trainer, rows, deployed, lambda eid: llm is None or eid in rated, now)
     summary["scored"] = len({p["snapshot_id"] for p in new})

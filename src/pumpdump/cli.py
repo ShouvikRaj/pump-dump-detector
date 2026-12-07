@@ -23,7 +23,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import db, label, market, model, social, track
+from . import db, label, market, model, paper, social, track
 from .hype import hype_categories
 from .market import default_sources, dry_run, run_market
 from .pipeline import Settings, collection_done, run_collect
@@ -206,6 +206,19 @@ def cmd_label(args: argparse.Namespace) -> int:
                     and summary["untracked"] == 0 and summary["counts"].get("pending", 0) == 0)
         with open(args.github_output, "a", encoding="utf-8") as fh:
             fh.write(f"finished={'true' if finished else 'false'}\n")
+    return 0
+
+
+def cmd_paper(args: argparse.Namespace) -> int:
+    ds = Datastore(args.datastore)
+    s = paper.build(ds, time.time())
+    text = (f"## Paper trading\n\n{s['trades']} trades worked out, {s['closed']} closed ({s['flagged_closed']} of "
+            f"flagged candidates); {'paper trading since ' + s['gate'] if s['gate'] else 'shadow only (gate not passed)'}."
+            "\n")
+    print(text)
+    if args.summary:
+        with open(args.summary, "a", encoding="utf-8") as fh:
+            fh.write(text)
     return 0
 
 
@@ -417,6 +430,11 @@ def main(argv: list[str] | None = None) -> int:
     md.add_argument("--summary", help="append a markdown summary here (e.g. $GITHUB_STEP_SUMMARY)")
     md.add_argument("--github-output", help="write finished=true|false here ($GITHUB_OUTPUT)")
     md.set_defaults(func=cmd_model)
+
+    pp = sub.add_parser("paper", help="simulate the paper-v1 trades of crash-flagged candidates (docs/paper-trading.md)")
+    pp.add_argument("--datastore", required=True)
+    pp.add_argument("--summary", help="append a Markdown summary to this file")
+    pp.set_defaults(func=cmd_paper)
 
     so = sub.add_parser("social", help="fetch StockTwits/Bluesky/X posts about new candidates and controls")
     so.add_argument("--datastore", required=True)

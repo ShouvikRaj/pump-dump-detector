@@ -87,6 +87,10 @@ jobs:
           --llm-model "$LLM_REPO@${LLM_REVISION:0:7}/$LLM_FILE"
           --summary "$GITHUB_STEP_SUMMARY" --github-output "$GITHUB_OUTPUT"
 
+      - name: Paper trading (docs/paper-trading.md)
+        if: ${{ !inputs.llm_probe }}
+        run: python -m pumpdump paper --datastore datastore --summary "$GITHUB_STEP_SUMMARY"
+
       - name: Show the LLM server's timings
         if: ${{ always() && steps.llm.outcome != 'skipped' }}
         run: grep -E "eval time|error|warn" ~/llm/server.log | tail -n 30 || true

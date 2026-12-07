@@ -238,6 +238,7 @@ def test_run_scores_every_candidate_once_and_keeps_the_holdout_locked(tmp_path):
     now = HOLDOUT + 20 * DAY
     ds = make_datastore(tmp_path, weeks=15, now=now)  # flags up to 2027-01-17: two hold-out weeks
     summary = model.run_model(ds, clock=lambda: now)
+    assert set(json.loads(ds.path(model.ROBUST).read_text())) == {"crash", "pump", "updated_at_utc"}
     preds = ds.read_csv(model.PREDICTIONS)
     cands = [r for r in ds.read_csv(SNAPSHOTS) if r["role"] == "candidate"]
     assert sorted((p["snapshot_id"], p["target"]) for p in preds) == sorted(

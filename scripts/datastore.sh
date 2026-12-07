@@ -64,7 +64,7 @@ model_patterns() {
   # market/raw and market/universe for the technical features of new snapshots (9 more days of universe files for
   # the price-date lag, as in market_patterns)
   local days="$1" i
-  printf '%s\n' /state/ /ref/ /candidates/ /market/snapshots.csv /track/daily.csv /track/outcomes.csv /labels/ /model/
+  printf '%s\n' /state/ /ref/ /candidates/ /market/snapshots.csv /track/daily.csv /track/outcomes.csv /labels/ /model/ /paper/
   for i in $(seq -1 "$days"); do
     printf '/raw/reddit/%s/\n' "$(date -u -d "$((-i)) day" +%Y/%m/%d)"
     printf '/market/raw/%s/\n' "$(date -u -d "$((-i)) day" +%Y/%m/%d)"

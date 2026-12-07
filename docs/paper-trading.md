@@ -56,3 +56,24 @@ candidate), its fee replaces the base case and the stress stays at 200%.
   beats both comparison groups. Fewer than 30 trades is "not enough data yet", not a failure.
 - Trades on hold-out candidates (flagged from 2027-01-04) are reported separately, once, with the model's hold-out
   evaluation.
+
+## How the code reads the rule (`paper.py`, 2026-12-07)
+
+Added when the simulator was built, after the first crash models existed. None of it changes a rule above.
+
+- Candidates come from the prospective log (`model/predictions.csv`): each one's first crash score; "flagged" is the
+  log's own flag. Candidates whose week had no model are in neither group.
+- Sessions are Stage 3's `k` (docs/stage3.md): session 0 is `k = 1` when the flag came during that session, so the
+  red day is looked for in `k` 1-6 then, `k` 1-5 otherwise. The close before session `k = 1` is Stage 2's `last_close`.
+- Prices are Stage 3's flag-time prices; the $1 check uses the actual price (`open x adj_factor`). If the entry opens
+  at or above the run's high there is no sensible stop, so the trade is skipped.
+- The entry session is the first of the 10; if tracking ends first, the trade is covered at the last close recorded.
+- The account's equity, peak and circuit breaker move when trades close (realized, base costs). Position caps shrink
+  a trade; portfolio caps skip it.
+- "Matched controls" are the Stage 2 controls of the flagged candidates. Comparison groups are judged per trade, with
+  no account limits.
+- The gate: each `model` run writes `model/robust.json`; the first day it says the crash model is robust is kept in
+  `paper/state.json`. Trades entered from that day are `paper`; earlier ones are `shadow` and are shown but never
+  judged. The verdict compares mean net return per trade under the stress costs.
+- Hold-out trades are not worked out at all until `model/holdout.md` exists.
+- Outputs (`data` branch, rebuilt by every `model` run): `paper/trades.csv`, `paper/README.md`, `paper/state.json`.
