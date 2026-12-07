@@ -56,7 +56,11 @@ def test_short_after_first_red_day_stop_and_time_exit():
 
 def test_skips_and_waits():
     ssr = [(10, 12, 10, 11.5), (11.5, 11.5, 10, 10.2)]  # red day falls 13% below the close before it
-    assert p.trade_path(SNAP, bars(ssr + [(10, 10, 10, 10)] * 3), True) == (None, "SSR in force")
+    calm = [(10, 10.2, 9.9, 10)]
+    path, _ = p.trade_path(SNAP, bars(ssr + calm * 12), True)  # SSR on the next day: enter one session later
+    assert (path["red_day"], path["entry_date"], path["stop"]) == (2, days(4)[3], 12)
+    falling = [(10, 10, 9.0, 9.0), (9, 9, 8.0, 8.0), (8, 8, 7.0, 7.0)]  # 10%+ falls day after day
+    assert p.trade_path(SNAP, bars(ssr + falling + calm * 3), True) == (None, "SSR in force")
     assert p.trade_path({**SNAP, "venue": "otc"}, bars(RUN), True)[1] == "not listed"
     assert p.trade_path({**SNAP, "dollar_vol_20d": "10"}, bars(RUN), True)[1] == "20-day dollar volume under $1M"
     assert p.trade_path(SNAP, bars(RUN), False) == (None, "waiting for entry")

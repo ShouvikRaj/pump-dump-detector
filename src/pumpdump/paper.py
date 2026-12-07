@@ -23,7 +23,7 @@ from .model import HOLDOUT_MD, PREDICTIONS, ROBUST
 from .store import Datastore
 from .track import DAILY, OUTCOMES
 
-PAPER_VERSION = "paper-v1"
+PAPER_VERSION = "paper-v2"
 TRADES = "paper/trades.csv"
 README = "paper/README.md"
 STATE = "paper/state.json"
@@ -33,6 +33,7 @@ MAX_STOP = 0.30  # skip if the stop is more than 30% above entry
 TARGET = 0.30  # profit target 30% below entry
 HOLD = 10  # cover at the close of the 10th session after entry (the entry session counts as the first)
 SSR_DROP = 0.10
+SSR_WAIT = 3  # paper-v2: wait at most this many sessions after the red day for SSR to lift
 MIN_PRICE, MIN_DOLLAR_VOL = 1.0, 1_000_000
 START_EQUITY, RISK, POS_CAP, ADV_CAP = 100_000.0, 0.005, 0.05, 0.01
 MAX_OPEN, MAX_GROSS, BREAKER = 5, 0.25, 0.10
@@ -117,22 +118,27 @@ def trade_path(snap: dict, bars: list[dict], done: bool) -> tuple[dict | None, s
         prev = b["close"]
     if red is None:
         return (None, "no red day") if bars[-1]["k"] >= last_red or done else (None, "waiting for a red day")
-    if bars[red]["low"] <= (1 - SSR_DROP) * prev:
-        return None, "SSR in force"
-    if red + 1 >= len(bars):
+    # paper-v2: SSR is in force at a session's open if the session before fell 10% below its previous close
+    closes = [_f(snap.get("last_close"))] + [b["close"] for b in bars]  # closes[i] is the close before bars[i]
+    ei = red + 1
+    while ei - 1 < len(bars) and bars[ei - 1]["low"] <= (1 - SSR_DROP) * closes[ei - 1]:
+        ei += 1
+        if ei - red > SSR_WAIT:
+            return None, "SSR in force"
+    if ei >= len(bars):
         return (None, "tracking ended") if done else (None, "waiting for entry")
-    e = bars[red + 1]
+    e = bars[ei]
     entry = e["open"]
     if entry * e["adj"] < MIN_PRICE:
         return None, "price under $1"
-    stop = max(b["high"] for b in bars[: red + 1])
+    stop = max(b["high"] for b in bars[:ei])
     if stop <= entry:
         return None, "opened above the run's high"
     if stop > entry * (1 + MAX_STOP):
         return None, "stop more than 30% above entry"
     out = {"red_day": int(bars[red]["k"]), "entry_date": e["session"], "entry": entry, "stop": stop}
     target = entry * (1 - TARGET)
-    held = bars[red + 1: red + 1 + HOLD]
+    held = bars[ei: ei + HOLD]
     for n, b in enumerate(held, 1):
         fill = reason = None
         if n > 1 and b["open"] >= stop:
@@ -325,7 +331,7 @@ def render(trades: list[Trade], accounts: dict, skipped: dict, gate: str | None,
     lines = ["# Paper trading", "",
              f"Updated {iso(now)}. Rule `{PAPER_VERSION}` (docs/paper-trading.md on the code branch), written down before "
              "any model was trained. Simulated shorts only: no broker, no money. Each trade: short at the open after the "
-             "first red day within 5 sessions of a crash-model flag, stop at the run's high (at most 30% above entry), "
+             "first red day (later if the short-sale restriction is in force) within 5 sessions of a crash-model flag, stop at the run's high (at most 30% above entry), "
              "target 30% below, cover after 10 sessions; risk 0.5% of equity per trade.", "", gate_line, "",
              f"Verdict: {verdict(trades)}.", ""]
     for phase in ("paper", "shadow"):
