@@ -7418,3 +7418,13 @@ run_id,run_started_at_utc,stream,mode,after_utc,fetched,new,pages,complete,curso
 47736886669,2026-12-07T02:37:57Z,smallstreetbets/posts,fallback,2026-12-07T02:09:26Z,0,0,0,0,2026-11-17T16:27:47Z,,,HTTP 404 for Reddit RSS posts r/smallstreetbets
 47736886669,2026-12-07T02:37:57Z,pennystocks/posts,fallback,2026-12-06T23:50:35Z,0,0,0,0,2026-11-17T17:36:37Z,,,HTTP 404 for Reddit RSS posts r/pennystocks
 47736886669,2026-12-07T02:37:57Z,wallstreetbets/comments,late,2026-12-05T23:31:16Z,0,0,0,0,,,,"HTTP 422 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
+47738343265,2026-12-07T02:51:25Z,pennystocks/posts,live,2026-12-06T20:50:35Z,1,0,1,1,2026-12-06T23:50:35Z,20.0,,
+47738343265,2026-12-07T02:51:25Z,smallstreetbets/posts,live,2026-12-06T23:09:26Z,1,0,1,1,2026-12-07T02:09:26Z,16.0,,
+47738343265,2026-12-07T02:51:25Z,wallstreetbets/posts,live,2026-12-06T23:32:24Z,15,0,1,1,2026-12-07T02:32:24Z,12.0,,
+47738343265,2026-12-07T02:51:25Z,pennystocks/comments,live,2026-12-06T23:20:46Z,2,0,1,1,2026-12-06T23:50:46Z,25.0,,
+47738343265,2026-12-07T02:51:25Z,smallstreetbets/comments,live,2026-12-06T21:39:17Z,1,0,1,1,2026-12-06T22:09:17Z,15022.0,,
+47738343265,2026-12-07T02:51:25Z,wallstreetbets/comments,live,2026-12-07T01:29:42Z,22,7,1,1,2026-12-07T02:39:37Z,2340.0,1295.3,
+47738343265,2026-12-07T02:51:25Z,wallstreetbets/comments,feed,2026-11-29T02:51:25Z,0,0,0,0,2026-11-17T17:47:31Z,,,HTTP 404 for Reddit RSS comments r/wallstreetbets
+47738343265,2026-12-07T02:51:25Z,smallstreetbets/comments,feed,2026-11-29T02:51:25Z,0,0,0,0,2026-11-17T17:48:25Z,,,HTTP 404 for Reddit RSS comments r/smallstreetbets
+47738343265,2026-12-07T02:51:25Z,pennystocks/comments,feed,2026-11-29T02:51:25Z,0,0,0,0,2026-11-17T17:48:47Z,,,HTTP 404 for Reddit RSS comments r/pennystocks
+47738343265,2026-12-07T02:51:25Z,wallstreetbets/comments,late,2026-12-05T23:31:16Z,0,0,0,0,,,,"HTTP 422 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
