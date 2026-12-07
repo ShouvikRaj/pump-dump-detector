@@ -147,9 +147,14 @@ class Settings:
     daily_after_seconds: int = 30 * 60  # reconcile yesterday once it's 00:30 UTC
     # Arctic Shift can keep answering while its archive stands still (2026-10-14 to 17: 1.5 to 8 hours at a time,
     # every stream at once, never filled in later). When the busiest stream's newest item is older than this
-    # at the start of a run, the run reads Reddit's RSS feeds as well.
+    # at the start of a run, the run reads Reddit's RSS feeds as well (when it has them: Reddit shut its RSS
+    # feeds down on 2026-11-13, so collect runs without them since then).
     stall_stream: str = "wallstreetbets/comments"
     stall_seconds: int = 15 * 60
+    # health.json warns (without opening an issue) when the archive is this far behind; the 3 h stale check
+    # below is the alarm. In Nov 2026 it was over an hour behind in about 1 run in 10, mostly filled in by the
+    # 2-day re-read.
+    behind_warn_seconds: int = 60 * 60
     # It has also archived the small subreddits' comments patchily while stall_stream was current (2026-10-19 to 22:
     # a few new ones within a minute, most of the rest hours to days later), and from 2026-10-26 stall_stream itself
     # (its newest comment minutes old, 1,640 of one busy hour's comments a day late). So the comment streams read
@@ -234,7 +239,10 @@ def _mark_finished(ds: Datastore, at: float, reason: str) -> None:
 
 
 def health(state: dict, now: float, s: Settings) -> dict:
-    problems = []
+    problems, warnings = [], []
+    behind = state.get("archive_behind_s")
+    if behind is not None and behind > s.behind_warn_seconds:
+        warnings.append(f"Arctic Shift's archive is {behind / 60:.0f} min behind ({s.stall_stream})")
     for sub, kind in s.streams():
         key = f"{sub}/{kind}"
         st = state.get("streams", {}).get(key)
@@ -251,7 +259,7 @@ def health(state: dict, now: float, s: Settings) -> dict:
                 problems.append(f"{key}: no complete fetch for {round((now - last) / 3600, 1)}h (last error: {st.get('last_error')})")
         if st.get("consecutive_errors", 0) >= s.max_consecutive_errors:
             problems.append(f"{key}: {st['consecutive_errors']} failed runs in a row: {st.get('last_error')}")
-    return {"healthy": not problems, "problems": problems}
+    return {"healthy": not problems, "problems": problems, "warnings": warnings}
 
 
 def _fetch_stream(client, sub, kind, after, before, mode, run_id, conn, settings, deadline):
@@ -453,11 +461,13 @@ def run_collect(
             fallback_due.append((sub, kind, key, st, row, bool(res.error), every_run, seen_before))
 
     stalled = behind is not None and behind > settings.stall_seconds
+    if behind is not None:
+        state["archive_behind_s"] = round(behind)
     if stalled:
         newest = iso(started - behind)
         summary["warnings"].append(
             f"Arctic Shift's archive is {behind / 60:.0f} min behind (newest {settings.stall_stream} item {newest}); "
-            "reading Reddit's RSS feeds as well"
+            + ("reading Reddit's RSS feeds as well" if fallback is not None else "the 2-day re-read picks up what it archives late")
         )
     for st, at, was_caught_up in completed:
         if stalled and was_caught_up:  # served in full, but only up to where the archive stopped

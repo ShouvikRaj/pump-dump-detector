@@ -74,6 +74,8 @@ def render_summary(summary: dict) -> str:
     h = summary.get("health", {})
     if h and not h.get("healthy", True):
         lines += ["", "Health problems:"] + [f"- {p}" for p in h["problems"]]
+    if h.get("warnings"):
+        lines += ["", "Health warnings:"] + [f"- {w}" for w in h["warnings"]]
     if summary["warnings"]:
         lines += ["", "Warnings:"] + [f"- {w}" for w in summary["warnings"]]
     return "\n".join(lines) + "\n"
@@ -90,7 +92,7 @@ def cmd_collect(args: argparse.Namespace) -> int:
         settings=settings,
         fetch_symbols=lambda: refresh_symbols(),
         fetch_trending=None if args.no_stocktwits else (lambda: fetch_trending(time.time)),
-        fallback=None if args.no_rss else make_fallback(),
+        fallback=make_fallback() if args.rss else None,
         clock=lambda: time.time(),
     )
     text = render_summary(summary)
@@ -374,7 +376,7 @@ def main(argv: list[str] | None = None) -> int:
     c.add_argument("--max-retries", type=int, default=5)
     c.add_argument("--summary", help="append a markdown summary here (e.g. $GITHUB_STEP_SUMMARY)")
     c.add_argument("--no-stocktwits", action="store_true")
-    c.add_argument("--no-rss", action="store_true", help="don't read Reddit's RSS feeds, not even when Arctic Shift fails")
+    c.add_argument("--rss", action="store_true", help="also read Reddit's RSS feeds (shut down by Reddit on 2026-11-13; off by default)")
     c.set_defaults(func=cmd_collect)
 
     m = sub.add_parser("market", help="Stage 2: snapshot new candidates' market data")

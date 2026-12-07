@@ -322,7 +322,7 @@ def test_health_reports_stale_and_erroring_streams():
 
 def test_health_ok_when_all_streams_fresh():
     state = {"streams": {f"{s}/{k}": {"initialized_at": T - DAY, "last_complete_at": T - 60, "consecutive_errors": 0} for s in ("a",) for k in ("posts", "comments")}}
-    assert health(state, T, Settings(subreddits=("a",))) == {"healthy": True, "problems": []}
+    assert health(state, T, Settings(subreddits=("a",))) == {"healthy": True, "problems": [], "warnings": []}
 
 
 def test_item_archived_late_but_inside_overlap_is_caught_by_next_run(setup):
@@ -672,6 +672,14 @@ def test_a_stall_the_feeds_cannot_cover_holds_detection_back_and_health_says_why
     h = json.loads(ds.path("reports/health.json").read_text())
     assert not h["healthy"]
     assert any(p.startswith("wallstreetbets/comments: no complete fetch for 4.0h") and "stalled" in p for p in h["problems"])
+    assert any("min behind" in w for w in h["warnings"])
+
+
+def test_health_warns_without_alarm_when_arctic_shift_is_over_an_hour_behind():
+    fresh = {f"a/{k}": {"initialized_at": T - DAY, "last_complete_at": T - 60, "consecutive_errors": 0} for k in ("posts", "comments")}
+    h = health({"streams": fresh, "archive_behind_s": 90 * 60}, T, Settings(subreddits=("a",)))
+    assert h["healthy"] and h["warnings"] == ["Arctic Shift's archive is 90 min behind (wallstreetbets/comments)"]
+    assert health({"streams": fresh, "archive_behind_s": 20 * 60}, T, Settings(subreddits=("a",)))["warnings"] == []
 
 
 def test_health_counts_a_complete_feed_read_while_arctic_shift_is_behind():
@@ -681,7 +689,7 @@ def test_health_counts_a_complete_feed_read_while_arctic_shift_is_behind():
             for k in ("posts", "comments")
         }
     }
-    assert health(state, T, Settings(subreddits=("a",))) == {"healthy": True, "problems": []}
+    assert health(state, T, Settings(subreddits=("a",))) == {"healthy": True, "problems": [], "warnings": []}
 
 
 LATE = dict(late_first_day="2026-10-02", late_days=2)

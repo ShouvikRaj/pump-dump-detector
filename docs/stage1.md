@@ -29,6 +29,11 @@ Caveats handled in code:
 
 ### Fallback while Arctic Shift is down: Reddit's RSS feeds
 
+**Off since 2026-12-07.** Reddit shut its public RSS feeds down on 2026-11-13 (every request has answered 404 since
+Nov 17), so `collect` no longer reads them (`--rss` turns the code below back on). Arctic Shift alone now feeds the
+collector; stalls and late archiving are left to the 3 h overlap and the 2-day re-read ("Late fills" below), and
+`reports/health.json` lists a warning when the archive is more than an hour behind.
+
 Arctic Shift is one person's project with no uptime promise. On 2026-10-09 at 15:45 UTC its server went down
 (Cloudflare answered `522` from GitHub's runners and from elsewhere) and stayed down for more than a day, while
 each run spent its whole budget retrying. Since then:
@@ -240,7 +245,8 @@ the `exchange` column.
 
 Each run writes `reports/health.json`. A stream is unhealthy when it hasn't completed a fetch for 3 h, hasn't
 caught up 6 h after starting, or failed 4 runs in a row. The workflow keeps one GitHub issue (label
-`collector-health`) open while unhealthy, which emails the repo owner, and closes it on recovery.
+`collector-health`) open while unhealthy, which emails the repo owner, and closes it on recovery. Its `warnings`
+list (no issue) says when Arctic Shift's archive is more than an hour behind at the run's start.
 
 A source outage does not fail the run: the errors are saved in the state and pushed, and the checks above decide
 when to alert. Only a crash, or a failed checkout or push, fails a run; three failed runs in a row (cancelled ones
