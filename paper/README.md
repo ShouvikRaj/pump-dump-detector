@@ -1,6 +1,6 @@
 # Paper trading
 
-Updated 2026-12-07T04:58:41Z. Rule `paper-v1` (docs/paper-trading.md on the code branch), written down before any model was trained. Simulated shorts only: no broker, no money. Each trade: short at the open after the first red day within 5 sessions of a crash-model flag, stop at the run's high (at most 30% above entry), target 30% below, cover after 10 sessions; risk 0.5% of equity per trade.
+Updated 2026-12-07T05:03:23Z. Rule `paper-v2` (docs/paper-trading.md on the code branch), written down before any model was trained. Simulated shorts only: no broker, no money. Each trade: short at the open after the first red day (later if the short-sale restriction is in force) within 5 sessions of a crash-model flag, stop at the run's high (at most 30% above entry), target 30% below, cover after 10 sessions; risk 0.5% of equity per trade.
 
 **The crash model hasn't passed its five robustness checks yet**, so every trade below is a *shadow* trade: worked out by the same rule, shown so the machinery can be checked, but not part of the verdict.
 
@@ -12,21 +12,26 @@ Per trade, net of costs; the flagged row counts only trades the account took. Ba
 
 | Group | Closed | Open | Costs | Mean net | Hit rate | Profit factor | Sharpe per trade | Deflated |
 |---|---|---|---|---|---|---|---|---|
-| flagged | 1 | 0 | base | -4.1% | 0% | 0.00 | - | - |
-|  |  |  | stress | -5.5% | 0% | 0.00 | - | - |
-|  |  |  | heavy | -7.5% | 0% | 0.00 | - | - |
-| unflagged | 112 | 14 | base | -0.4% | 31% | 0.90 | -0.04 | 1% |
-|  |  |  | stress | -4.8% | 18% | 0.37 | -0.42 | 0% |
-|  |  |  | heavy | -6.8% | 16% | 0.27 | -0.60 | 0% |
-| controls | 12 | 0 | base | -3.3% | 25% | 0.23 | -0.60 | 1% |
-|  |  |  | stress | -7.3% | 8% | 0.04 | -1.37 | 0% |
-|  |  |  | heavy | -9.3% | 8% | 0.01 | -1.75 | 0% |
+| flagged | 6 | 0 | base | -0.8% | 33% | 0.92 | -0.04 | 40% |
+|  |  |  | stress | -3.8% | 33% | 0.67 | -0.17 | 29% |
+|  |  |  | heavy | -5.8% | 33% | 0.55 | -0.26 | 24% |
+| unflagged | 145 | 17 | base | -0.1% | 34% | 0.98 | -0.01 | 1% |
+|  |  |  | stress | -4.3% | 21% | 0.44 | -0.34 | 0% |
+|  |  |  | heavy | -6.3% | 19% | 0.32 | -0.51 | 0% |
+| controls | 14 | 0 | base | -4.4% | 21% | 0.16 | -0.69 | 0% |
+|  |  |  | stress | -7.9% | 7% | 0.03 | -1.38 | 0% |
+|  |  |  | heavy | -9.9% | 7% | 0.01 | -1.73 | 0% |
 
-Account (flagged, base costs, from $100,000): equity $99,796 (-0.2%), worst drawdown 0.2%, 0 open, 0 skipped by the account's limits.
+Account (flagged, base costs, from $100,000): equity $99,284 (-0.7%), worst drawdown 1.3%, 0 open, 0 skipped by the account's limits.
 
 | Entry | Ticker | Entry price | Stop | Exit | Reason | Net (base) | Taken |
 |---|---|---|---|---|---|---|---|
+| 2026-11-30 | SNDK | 90.8 | 99 | 99 | stop | -11.4% | yes |
+| 2026-11-20 | AAOI | 37.17 | 43.62 | 43.62 | stop | -20.7% | yes |
+| 2026-11-19 | AIMD | 1.22 | 1.465 | 0.854 | target | +26.5% | yes |
 | 2026-11-18 | SNDK | 805.9 | 821.5 | 821.5 | stop | -4.1% | yes |
+| 2026-11-09 | SOXL | 48 | 57.84 | 57.84 | stop | -22.6% | yes |
+| 2026-11-06 | DAMD | 13.32 | 16.68 | 9.324 | target | +27.6% | yes |
 
 ## No trade
 
@@ -34,21 +39,23 @@ Scored candidates (and controls) for which the rule gave no trade, and why.
 
 | Group | Reason | Count |
 |---|---|---|
-| flagged | SSR in force | 20 |
+| flagged | SSR in force | 8 |
+| flagged | price under $1 | 3 |
+| flagged | waiting for entry | 3 |
+| flagged | opened above the run's high | 2 |
 | flagged | 20-day dollar volume under $1M | 2 |
-| flagged | waiting for entry | 2 |
+| flagged | stop more than 30% above entry | 2 |
 | flagged | waiting for bars | 2 |
-| flagged | opened above the run's high | 1 |
-| unflagged | SSR in force | 56 |
-| unflagged | opened above the run's high | 14 |
+| unflagged | opened above the run's high | 16 |
 | unflagged | waiting for bars | 13 |
+| unflagged | waiting for entry | 11 |
+| unflagged | stop more than 30% above entry | 9 |
 | unflagged | 20-day dollar volume under $1M | 8 |
 | unflagged | no red day | 4 |
-| unflagged | waiting for entry | 4 |
+| unflagged | SSR in force | 2 |
 | unflagged | waiting for a red day | 2 |
 | unflagged | price under $1 | 1 |
 | controls | 20-day dollar volume under $1M | 33 |
-| controls | SSR in force | 2 |
 | controls | price under $1 | 2 |
 | controls | waiting for a red day | 2 |
 | controls | waiting for entry | 2 |
