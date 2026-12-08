@@ -1,5 +1,5 @@
 {
-  "archive_behind_s": 927,
+  "archive_behind_s": 337,
   "daily_done_for": "2026-12-07",
   "episodes": {
     "IBKR": {
@@ -16,8 +16,8 @@
     "LULU": {
       "episode_id": "LULU-20261208T004758Z",
       "first_flagged_at": 1796690878.1930325,
-      "last_flagged_at": 1796691351.1610882,
-      "n_flags": 2,
+      "last_flagged_at": 1796692938.1261353,
+      "n_flags": 3,
       "peak_mentions": 11,
       "peak_z": 2.752,
       "reasons_seen": [
@@ -27,8 +27,8 @@
     "NYT": {
       "episode_id": "NYT-20261208T004758Z",
       "first_flagged_at": 1796690878.1930325,
-      "last_flagged_at": 1796691351.1610882,
-      "n_flags": 2,
+      "last_flagged_at": 1796692938.1261353,
+      "n_flags": 3,
       "peak_mentions": 13,
       "peak_z": 4.209,
       "reasons_seen": [
@@ -38,8 +38,8 @@
     "STRC": {
       "episode_id": "STRC-20261208T004758Z",
       "first_flagged_at": 1796690878.1930325,
-      "last_flagged_at": 1796691351.1610882,
-      "n_flags": 2,
+      "last_flagged_at": 1796692938.1261353,
+      "n_flags": 3,
       "peak_mentions": 14,
       "peak_z": 2.687,
       "reasons_seen": [
@@ -48,10 +48,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1796691351.1887376,
-    "new_docs": 35,
-    "run_id": "47957877807",
-    "started_at": 1796691249.3897822
+    "finished_at": 1796692938.1537566,
+    "new_docs": 9,
+    "run_id": "47961702809",
+    "started_at": 1796692842.5470915
   },
   "late": {
     "after": {
@@ -81,7 +81,7 @@
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796689675.047451,
+      "last_complete_at": 1796692851.4977987,
       "last_error": "Arctic Shift's archive stalled at 2026-12-08T00:38:42Z",
       "last_error_at": 1796691259.6698618
     },
@@ -92,7 +92,7 @@
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796689668.2805104,
+      "last_complete_at": 1796692847.145488,
       "last_error": "Arctic Shift's archive stalled at 2026-12-08T00:38:42Z",
       "last_error_at": 1796691253.3320138
     },
@@ -103,40 +103,40 @@
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796689677.0183365,
+      "last_complete_at": 1796692853.472078,
       "last_error": "Arctic Shift's archive stalled at 2026-12-08T00:38:42Z",
       "last_error_at": 1796691260.6408975
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796689083,
+      "cursor": 1796692396,
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796689672.1652265,
+      "last_complete_at": 1796692848.818932,
       "last_error": "Arctic Shift's archive stalled at 2026-12-08T00:38:42Z",
       "last_error_at": 1796691256.9475691
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796690322,
+      "cursor": 1796692506,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796689678.3924527,
+      "last_complete_at": 1796692855.0662715,
       "last_error": "Arctic Shift's archive stalled at 2026-12-08T00:38:42Z",
       "last_error_at": 1796691261.8944297
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796690783,
+      "cursor": 1796691809,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1796689673.9053056,
+      "last_complete_at": 1796692850.2168655,
       "last_error": "Arctic Shift's archive stalled at 2026-12-08T00:38:42Z",
       "last_error_at": 1796691258.2599626
     }
