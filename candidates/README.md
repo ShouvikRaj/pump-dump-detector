@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-08T11:58:01Z by run `48054766602`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-08T12:11:16Z by run `48056969610`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -8,7 +8,7 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | Ticker | Flagged since (UTC) | Why | Mentions 24h | Baseline/day | Authors | Hype posts | Subreddits | Exchange | StockTwits | Example |
 |---|---|---|---|---|---|---|---|---|---|---|
 | STRC | 2026-12-08 00:47 | mention spike | 14 | 3.14 | 10 | 0 | wallstreetbets 14 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yf4dt9/) |
-| LULU | 2026-12-08 00:47 | mention spike | 5 | 4.43 | 4 | 0 | wallstreetbets 5 | Nasdaq | #28 | [link](https://www.reddit.com/r/wallstreetbets/comments/1yf0fwu/comment/19tsgcssc79k3/) |
+| LULU | 2026-12-08 00:47 | mention spike | 5 | 4.43 | 4 | 0 | wallstreetbets 5 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yf0fwu/comment/19tsgcssc79k3/) |
 | NYT | 2026-12-08 00:47 | mention spike | 9 | 4.86 | 9 | 0 | wallstreetbets 9 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yfei1m/comment/19ts6n8he1psz/) |
 | IBKR | 2026-12-08 00:47 | mention spike | 4 | 5.86 | 4 | 0 | wallstreetbets 4 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yfei1m/comment/19ts6yozbnmxu/) |
 
