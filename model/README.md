@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-08T00:15:50Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-08T10:50:35Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-07)
 
@@ -19,6 +19,10 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 
 | Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
 |---|---|---|---|---|---|---|
+| 2026-12-08 00:47 | IBKR | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss IBKR app glitches, market hours confusion, and liquidity issues, with no mention of the stock itself. |
+| 2026-12-08 00:47 | LULU | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss LULU earnings, express bearish views, and make unrelated jokes about the brand. |
+| 2026-12-08 00:47 | NYT | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss NYT's journalism, political bias, and relationship with Nvidia, with no specific stock events or purchase pitches. |
+| 2026-12-08 00:47 | STRC | other | 0.2% | 0.0% | 100% / 0% / 0% / 7.1% | Users discuss MSTR's sale of common stock to buy back STRC preferred shares and Bitcoin, debating the financial implications. |
 | 2026-12-06 00:54 | ECC | other | 0.4% | 0.0% | 0% / 0% / 0% / 0% | All documents discuss cryptographic vulnerabilities in ECC encryption related to Bitcoin, not the stock Eagle Point Credit Company. |
 | 2026-12-06 00:45 | DJT | other | 6.9% | 0.1% | 100% / 0% / 0% / 33% | Users discuss DJT's Bitcoin-backed loans, margin calls, and potential liquidation risks. |
 | 2026-12-05 01:01 | ASTS | other | 1.6% | 0.1% | 100% / 6.7% / 0% / 0% | Users discuss ASTS losses, meme status, and potential rallies without specific company events. |
@@ -55,10 +59,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-12-02 00:40 | USO | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss USO price movements, war news, and express bullish opinions without specific company events. |
 | 2026-12-01 21:53 | CRDO | other | 9.9% | 0.2% | 100% / 0% / 0% / 0% | Users discuss CRDO earnings, express bearish sentiment, and speculate on insider selling. |
 | 2026-12-01 21:53 | MRVL | other | 8.8% | 0.1% | 100% / 5.0% / 2.5% / 2.5% | Chatter focuses on MRVL earnings results, CEO news, and conflicting predictions of a pump or dump. |
-| 2026-12-01 17:14 | CBRS | other | 1.7% | 0.1% | 100% / 27% / 9.1% / 9.1% | Users discuss CBRS price surge, Nvidia partnership, and potential pump-and-dump risks. |
-| 2026-12-01 13:41 | BE | other | 3.3% | 0.0% | 100% / 0% / 0% / 20% | Chatter focuses on a SpaceX contract announcement driving a massive price surge in Bloom Energy stock. |
-| 2026-12-01 00:44 | GOOG | other | 1.2% | 0.0% | 100% / 40% / 0% / 0% | Users express extreme bullishness, set price targets, and joke about GOOG rising, with no specific corporate events mentioned. |
-| 2026-12-01 00:44 | GOOGL | other | 0.4% | 0.0% | 100% / 0% / 0% / 0% | Users discuss GOOGL price movements, volume, and rumors of insider news or government backing. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
@@ -68,27 +68,27 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 189 | 15 | 7.9% | 20 | 55% | 73% | 0.63 | 6.9x | 0.74 | 0.90 |
+| all candidates | 196 | 15 | 7.7% | 21 | 52% | 73% | 0.61 | 6.8x | 0.72 | 0.90 |
 | low float runner | 6 | 3 | 50% | 5 | 60% | 100% | 0.75 | 1.2x | 1.00 | 1.00 |
-| other | 183 | 12 | 6.6% | 15 | 53% | 67% | 0.59 | 8.1x | 0.65 | 0.89 |
+| other | 190 | 12 | 6.3% | 16 | 50% | 67% | 0.57 | 7.9x | 0.63 | 0.88 |
 | pump types together | 6 | 3 | 50% | 5 | 60% | 100% | 0.75 | 1.2x | 1.00 | 1.00 |
 | weeks of 2026-11-02 to 2026-11-09 | 148 | 11 | 7.4% | 13 | 62% | 73% | 0.67 | 8.3x | 0.69 | 0.89 |
-| weeks of 2026-11-16 to 2026-11-23 | 40 | 3 | 7.5% | 6 | 33% | 67% | 0.44 | 4.4x | 0.78 | 0.95 |
+| weeks of 2026-11-16 to 2026-11-23 | 47 | 3 | 6.4% | 7 | 29% | 67% | 0.40 | 4.5x | 0.77 | 0.95 |
 | weeks of 2026-11-30 to 2026-11-30 | 1 | 1 | 100% | 1 | 100% | 100% | 1.00 | 1.0x | 1.00 | - |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
-| all groups | 0.74 | 55% | 73% | 0.63 |
-| market only | 0.72 | 55% | 80% | 0.65 |
+| all groups | 0.72 | 52% | 73% | 0.61 |
+| market only | 0.70 | 52% | 80% | 0.63 |
 | social only | 0.39 | 54% | 47% | 0.50 |
 
 | Robustness check | Result | Detail |
 |---|---|---|
-| beats the base rate | pass | precision 55% vs base rate 7.9%; AP 0.74 |
+| beats the base rate | pass | precision 52% vs base rate 7.7%; AP 0.72 |
 | separate periods | not enough data | needs 3 positives in each of three blocks of weeks |
 | per pump type | not enough data | needs 5 positives in a pump type |
-| beats the control group | pass | flagged 47% vs their controls 2.9% |
-| survives slippage | pass | flagged mean 10-session return -37.1% vs unflagged -6.3% (needs -3% or lower) |
+| beats the control group | pass | flagged 47% vs their controls 2.6% |
+| survives slippage | pass | flagged mean 10-session return -37.5% vs unflagged -6.1% (needs -3% or lower) |
 
 Verdict: **not robust yet** (some checks need more labels).
 
@@ -98,8 +98,8 @@ Feature groups: all used; weak groups are pruned once the replay holds 20 positi
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 10 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| other | 10 | 0 | 0% | 1 | 0% | - | - | - | - | - |
+| all candidates | 11 | 0 | 0% | 1 | 0% | - | - | - | - | - |
+| other | 11 | 0 | 0% | 1 | 0% | - | - | - | - | - |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
