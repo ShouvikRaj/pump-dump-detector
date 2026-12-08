@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-08T19:29:57Z by run `48142622813`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-08T19:43:21Z by run `48145271002`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
