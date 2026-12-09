@@ -302,6 +302,23 @@ def test_controls_are_common_stock_not_warrants_units_rights_notes_or_preferreds
     assert sorted(market.pick_controls("seed", "listed", 4.0, universe, SYMS, exclude=set())) == ["A1", "A2", "B5", "B7"]
 
 
+def test_controls_skip_exchangeable_debt_trust_certificates_and_marked_preferreds():
+    names = {
+        "CCZ": "Comcast Holdings ZONES",
+        "GJS": "Goldman Sachs Group Securities STRATS Trust for Goldman Sachs Group Securities Series 2006-2",
+        "GJT": "Synthetic Fixed-Income Securities Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates Series 2006-3",
+        "MS^A": "Morgan Stanley Dep Shs repstg 1/1000 Pfd Ser A",
+        "EQH^A": "Equitable Holdings Inc. Depositary Shares",
+        "RAC/WS": "Rithm Acquisition Corp.",
+        "BRK/B": "Berkshire Hathaway Inc.",
+        "GEF.B": "Greif Inc. Corporation Class B Common Stock",
+        "BNS": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares",
+    }
+    universe = [{"symbol": s, "last_sale": 4.0, "name": n} for s, n in names.items()]
+    syms = {s: sym(s) for s in names}
+    assert sorted(market.pick_controls("seed", "listed", 4.0, universe, syms, exclude=set())) == ["BNS", "BRK/B", "GEF.B"]
+
+
 def test_controls_are_price_matched_when_enough_qualify():
     universe = uni(("BIG", 150.0), *[(f"B{i}", 3.0 + 0.1 * i) for i in range(12)])
     picks = market.pick_controls("seed", "listed", 4.0, universe, SYMS, exclude=set())

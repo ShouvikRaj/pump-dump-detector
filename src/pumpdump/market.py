@@ -197,14 +197,15 @@ def take_snapshot(src: MarketSources, ticker: str, as_of: float, sym: dict, now:
 
 
 # warrants, rights, units, notes and preferred shares share the Nasdaq list with stocks but are other instruments
-_OTHER_SECURITY = re.compile(r"\b(warrants?|notes?|debentures?)\b|\brights?\b(?! to receive)|%", re.I)
-_MAYBE_OTHER = re.compile(r"\b(units?|preferred|preference)\b", re.I)
+_OTHER_SECURITY = re.compile(r"\b(warrants?|notes?|debentures?|zones|strats)\b|asset-backed|\brights?\b(?! to receive)|%", re.I)
+_MAYBE_OTHER = re.compile(r"\b(units?|preferred|preference|pfd)\b", re.I)
+_OTHER_SYMBOL = re.compile(r"\^|[./](WS|U|R)$")  # the screener's marks for preferred series, warrants, units, rights
 _COMMON = re.compile(r"common (stock|shares|units)|ordinary shares", re.I)
 
 
-def common_stock(name: str) -> bool:
-    """Whether a Nasdaq screener name is a common share or an ADS of one, judged from its wording."""
-    if _OTHER_SECURITY.search(name):
+def common_stock(name: str, symbol: str = "") -> bool:
+    """Whether a Nasdaq screener row is a common share or an ADS of one, judged from its name and symbol."""
+    if _OTHER_SECURITY.search(name) or _OTHER_SYMBOL.search(symbol):
         return False
     return not _MAYBE_OTHER.search(name) or bool(_COMMON.search(name))
 
@@ -225,7 +226,7 @@ def pick_controls(seed: str, venue: str, price: float | None, universe: list[dic
 
     if venue == "listed":
         if universe:
-            pool = [r for r in universe if eligible(r["symbol"]) and r.get("last_sale") and common_stock(r.get("name", ""))]
+            pool = [r for r in universe if eligible(r["symbol"]) and r.get("last_sale") and common_stock(r.get("name", ""), r["symbol"])]
             for keep in (
                 lambda r: near(r["last_sale"], price) and near(r.get("market_cap"), market_cap),
                 lambda r: near(r["last_sale"], price),
