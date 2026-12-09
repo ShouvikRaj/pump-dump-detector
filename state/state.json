@@ -1,18 +1,7 @@
 {
-  "archive_behind_s": 784,
+  "archive_behind_s": 1590,
   "daily_done_for": "2026-12-08",
   "episodes": {
-    "IBKR": {
-      "episode_id": "IBKR-20261208T004758Z",
-      "first_flagged_at": 1796690878.1930325,
-      "last_flagged_at": 1796691351.1610882,
-      "n_flags": 2,
-      "peak_mentions": 11,
-      "peak_z": 2.478,
-      "reasons_seen": [
-        "mention_spike"
-      ]
-    },
     "LULU": {
       "episode_id": "LULU-20261208T004758Z",
       "first_flagged_at": 1796690878.1930325,
@@ -27,8 +16,8 @@
     "NYT": {
       "episode_id": "NYT-20261208T004758Z",
       "first_flagged_at": 1796690878.1930325,
-      "last_flagged_at": 1796777558.4815006,
-      "n_flags": 29,
+      "last_flagged_at": 1796778210.6969776,
+      "n_flags": 30,
       "peak_mentions": 26,
       "peak_z": 5.44,
       "reasons_seen": [
@@ -48,10 +37,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1796777558.51888,
-    "new_docs": 1826,
-    "run_id": "48199260645",
-    "started_at": 1796777305.8746877
+    "finished_at": 1796778210.7208624,
+    "new_docs": 4,
+    "run_id": "48201201116",
+    "started_at": 1796778111.8869095
   },
   "late": {
     "after": {
@@ -82,8 +71,8 @@
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796777314.3981059,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-08T23:10:04Z",
-      "last_error_at": 1796776536.4235978
+      "last_error": "Arctic Shift's archive stalled at 2026-12-09T00:35:22Z",
+      "last_error_at": 1796778120.585538
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
@@ -93,8 +82,8 @@
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796777310.8823247,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-08T23:10:04Z",
-      "last_error_at": 1796776516.1963181
+      "last_error": "Arctic Shift's archive stalled at 2026-12-09T00:35:22Z",
+      "last_error_at": 1796778116.1254363
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
@@ -104,8 +93,8 @@
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796777315.3121836,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-08T23:10:04Z",
-      "last_error_at": 1796776538.0546424
+      "last_error": "Arctic Shift's archive stalled at 2026-12-09T00:35:22Z",
+      "last_error_at": 1796778122.601402
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
@@ -115,8 +104,8 @@
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796777312.1539087,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-08T23:10:04Z",
-      "last_error_at": 1796776533.0006409
+      "last_error": "Arctic Shift's archive stalled at 2026-12-09T00:35:22Z",
+      "last_error_at": 1796778117.5608172
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
@@ -126,19 +115,19 @@
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796777322.3413913,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-08T23:10:04Z",
-      "last_error_at": 1796776539.409643
+      "last_error": "Arctic Shift's archive stalled at 2026-12-09T00:35:22Z",
+      "last_error_at": 1796778124.3672092
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796776879,
+      "cursor": 1796778000,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796777313.5425549,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-08T23:10:04Z",
-      "last_error_at": 1796776534.7963617
+      "last_error": "Arctic Shift's archive stalled at 2026-12-09T00:35:22Z",
+      "last_error_at": 1796778119.1340504
     }
   },
   "symbols_refresh_errors": 0,
