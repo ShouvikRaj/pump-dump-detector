@@ -1,5 +1,5 @@
 {
-  "archive_behind_s": 2005,
+  "archive_behind_s": 2795,
   "daily_done_for": "2026-12-08",
   "episodes": {
     "LULU": {
@@ -16,8 +16,8 @@
     "NYT": {
       "episode_id": "NYT-20261208T004758Z",
       "first_flagged_at": 1796690878.1930325,
-      "last_flagged_at": 1796792523.8945687,
-      "n_flags": 48,
+      "last_flagged_at": 1796793298.8458009,
+      "n_flags": 49,
       "peak_mentions": 27,
       "peak_z": 5.708,
       "reasons_seen": [
@@ -37,53 +37,35 @@
     }
   },
   "last_run": {
-    "finished_at": 1796792523.930679,
-    "new_docs": 193,
-    "run_id": "48232632085",
-    "started_at": 1796792418.8067992
+    "finished_at": 1796793298.8728507,
+    "new_docs": 399,
+    "run_id": "48234333275",
+    "started_at": 1796793209.4701707
   },
-  "late": {
-    "after": {
-      "pennystocks/comments": 1796686176,
-      "pennystocks/posts": 1796685085,
-      "smallstreetbets/comments": 1796687730,
-      "smallstreetbets/posts": 1796683037,
-      "wallstreetbets/comments": 1796686914,
-      "wallstreetbets/posts": 1796687805
-    },
-    "day": "2026-12-07",
-    "done": [
-      "pennystocks/posts",
-      "smallstreetbets/posts",
-      "wallstreetbets/posts",
-      "pennystocks/comments",
-      "smallstreetbets/comments"
-    ]
-  },
-  "late_done_for": "2026-12-06",
+  "late_done_for": "2026-12-07",
   "live_since": 1791153669.8332794,
   "streams": {
     "pennystocks/comments": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796787253,
+      "cursor": 1796788284,
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796790046.3721468,
       "last_error": "Arctic Shift's archive stalled at 2026-12-09T04:26:54Z",
-      "last_error_at": 1796792429.0034113
+      "last_error_at": 1796793219.8378248
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796780090,
+      "cursor": 1796792430,
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796790034.162356,
       "last_error": "Arctic Shift's archive stalled at 2026-12-09T04:26:54Z",
-      "last_error_at": 1796792424.0689223
+      "last_error_at": 1796793213.155541
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
@@ -94,7 +76,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796790047.7673602,
       "last_error": "Arctic Shift's archive stalled at 2026-12-09T04:26:54Z",
-      "last_error_at": 1796792432.5667884
+      "last_error_at": 1796793221.3131347
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
@@ -105,7 +87,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796790036.212935,
       "last_error": "Arctic Shift's archive stalled at 2026-12-09T04:26:54Z",
-      "last_error_at": 1796792425.4950511
+      "last_error_at": 1796793214.7982967
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
@@ -116,18 +98,18 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796790049.6292644,
       "last_error": "Arctic Shift's archive stalled at 2026-12-09T04:26:54Z",
-      "last_error_at": 1796792433.7275822
+      "last_error_at": 1796793229.4357877
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1796791873,
+      "cursor": 1796793120,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796790044.7362506,
       "last_error": "Arctic Shift's archive stalled at 2026-12-09T04:26:54Z",
-      "last_error_at": 1796792427.2753894
+      "last_error_at": 1796793218.6607366
     }
   },
   "symbols_refresh_errors": 0,
