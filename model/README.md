@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-08T10:50:35Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-09T00:22:45Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-07)
 
@@ -57,8 +57,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-12-02 00:40 | RBRK | other | 0.8% | 0.1% | 100% / 22% / 5.6% / 5.6% | Chatter discusses RBRK earnings results, a subsequent trading halt, and mixed opinions ranging from bullish hype to bearish warnings. |
 | 2026-12-02 00:40 | SLS | other | 5.4% | 0.1% | 100% / 33% / 0% / 6.7% | Users discuss SLS price movements, potential short squeezes, and reference a readout event. |
 | 2026-12-02 00:40 | USO | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss USO price movements, war news, and express bullish opinions without specific company events. |
-| 2026-12-01 21:53 | CRDO | other | 9.9% | 0.2% | 100% / 0% / 0% / 0% | Users discuss CRDO earnings, express bearish sentiment, and speculate on insider selling. |
-| 2026-12-01 21:53 | MRVL | other | 8.8% | 0.1% | 100% / 5.0% / 2.5% / 2.5% | Chatter focuses on MRVL earnings results, CEO news, and conflicting predictions of a pump or dump. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
@@ -68,27 +66,27 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 196 | 15 | 7.7% | 21 | 52% | 73% | 0.61 | 6.8x | 0.72 | 0.90 |
-| low float runner | 6 | 3 | 50% | 5 | 60% | 100% | 0.75 | 1.2x | 1.00 | 1.00 |
-| other | 190 | 12 | 6.3% | 16 | 50% | 67% | 0.57 | 7.9x | 0.63 | 0.88 |
-| pump types together | 6 | 3 | 50% | 5 | 60% | 100% | 0.75 | 1.2x | 1.00 | 1.00 |
+| all candidates | 202 | 15 | 7.4% | 23 | 48% | 73% | 0.58 | 6.4x | 0.69 | 0.90 |
+| low float runner | 7 | 3 | 43% | 6 | 50% | 100% | 0.67 | 1.2x | 1.00 | 1.00 |
+| other | 195 | 12 | 6.2% | 17 | 47% | 67% | 0.55 | 7.6x | 0.60 | 0.88 |
+| pump types together | 7 | 3 | 43% | 6 | 50% | 100% | 0.67 | 1.2x | 1.00 | 1.00 |
 | weeks of 2026-11-02 to 2026-11-09 | 148 | 11 | 7.4% | 13 | 62% | 73% | 0.67 | 8.3x | 0.69 | 0.89 |
-| weeks of 2026-11-16 to 2026-11-23 | 47 | 3 | 6.4% | 7 | 29% | 67% | 0.40 | 4.5x | 0.77 | 0.95 |
+| weeks of 2026-11-16 to 2026-11-23 | 53 | 3 | 5.7% | 9 | 22% | 67% | 0.33 | 3.9x | 0.75 | 0.94 |
 | weeks of 2026-11-30 to 2026-11-30 | 1 | 1 | 100% | 1 | 100% | 100% | 1.00 | 1.0x | 1.00 | - |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
-| all groups | 0.72 | 52% | 73% | 0.61 |
-| market only | 0.70 | 52% | 80% | 0.63 |
-| social only | 0.39 | 54% | 47% | 0.50 |
+| all groups | 0.69 | 48% | 73% | 0.58 |
+| market only | 0.68 | 48% | 80% | 0.60 |
+| social only | 0.33 | 44% | 47% | 0.45 |
 
 | Robustness check | Result | Detail |
 |---|---|---|
-| beats the base rate | pass | precision 52% vs base rate 7.7%; AP 0.72 |
+| beats the base rate | pass | precision 48% vs base rate 7.4%; AP 0.69 |
 | separate periods | not enough data | needs 3 positives in each of three blocks of weeks |
 | per pump type | not enough data | needs 5 positives in a pump type |
-| beats the control group | pass | flagged 47% vs their controls 2.6% |
-| survives slippage | pass | flagged mean 10-session return -37.5% vs unflagged -6.1% (needs -3% or lower) |
+| beats the control group | pass | flagged 43% vs their controls 4.8% |
+| survives slippage | pass | flagged mean 10-session return -34.4% vs unflagged -5.9% (needs -3% or lower) |
 
 Verdict: **not robust yet** (some checks need more labels).
 
@@ -98,8 +96,10 @@ Feature groups: all used; weak groups are pruned once the replay holds 20 positi
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 11 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| other | 11 | 0 | 0% | 1 | 0% | - | - | - | - | - |
+| all candidates | 16 | 0 | 0% | 1 | 0% | - | - | - | - | - |
+| low float runner | 1 | 0 | 0% | 0 | - | - | - | - | - | - |
+| other | 15 | 0 | 0% | 1 | 0% | - | - | - | - | - |
+| pump types together | 1 | 0 | 0% | 0 | - | - | - | - | - | - |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
