@@ -1,6 +1,6 @@
 # Stage 4 labels
 
-Updated 2026-12-10T11:19:44Z. Every candidate and control gets the same rule, `label-v1`, written down before any outcome was looked at (docs/stage4.md in the code branch). Sessions count from the flag; returns are against the price at the flag. All rows: `labels/labels.csv`.
+Updated 2026-12-10T23:30:43Z. Every candidate and control gets the same rule, `label-v1`, written down before any outcome was looked at (docs/stage4.md in the code branch). Sessions count from the flag; returns are against the price at the flag. All rows: `labels/labels.csv`.
 
 - **pump**: up 50% or more within 5 sessions, then down 40% or more from that peak within the next 10
 - **real news**: earnings, a completed acquisition, a change of control, bankruptcy or a material agreement that isn't a share sale, filed with the SEC (8-K) between 72 hours before the flag and session 5; it beats pump
@@ -9,12 +9,12 @@ Updated 2026-12-10T11:19:44Z. Every candidate and control gets the same rule, `l
 
 | Archetype | Role | Pump | Real news | Not pump | Crash | Pending | Unknown |
 |---|---|---|---|---|---|---|---|
-| low float runner | candidate | 1 | 4 | 12 | 8 of 18 (44%) | 1 | 0 |
-| low float runner | control | 1 | 5 | 46 | 6 of 52 (12%) | 2 | 0 |
+| low float runner | candidate | 1 | 4 | 13 | 8 of 18 (44%) | 0 | 0 |
+| low float runner | control | 1 | 5 | 48 | 6 of 54 (11%) | 0 | 0 |
 | otc penny | candidate | 0 | 0 | 1 | 0 of 1 (0%) | 0 | 0 |
 | otc penny | control | 0 | 0 | 2 | 0 of 2 (0%) | 0 | 0 |
-| other | candidate | 8 | 144 | 353 | 28 of 496 (6%) | 48 | 0 |
-| other | control | 1 | 166 | 806 | 3 of 970 (0%) | 114 | 0 |
+| other | candidate | 8 | 145 | 355 | 28 of 502 (6%) | 45 | 0 |
+| other | control | 1 | 166 | 818 | 3 of 982 (0%) | 102 | 0 |
 | unknown | candidate | 0 | 0 | 0 | - | 0 | 5 |
 
 Crash counts the snapshots whose crash label has settled.
@@ -26,24 +26,42 @@ Crash counts the snapshots whose crash label has settled.
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-12-10 00:39 | GME | candidate | other | real news |  |  |  |  | 8-K 2026-12-08T21:52 2.02,7.01,9.01 (news) |
 | 2026-12-08 00:47 | LULU | candidate | other | real news |  |  |  |  | 8-K 2026-12-08T21:08 2.02,8.01,9.01 (news) |
+| 2026-12-05 00:55 | AVGO | candidate | other | real news |  |  |  |  | 8-K 2026-12-09T21:17 2.02,8.01,9.01 (news) |
 | 2026-12-05 00:55 | CASY | control | other | real news |  |  |  |  | 8-K 2026-12-08T21:30 2.02,9.01 (news) |
 | 2026-12-03 00:53 | CRM | candidate | other | real news |  | +10% |  |  | 8-K 2026-12-02T21:06 2.02,9.01 (news) |
 | 2026-12-02 00:40 | RBRK | candidate | other | real news |  | +24% |  |  | 8-K 2026-11-30T21:09 2.02,9.01 (news) |
 | 2026-12-01 21:53 | MRVL | candidate | other | real news |  | +11% |  |  | 8-K 2026-12-01T21:06 2.02,9.01 (news) |
 | 2026-12-01 21:53 | CRDO | candidate | other | real news |  | +9% |  |  | 8-K 2026-12-01T21:11 2.02,9.01 (news) |
 | 2026-12-01 00:44 | DG | control | other | real news |  | +2% |  |  | 8-K 2026-12-03T11:54 2.02,5.02,7.01,9.01 (news) |
-| 2026-11-26 00:54 | VTI | candidate | other | not pump |  | +3% |  |  |  |
-| 2026-11-26 00:44 | SOXS | candidate | other | not pump |  | +5% |  |  |  |
-| 2026-11-26 00:44 | SOXL | candidate | other | not pump |  | +46% |  |  |  |
-| 2026-11-25 21:55 | SGOV | candidate | other | not pump |  | +0% |  |  |  |
+| 2026-11-26 00:54 | VTI | candidate | other | not pump | no | +3% |  | -2% |  |
+| 2026-11-26 00:54 | META | candidate | other | not pump | no | +7% |  | +2% | 8-K 2026-11-23T21:54 8.01 |
+| 2026-11-26 00:54 | AAPL | candidate | other | not pump | no | +1% |  | -4% |  |
+| 2026-11-26 00:54 | WWD | control | other | not pump | no | +9% |  | +2% |  |
+| 2026-11-26 00:54 | WAB | control | other | not pump | no | +6% |  | -2% |  |
+| 2026-11-26 00:54 | STLD | control | other | not pump | no | +6% |  | -2% |  |
+| 2026-11-26 00:54 | MMM | control | other | not pump | no | +2% |  | -3% |  |
+| 2026-11-26 00:54 | MEDP | control | other | not pump | no | +5% |  | -1% |  |
+| 2026-11-26 00:54 | HON | control | other | not pump | no | +6% |  | +1% | 8-K 2026-11-30T12:09 5.02,7.01,9.01 |
+| 2026-11-26 00:44 | SOXS | candidate | other | not pump | no | +5% |  | -35% |  |
+| 2026-11-26 00:44 | SOXL | candidate | other | not pump | no | +46% |  | -9% |  |
+| 2026-11-26 00:44 | NRSN | candidate | low float runner | not pump | yes | +12% |  | -58% | 6-K 2026-11-30T13:30 no items; 6-K 2026-12-01T13:30 no items |
+| 2026-11-26 00:44 | SEPN | control | other | not pump | no | +17% |  | +2% |  |
+| 2026-11-26 00:44 | REVB | control | low float runner | not pump | no | +5% |  | -12% |  |
+| 2026-11-26 00:44 | PACS | control | other | not pump | no | +4% |  | -1% |  |
+| 2026-11-26 00:44 | OCFC | control | other | not pump | no | +1% |  | -8% |  |
+| 2026-11-26 00:44 | INTS | control | low float runner | not pump | no | +9% |  | -2% |  |
+| 2026-11-26 00:44 | EXE | control | other | not pump | no | +2% |  | -4% |  |
+| 2026-11-25 21:55 | SGOV | candidate | other | not pump | no | +0% |  | -0% |  |
+| 2026-11-25 21:55 | BILL | control | other | not pump | no | +1% |  | +0% |  |
+| 2026-11-25 21:55 | ATRC | control | other | not pump | no | -3% |  | -8% |  |
 | 2026-11-25 00:43 | BENF | candidate | other | not pump | no | +49% |  | -33% | 8-K 2026-11-24T12:45 7.01,8.01,9.01 |
-| 2026-11-25 00:43 | OBAI | control | other | not pump | yes | +0% |  | -58% | 8-K 2026-11-23T21:05 5.03,9.01 |
+| 2026-11-25 00:43 | OBAI | control | other | not pump | yes | +0% | -74% | -58% | 8-K 2026-11-23T21:05 5.03,9.01 |
 | 2026-11-25 00:43 | BMR | control | other | not pump | no | +39% |  | -3% |  |
 | 2026-11-24 21:15 | DELL | candidate | other | real news | no | +25% |  | +3% | 8-K 2026-11-24T21:09 2.02,9.01 (news) |
 | 2026-11-24 21:15 | HCA | control | other | not pump | no | +5% |  | -5% |  |
 | 2026-11-24 21:15 | ETN | control | other | not pump | no | +12% |  | -0% |  |
 | 2026-11-24 00:45 | SOAR | candidate | other | not pump | no | +7% |  | -3% | 8-K 2026-11-23T15:40 8.01,9.01 |
-| 2026-11-24 00:45 | NYT | candidate | other | not pump | no | +7% |  | +2% |  |
+| 2026-11-24 00:45 | NYT | candidate | other | not pump | no | +7% | -6% | +2% |  |
 | 2026-11-24 00:45 | MSS | candidate | low float runner | not pump | no | +11% | -41% | -27% | 8-K 2026-11-21T01:00 3.01,5.02,9.01; 8-K 2026-11-27T21:01 3.01,7.01,9.01 |
 | 2026-11-24 00:45 | IVVD | candidate | other | not pump | no | +34% |  | +9% | 8-K 2026-11-23T13:32 8.01,9.01 |
 | 2026-11-24 00:45 | HPE | candidate | other | real news | no | +5% |  | -10% | 8-K 2026-11-23T21:12 2.02,7.01,9.01 (news) |
@@ -56,23 +74,5 @@ Crash counts the snapshots whose crash label has settled.
 | 2026-11-24 00:45 | HTLM | control | other | not pump | no | +12% | -18% | -8% | 8-K/6-K 2026-11-23T14:00 no items |
 | 2026-11-24 00:45 | FUTU | control | other | not pump | no | +5% |  | -2% |  |
 | 2026-11-24 00:45 | FINV | control | other | not pump | no | +14% |  | -3% | 6-K 2026-11-27T13:59 no items |
-| 2026-11-24 00:45 | EQT | control | other | not pump | no | +10% |  | +2% |  |
-| 2026-11-24 00:45 | ENLV | control | low float runner | not pump | yes | +42% |  | -41% | 8-K/6-K 2026-11-23T13:00 no items; 6-K 2026-11-30T13:03 no items |
-| 2026-11-24 00:45 | DYAI | control | other | not pump | no | +0% | -28% | -22% |  |
-| 2026-11-24 00:45 | ADGM | control | low float runner | not pump | no | -2% | -43% | -36% |  |
-| 2026-11-23 00:51 | SMCI | candidate | other | not pump | no | +19% | -21% | +2% |  |
-| 2026-11-23 00:51 | RF | control | other | not pump | no | +5% |  | -2% |  |
-| 2026-11-23 00:51 | JHX | control | other | not pump | no | +11% |  | +2% |  |
-| 2026-11-22 00:48 | NYT | candidate | other | not pump | no | +6% |  | -0% |  |
-| 2026-11-22 00:48 | MSTR | candidate | other | not pump | no | +15% | -33% | -19% | 8-K 2026-11-23T13:00 7.01,8.01; 8-K 2026-11-30T13:00 7.01,8.01 |
-| 2026-11-22 00:48 | TRMB | control | other | not pump | no | +10% |  | +6% |  |
-| 2026-11-22 00:48 | RYAAY | control | other | not pump | no | +7% |  | +2% |  |
-| 2026-11-22 00:48 | HONA | control | other | not pump | no | +13% |  | +3% |  |
-| 2026-11-22 00:48 | DT | control | other | not pump | no | +9% |  | +4% | 8-K 2026-11-30T13:06 5.02,7.01,9.01 |
-| 2026-11-21 03:02 | ASML | candidate | other | not pump | no | +10% | -13% | +1% |  |
-| 2026-11-21 03:02 | GHC | control | other | not pump | no | +2% |  | -0% |  |
-| 2026-11-21 03:02 | ESLT | control | other | not pump | no | +7% |  | +1% |  |
-| 2026-11-21 00:55 | VOO | candidate | other | not pump | no | +5% |  | +3% |  |
-| 2026-11-21 00:55 | CRWD | candidate | other | real news | no | +8% |  | -4% | 8-K 2026-11-23T11:04 2.02,9.01 (news); 8-K 2026-11-23T11:15 1.01,7.01,9.01 (news) |
 
-1505 older rows are in `labels/labels.csv`.
+1523 older rows are in `labels/labels.csv`.
