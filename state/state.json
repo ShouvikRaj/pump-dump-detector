@@ -1,5 +1,5 @@
 {
-  "archive_behind_s": 4633,
+  "archive_behind_s": 5418,
   "daily_done_for": "2026-12-09",
   "episodes": {
     "GME": {
@@ -26,10 +26,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1796888944.2538452,
-    "new_docs": 3,
-    "run_id": "48498714438",
-    "started_at": 1796888884.40243
+    "finished_at": 1796889769.0255399,
+    "new_docs": 0,
+    "run_id": "48500663197",
+    "started_at": 1796889669.475925
   },
   "late_done_for": "2026-12-08",
   "live_since": 1791153669.8332794,
@@ -43,7 +43,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796877785.8593216,
       "last_error": "Arctic Shift's archive stalled at 2026-12-10T06:30:51Z",
-      "last_error_at": 1796888933.2698143
+      "last_error_at": 1796889755.660131
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
@@ -54,7 +54,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796877742.988363,
       "last_error": "Arctic Shift's archive stalled at 2026-12-10T06:30:51Z",
-      "last_error_at": 1796888890.2720296
+      "last_error_at": 1796889678.1892908
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
@@ -65,18 +65,18 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796877804.2841258,
       "last_error": "Arctic Shift's archive stalled at 2026-12-10T06:30:51Z",
-      "last_error_at": 1796888935.7471678
+      "last_error_at": 1796889761.0953622
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "cursor": 1796885663,
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796877748.358722,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-10T06:30:51Z",
-      "last_error_at": 1796888895.9493482
+      "last_error": "HTTP 422 for posts r/smallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}",
+      "last_error_at": 1796889744.0849
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
@@ -87,7 +87,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796874636.023329,
       "last_error": "Arctic Shift's archive stalled at 2026-12-10T06:30:51Z",
-      "last_error_at": 1796888938.6734648
+      "last_error_at": 1796889763.0794601
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
@@ -98,7 +98,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1796877783.5724971,
       "last_error": "Arctic Shift's archive stalled at 2026-12-10T06:30:51Z",
-      "last_error_at": 1796888930.962348
+      "last_error_at": 1796889753.2988646
     }
   },
   "symbols_refresh_errors": 0,
