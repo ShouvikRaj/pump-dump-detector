@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-10T00:17:43Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-10T14:18:36Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-07)
 
@@ -19,6 +19,7 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 
 | Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
 |---|---|---|---|---|---|---|
+| 2026-12-10 00:39 | GME | other | 0.0% | 0.0% | 100% / 0% / 0% / 0% | Users discuss GME's Bitcoin exit, past squeeze, and current subreddit moderation rules regarding positive news. |
 | 2026-12-08 00:47 | IBKR | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss IBKR app glitches, market hours confusion, and liquidity issues, with no mention of the stock itself. |
 | 2026-12-08 00:47 | LULU | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss LULU earnings, express bearish views, and make unrelated jokes about the brand. |
 | 2026-12-08 00:47 | NYT | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss NYT's journalism, political bias, and relationship with Nvidia, with no specific stock events or purchase pitches. |
@@ -43,9 +44,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-12-04 00:41 | IONQ | other | 3.5% | 0.1% | 100% / 20% / 0% / 0% | Users discuss IONQ, with some urging purchases and others shorting or selling. |
 | 2026-12-04 00:41 | LAES | other | **35%** | 0.6% | 100% / 22% / 5.0% / 0% | Users discuss LAES stock, citing post-quantum security news and price surges, with mixed bullish hype and bearish warnings. |
 | 2026-12-04 00:41 | MSTR | other | 1.4% | 0.1% | 100% / 2.5% / 7.5% / 0% | Chatter discusses MSTR price drops, shorting, and skepticism about the stock's value and potential for a dump. |
-| 2026-12-03 00:53 | ASML | other | 0.4% | 0.0% | 100% / 29% / 0% / 21% | Users discuss ASML's role in chip manufacturing, China's supply chain, and a fabricated news story about a massive machine purchase. |
-| 2026-12-03 00:53 | CRM | other | 0.2% | 0.0% | 100% / 0% / 0% / 0% | Users discuss CRM's earnings beat and subsequent price drop, debating the validity of the move and comparing it to SNOW. |
-| 2026-12-03 00:46 | ALAB | other | 2.2% | 0.2% | 100% / 10% / 0% / 30% | Users discuss ALAB's potential S&P 500 inclusion and subsequent price movements. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
@@ -85,13 +83,13 @@ Feature groups: all used; weak groups are pruned once the replay holds 20 positi
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 18 | 0 | 0% | 2 | 0% | - | - | - | - | - |
+| all candidates | 19 | 0 | 0% | 2 | 0% | - | - | - | - | - |
 | low float runner | 1 | 0 | 0% | 0 | - | - | - | - | - | - |
-| other | 17 | 0 | 0% | 2 | 0% | - | - | - | - | - |
+| other | 18 | 0 | 0% | 2 | 0% | - | - | - | - | - |
 | pump types together | 1 | 0 | 0% | 0 | - | - | - | - | - | - |
 | weeks of 2026-11-23 to 2026-11-23 | 13 | 0 | 0% | 2 | 0% | - | - | - | - | - |
 | weeks of 2026-11-30 to 2026-11-30 | 4 | 0 | 0% | 0 | - | - | - | - | - | - |
-| weeks of 2026-12-07 to 2026-12-07 | 1 | 0 | 0% | 0 | - | - | - | - | - | - |
+| weeks of 2026-12-07 to 2026-12-07 | 2 | 0 | 0% | 0 | - | - | - | - | - | - |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
