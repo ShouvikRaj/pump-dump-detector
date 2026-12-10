@@ -6410,9 +6410,9 @@ scan-kucoin-QAIT-2026120305,scan,spike,settled,0.001036,0.001128,0.822394,26.0,1
 scan-gate-ARG-2026120306,scan,spike,settled,0.08223,0.09506,0.877417,25.0,1,1,0,0.0,-0.046181,-0.255102,0.314959,-0.103303,0,crypto-label-v1
 scan-gate-POR-2026120306,scan,spike,settled,0.05985,0.06295,0.515288,28.0,1,1,0,0.0,-0.020334,-0.163781,0.088324,-0.063225,0,crypto-label-v1
 scan-binance-DOGS-2026120306,scan,spike,settled,2.468e-05,2.755e-05,0.337115,48.0,1,1,0,0.0,-0.088929,-0.211615,0.045372,-0.146279,0,crypto-label-v1
-scan-gate-CELL-2026120308,scan,spike,pending,0.04407,0.0555,0.397549,49.0,1,1,,0.0,,,,,0,crypto-label-v1
-scan-mexc-MTX-2026120309,scan,spike,pending,0.58012,0.61181,0.277322,49.0,1,1,,0.0,,,,,0,crypto-label-v1
-scan-kucoin-MTX-2026120309,scan,spike,pending,0.5912,0.6275,0.258796,50.0,1,1,,0.0,,,,,0,crypto-label-v1
+scan-gate-CELL-2026120308,scan,spike,settled,0.04407,0.0555,0.397549,49.0,1,1,0,0.0,0.675676,0.099279,1.25982,-0.147928,0,crypto-label-v1
+scan-mexc-MTX-2026120309,scan,spike,settled,0.58012,0.61181,0.277322,49.0,1,1,1,0.0,-0.24488,0.642634,0.086203,-0.311845,0,crypto-label-v1
+scan-kucoin-MTX-2026120309,scan,spike,settled,0.5912,0.6275,0.258796,50.0,1,1,1,0.0,-0.267092,0.57243,0.103108,-0.29259,0,crypto-label-v1
 scan-gate-SWARMS-2026120310,scan,spike,pending,0.007031,0.007806,0.22415,40.0,1,1,,0.0,,,,,0,crypto-label-v1
 scan-kucoin-SWARMS-2026120310,scan,spike,pending,0.00708,0.00788,0.217514,40.0,1,1,,0.0,,,,,0,crypto-label-v1
 tg-Whalesguide-19631,telegram,call,pending,0.020556,0.020484,0.074917,17.8,0,0,,0.03593,,,,,0,crypto-label-v1
@@ -6668,3 +6668,12 @@ scan-kucoin-NOM-2026121006,scan,spike,pending,0.000992,0.001111,0.233871,,1,,,0.
 scan-binance-NOM-2026121006,scan,spike,pending,0.000993,0.001116,0.251762,,1,,,0.0,,,,,0,crypto-label-v1
 scan-gate-FARM-2026121007,scan,spike,pending,4.654,5.0,0.334981,,1,,,0.0,,,,,0,crypto-label-v1
 scan-gate-WAVES-2026121007,scan,spike,pending,0.1188,0.131,0.25,,1,,,0.0,,,,,0,crypto-label-v1
+tg-Whalesguide-19654,telegram,call,pending,,,,,,,,,,,,,,crypto-label-v1
+scan-mexc-POWER-2026121008,scan,spike,pending,0.07836,0.08262,0.339714,,1,1,,0.0,,,,,0,crypto-label-v1
+scan-mexc-SUPRA-2026121008,scan,spike,pending,0.0001401,0.0001747,0.304782,,1,1,,0.0,,,,,0,crypto-label-v1
+scan-mexc-UMA-2026121009,scan,spike,pending,0.2047,0.311,0.671715,,1,,,0.0,,,,,0,crypto-label-v1
+scan-gate-SUPRA-2026121008,scan,spike,pending,0.00014,0.00017401,0.428571,,1,1,,0.0,,,,,0,crypto-label-v1
+scan-binance-API3-2026121009,scan,spike,pending,0.1509,0.1699,0.39165,,1,,,0.0,,,,,0,crypto-label-v1
+scan-binance-GNS-2026121008,scan,spike,pending,0.182,0.186,0.258242,,1,1,,0.0,,,,,0,crypto-label-v1
+scan-binance-PORTO-2026121009,scan,spike,pending,0.242,0.251,0.260331,,1,,,0.0,,,,,0,crypto-label-v1
+scan-binance-UMA-2026121009,scan,spike,pending,0.205,0.308,0.643902,,1,,,0.0,,,,,0,crypto-label-v1
