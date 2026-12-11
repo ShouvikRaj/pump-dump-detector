@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-11T00:25:14Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-11T14:54:48Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-07)
 
@@ -19,6 +19,13 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 
 | Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
 |---|---|---|---|---|---|---|
+| 2026-12-11 03:05 | TQQQ | other | 5.5% | 0.4% | 100% / 0% / 0% / 0% | Users discuss TQQQ positions, express bearish views, and joke about a reverse split. |
+| 2026-12-11 00:50 | AMC | other | 0.2% | 0.0% | 100% / 0% / 0% / 0% | Users discuss AMC stock performance, express bullish sentiment, and make jokes about working at the company. |
+| 2026-12-11 00:50 | AVGO | other | 0.3% | 0.0% | 100% / 0% / 0% / 0% | Chatter discusses AVGO's unusual performance relative to peers, with mixed opinions on earnings and market manipulation. |
+| 2026-12-11 00:50 | BYND | low float runner | 2.3% | 0.7% | 100% / 42% / 0% / 0% | Users discuss a massive price rally and set price targets for BYND. |
+| 2026-12-11 00:50 | IBKR | other | 0.0% | 0.0% | 100% / 0% / 0% / 0% | Users discuss Interactive Brokers Group as a broker platform, comparing it to competitors like Schwab and Robinhood. |
+| 2026-12-11 00:50 | MOBX | low float runner | **78%** | 0.5% | 100% / 18% / 0% / 0% | Users discuss MOBX price targets, breakout levels, and express bullish optimism about potential gains. |
+| 2026-12-11 00:50 | SGOV | other | 0.1% | 0.0% | 100% / 13% / 0% / 0% | Users discuss SGOV as a safe-haven asset and cash alternative, with some urging others to buy. |
 | 2026-12-10 00:39 | GME | other | 0.0% | 0.0% | 100% / 0% / 0% / 0% | Users discuss GME's Bitcoin exit, past squeeze, and current subreddit moderation rules regarding positive news. |
 | 2026-12-08 00:47 | IBKR | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss IBKR app glitches, market hours confusion, and liquidity issues, with no mention of the stock itself. |
 | 2026-12-08 00:47 | LULU | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss LULU earnings, express bearish views, and make unrelated jokes about the brand. |
@@ -40,10 +47,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-12-05 00:55 | VOO | other | 0.5% | 0.0% | 100% / 0% / 0% / 0% | Users discuss VOO as a safe, long-term investment alternative to gambling or active trading. |
 | 2026-12-04 23:12 | VTI | other | 0.2% | 0.0% | 100% / 0% / 0% / 0% | Users discuss VTI as a safe, long-term index fund investment, contrasting it with riskier assets. |
 | 2026-12-04 20:23 | ORCL | other | 0.5% | 0.0% | 100% / 0% / 0% / 0% | Chatter discusses ORCL price levels, potential CDS ETFs, and unrelated OpenAI news. |
-| 2026-12-04 00:41 | ECC | other | 0.3% | 0.0% | 0% / 0% / 0% / 0% | All documents discuss cryptographic concepts (ECC, RSA, quantum computing) unrelated to the stock Eagle Point Credit Company. |
-| 2026-12-04 00:41 | IONQ | other | 3.5% | 0.1% | 100% / 20% / 0% / 0% | Users discuss IONQ, with some urging purchases and others shorting or selling. |
-| 2026-12-04 00:41 | LAES | other | **35%** | 0.6% | 100% / 22% / 5.0% / 0% | Users discuss LAES stock, citing post-quantum security news and price surges, with mixed bullish hype and bearish warnings. |
-| 2026-12-04 00:41 | MSTR | other | 1.4% | 0.1% | 100% / 2.5% / 7.5% / 0% | Chatter discusses MSTR price drops, shorting, and skepticism about the stock's value and potential for a dump. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
@@ -83,13 +86,13 @@ Feature groups: all used; weak groups are pruned once the replay holds 20 positi
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 23 | 0 | 0% | 3 | 0% | - | - | - | - | - |
+| all candidates | 24 | 0 | 0% | 3 | 0% | - | - | - | - | - |
 | low float runner | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| other | 21 | 0 | 0% | 2 | 0% | - | - | - | - | - |
+| other | 22 | 0 | 0% | 2 | 0% | - | - | - | - | - |
 | pump types together | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
 | weeks of 2026-11-23 to 2026-11-23 | 16 | 0 | 0% | 3 | 0% | - | - | - | - | - |
 | weeks of 2026-11-30 to 2026-11-30 | 5 | 0 | 0% | 0 | - | - | - | - | - | - |
-| weeks of 2026-12-07 to 2026-12-07 | 2 | 0 | 0% | 0 | - | - | - | - | - | - |
+| weeks of 2026-12-07 to 2026-12-07 | 3 | 0 | 0% | 0 | - | - | - | - | - | - |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
