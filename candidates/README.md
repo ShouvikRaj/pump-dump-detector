@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-11T12:47:21Z by run `48785532956`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-11T13:01:50Z by run `48787625721`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -8,8 +8,8 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | Ticker | Flagged since (UTC) | Why | Mentions 24h | Baseline/day | Authors | Hype posts | Subreddits | Exchange | StockTwits | Example |
 |---|---|---|---|---|---|---|---|---|---|---|
 | AMC | 2026-12-11 00:50 | mention spike | 11 | 3.57 | 11 | 0 | wallstreetbets 8, smallstreetbets 3 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yhuk5c/comment/19txo1qiaohwi/) |
-| BYND | 2026-12-11 00:50 | mention spike | 30 | 7.43 | 12 | 0 | wallstreetbets 30 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yhtgwi/comment/19tyhuqj5hxc1/) |
-| GME | 2026-12-10 00:39 | mention spike | 48 | 15.86 | 44 | 0 | wallstreetbets 47, smallstreetbets 1 | NYSE | #9 | [link](https://www.reddit.com/r/wallstreetbets/comments/1yhxn54/) |
+| BYND | 2026-12-11 00:50 | mention spike | 28 | 7.71 | 11 | 0 | wallstreetbets 28 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yhtgwi/comment/19tyhuqj5hxc1/) |
+| GME | 2026-12-10 00:39 | mention spike | 47 | 16.0 | 43 | 0 | wallstreetbets 46, smallstreetbets 1 | NYSE | #6 | [link](https://www.reddit.com/r/wallstreetbets/comments/1yhxn54/) |
 | SGOV | 2026-12-11 00:50 | mention spike | 13 | 3.71 | 11 | 0 | wallstreetbets 13 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yhtgwi/comment/19txnnp8k32mb/) |
 | IBKR | 2026-12-11 00:50 | mention spike | 14 | 6.43 | 14 | 0 | wallstreetbets 14 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yhgml2/comment/19txsbsrao1r5/) |
 | MOBX | 2026-12-11 00:50 | mention spike | 9 | 1.29 | 7 | 0 | pennystocks 8, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1yhz0g8/) |
