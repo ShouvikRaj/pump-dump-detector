@@ -10008,3 +10008,16 @@ run_id,run_started_at_utc,stream,mode,after_utc,fetched,new,pages,complete,curso
 48681226222,2026-12-11T00:24:35Z,wallstreetbets/comments,live,2026-12-10T23:07:01Z,543,42,6,1,2026-12-11T00:17:02Z,814.0,2271.6,
 48681226222,2026-12-11T00:24:35Z,smallstreetbets/comments,late,2026-12-09T23:34:13Z,0,0,0,0,,,,"HTTP 422 for comments r/smallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
 48681226222,2026-12-11T00:24:35Z,wallstreetbets/comments,late,2026-12-09T02:17:11Z,2667,6,27,0,,,163282.5,
+48683183741,2026-12-11T00:37:37Z,pennystocks/posts,live,2026-12-10T19:30:39Z,4,0,1,1,2026-12-10T22:30:39Z,14.0,,
+48683183741,2026-12-11T00:37:37Z,smallstreetbets/posts,live,2026-12-10T21:06:21Z,11,3,1,1,2026-12-11T00:32:23Z,16.0,416.7,
+48683183741,2026-12-11T00:37:37Z,wallstreetbets/posts,live,2026-12-10T21:24:30Z,33,0,1,1,2026-12-11T00:24:30Z,14.0,,
+48683183741,2026-12-11T00:37:37Z,pennystocks/comments,live,2026-12-10T22:00:44Z,4,3,1,1,2026-12-10T23:19:46Z,5910.0,7692.1,
+48683183741,2026-12-11T00:37:37Z,smallstreetbets/comments,live,2026-12-10T23:19:28Z,8,2,1,1,2026-12-11T00:30:51Z,780.5,498.0,
+48683183741,2026-12-11T00:37:37Z,wallstreetbets/comments,live,2026-12-10T23:47:02Z,48,27,1,1,2026-12-11T00:30:53Z,1577.0,2236.6,
+48683183741,2026-12-11T00:37:37Z,pennystocks/posts,reconcile,2026-12-09T23:59:59Z,13,0,1,1,,,,
+48683183741,2026-12-11T00:37:37Z,smallstreetbets/posts,reconcile,2026-12-09T23:59:59Z,36,0,1,1,,,,
+48683183741,2026-12-11T00:37:37Z,wallstreetbets/posts,reconcile,2026-12-09T23:59:59Z,156,0,2,1,,,,
+48683183741,2026-12-11T00:37:37Z,pennystocks/comments,reconcile,2026-12-09T23:59:59Z,153,95,2,1,,,36594.1,
+48683183741,2026-12-11T00:37:37Z,smallstreetbets/comments,reconcile,2026-12-09T23:59:59Z,351,247,4,1,,,28991.6,
+48683183741,2026-12-11T00:37:37Z,wallstreetbets/comments,reconcile,2026-12-09T23:59:59Z,17616,12225,177,1,,,33237.2,
+48683183741,2026-12-11T00:37:37Z,smallstreetbets/comments,late,2026-12-09T23:34:13Z,0,0,0,0,,,,"HTTP 422 for comments r/smallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
