@@ -1,6 +1,6 @@
 # Paper trading
 
-Updated 2026-12-10T14:23:09Z. Rule `paper-v2` (docs/paper-trading.md on the code branch), written down before any model was trained. Simulated shorts only: no broker, no money. Each trade: short at the open after the first red day (later if the short-sale restriction is in force) within 5 sessions of a crash-model flag, stop at the run's high (at most 30% above entry), target 30% below, cover after 10 sessions; risk 0.5% of equity per trade.
+Updated 2026-12-11T00:25:16Z. Rule `paper-v2` (docs/paper-trading.md on the code branch), written down before any model was trained. Simulated shorts only: no broker, no money. Each trade: short at the open after the first red day (later if the short-sale restriction is in force) within 5 sessions of a crash-model flag, stop at the run's high (at most 30% above entry), target 30% below, cover after 10 sessions; risk 0.5% of equity per trade.
 
 **The crash model hasn't passed its five robustness checks yet**, so every trade below is a *shadow* trade: worked out by the same rule, shown so the machinery can be checked, but not part of the verdict.
 
@@ -15,10 +15,10 @@ Per trade, net of costs; the flagged row counts only trades the account took. Ba
 | flagged | 6 | 1 | base | -0.8% | 33% | 0.92 | -0.04 | 40% |
 |  |  |  | stress | -3.8% | 33% | 0.67 | -0.17 | 29% |
 |  |  |  | heavy | -5.8% | 33% | 0.55 | -0.26 | 24% |
-| unflagged | 159 | 27 | base | -0.5% | 31% | 0.90 | -0.04 | 0% |
-|  |  |  | stress | -4.6% | 19% | 0.40 | -0.38 | 0% |
-|  |  |  | heavy | -6.6% | 17% | 0.29 | -0.55 | 0% |
-| controls | 16 | 3 | base | -4.3% | 19% | 0.15 | -0.74 | 0% |
+| unflagged | 161 | 26 | base | -0.6% | 31% | 0.88 | -0.05 | 0% |
+|  |  |  | stress | -4.6% | 19% | 0.40 | -0.39 | 0% |
+|  |  |  | heavy | -6.6% | 17% | 0.29 | -0.56 | 0% |
+| controls | 16 | 4 | base | -4.3% | 19% | 0.15 | -0.74 | 0% |
 |  |  |  | stress | -7.6% | 6% | 0.03 | -1.41 | 0% |
 |  |  |  | heavy | -9.6% | 6% | 0.01 | -1.78 | 0% |
 
@@ -51,12 +51,9 @@ Scored candidates (and controls) for which the rule gave no trade, and why.
 | unflagged | stop more than 30% above entry | 10 |
 | unflagged | 20-day dollar volume under $1M | 8 |
 | unflagged | no red day | 4 |
+| unflagged | waiting for entry | 3 |
 | unflagged | SSR in force | 2 |
-| unflagged | waiting for a red day | 2 |
 | unflagged | price under $1 | 1 |
-| unflagged | waiting for entry | 1 |
-| unflagged | waiting for bars | 1 |
 | controls | 20-day dollar volume under $1M | 33 |
 | controls | price under $1 | 2 |
 | controls | no red day | 1 |
-| controls | waiting for entry | 1 |
