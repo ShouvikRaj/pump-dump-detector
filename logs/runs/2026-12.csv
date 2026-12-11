@@ -10021,3 +10021,11 @@ run_id,run_started_at_utc,stream,mode,after_utc,fetched,new,pages,complete,curso
 48683183741,2026-12-11T00:37:37Z,smallstreetbets/comments,reconcile,2026-12-09T23:59:59Z,351,247,4,1,,,28991.6,
 48683183741,2026-12-11T00:37:37Z,wallstreetbets/comments,reconcile,2026-12-09T23:59:59Z,17616,12225,177,1,,,33237.2,
 48683183741,2026-12-11T00:37:37Z,smallstreetbets/comments,late,2026-12-09T23:34:13Z,0,0,0,0,,,,"HTTP 422 for comments r/smallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
+48685105697,2026-12-11T00:50:55Z,pennystocks/posts,live,2026-12-10T19:30:39Z,4,0,1,1,2026-12-10T22:30:39Z,14.0,,
+48685105697,2026-12-11T00:50:55Z,smallstreetbets/posts,live,2026-12-10T21:32:23Z,10,0,1,1,2026-12-11T00:32:23Z,16.0,,
+48685105697,2026-12-11T00:50:55Z,wallstreetbets/posts,live,2026-12-10T21:24:30Z,34,1,1,1,2026-12-11T00:37:38Z,14.5,815.5,
+48685105697,2026-12-11T00:50:55Z,pennystocks/comments,live,2026-12-10T22:49:46Z,0,0,0,0,2026-12-10T23:19:46Z,,,"HTTP 422 for comments r/pennystocks after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
+48685105697,2026-12-11T00:50:55Z,smallstreetbets/comments,live,2026-12-11T00:00:51Z,2,0,1,1,2026-12-11T00:30:51Z,35.0,,
+48685105697,2026-12-11T00:50:55Z,wallstreetbets/comments,live,2026-12-11T00:00:53Z,23,4,1,1,2026-12-11T00:41:58Z,940.0,2217.3,
+48685105697,2026-12-11T00:50:55Z,smallstreetbets/comments,late,2026-12-09T23:34:13Z,0,0,0,0,,,,"HTTP 422 for comments r/smallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
+48685105697,2026-12-11T00:50:55Z,wallstreetbets/comments,late,2026-12-09T04:12:20Z,2484,5,25,0,,,152489.6,
