@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-12T10:02:20Z by run `48960729465`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-12T10:14:05Z by run `48961947871`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -11,7 +11,7 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | GOOG | 2026-12-12 01:04 | mention spike | 127 | 25.71 | 74 | 0 | wallstreetbets 127 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yic56u/) |
 | IREN | 2026-12-12 01:12 | mention spike | 13 | 3.29 | 12 | 0 | wallstreetbets 13 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yimayc/comment/19tze75379vut/) |
 | NBIS | 2026-12-12 01:34 | mention spike | 28 | 11.71 | 22 | 0 | wallstreetbets 28 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yiwenn/comment/19u02cdqui91f/) |
-| NFLX | 2026-12-12 01:34 | mention spike | 23 | 4.57 | 15 | 0 | wallstreetbets 23 | Nasdaq | #10 | [link](https://www.reddit.com/r/wallstreetbets/comments/1yimayc/comment/19tzc44inzd6r/) |
+| NFLX | 2026-12-12 01:34 | mention spike | 23 | 4.57 | 15 | 0 | wallstreetbets 23 | Nasdaq | #12 | [link](https://www.reddit.com/r/wallstreetbets/comments/1yimayc/comment/19tzc44inzd6r/) |
 | CRWV | 2026-12-12 01:12 | mention spike | 16 | 6.86 | 11 | 0 | wallstreetbets 16 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yiwenn/) |
 | GOOGL | 2026-12-12 01:34 | mention spike | 60 | 25.29 | 32 | 0 | wallstreetbets 60 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yimayc/comment/19tzawb78y0sk/) |
 | PFG | 2026-12-12 01:34 | mention spike | 8 | 0.29 | 6 | 0 | wallstreetbets 8 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yimayc/comment/19tzejo0fniip/) |
