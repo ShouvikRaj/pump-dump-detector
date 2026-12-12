@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-12T13:06:34Z by run `48977732010`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-12T13:19:58Z by run `48978974730`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -18,9 +18,9 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | AMZN | 2026-12-12 01:34 | mention spike | 10 | 9.71 | 10 | 0 | wallstreetbets 10 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yimayc/comment/19tzg6y8zgdqc/) |
 | TLT | 2026-12-12 01:04 | mention spike | 5 | 5.57 | 2 | 0 | wallstreetbets 5 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yimayc/comment/19tzahaodxpj4/) |
 | GME | 2026-12-10 00:39 | mention spike | 20 | 23.0 | 17 | 0 | wallstreetbets 20 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yim0f3/) |
-| SGOV | 2026-12-11 00:50 | mention spike | 5 | 6.0 | 4 | 0 | wallstreetbets 5 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yim5jp/comment/19tzancl3sz0l/) |
+| SGOV | 2026-12-11 00:50 | mention spike | 5 | 5.86 | 4 | 0 | wallstreetbets 5 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yim5jp/comment/19tzancl3sz0l/) |
 | AMC | 2026-12-11 00:50 | mention spike | 1 | 6.0 | 1 | 0 | wallstreetbets 1 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yimexp/) |
 | AVGO | 2026-12-11 00:50 | mention spike | 46 | 27.0 | 26 | 0 | wallstreetbets 46 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yivn35/) |
-| BYND | 2026-12-11 00:50 | mention spike | 3 | 11.29 | 3 | 0 | wallstreetbets 3 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yi8tuz/comment/19tyu0u4dojdv/) |
+| BYND | 2026-12-11 00:50 | mention spike | 3 | 11.14 | 3 | 0 | wallstreetbets 3 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yi8tuz/comment/19tyu0u4dojdv/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
