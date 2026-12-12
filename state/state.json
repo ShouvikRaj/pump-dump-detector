@@ -1,5 +1,5 @@
 {
-  "archive_behind_s": 2400,
+  "archive_behind_s": 3197,
   "daily_done_for": "2026-12-11",
   "episodes": {
     "AMC": {
@@ -49,8 +49,8 @@
     "CRWV": {
       "episode_id": "CRWV-20261212T011253Z",
       "first_flagged_at": 1797037973.1109674,
-      "last_flagged_at": 1797042766.9530354,
-      "n_flags": 7,
+      "last_flagged_at": 1797043555.557811,
+      "n_flags": 8,
       "peak_mentions": 20,
       "peak_z": 2.911,
       "reasons_seen": [
@@ -60,8 +60,8 @@
     "DELL": {
       "episode_id": "DELL-20261211T171432Z",
       "first_flagged_at": 1797009272.763588,
-      "last_flagged_at": 1797042766.9530354,
-      "n_flags": 31,
+      "last_flagged_at": 1797043555.557811,
+      "n_flags": 32,
       "peak_mentions": 22,
       "peak_z": 8.008,
       "reasons_seen": [
@@ -82,8 +82,8 @@
     "GOOG": {
       "episode_id": "GOOG-20261212T010414Z",
       "first_flagged_at": 1797037454.5724716,
-      "last_flagged_at": 1797042766.9530354,
-      "n_flags": 8,
+      "last_flagged_at": 1797043555.557811,
+      "n_flags": 9,
       "peak_mentions": 138,
       "peak_z": 5.761,
       "reasons_seen": [
@@ -93,8 +93,8 @@
     "GOOGL": {
       "episode_id": "GOOGL-20261212T013458Z",
       "first_flagged_at": 1797039298.9899025,
-      "last_flagged_at": 1797042766.9530354,
-      "n_flags": 6,
+      "last_flagged_at": 1797043555.557811,
+      "n_flags": 7,
       "peak_mentions": 71,
       "peak_z": 2.455,
       "reasons_seen": [
@@ -115,8 +115,8 @@
     "IREN": {
       "episode_id": "IREN-20261212T011253Z",
       "first_flagged_at": 1797037973.1109674,
-      "last_flagged_at": 1797042766.9530354,
-      "n_flags": 7,
+      "last_flagged_at": 1797043555.557811,
+      "n_flags": 8,
       "peak_mentions": 14,
       "peak_z": 3.205,
       "reasons_seen": [
@@ -137,8 +137,8 @@
     "NBIS": {
       "episode_id": "NBIS-20261212T013458Z",
       "first_flagged_at": 1797039298.9899025,
-      "last_flagged_at": 1797042766.9530354,
-      "n_flags": 6,
+      "last_flagged_at": 1797043555.557811,
+      "n_flags": 7,
       "peak_mentions": 30,
       "peak_z": 2.283,
       "reasons_seen": [
@@ -148,8 +148,8 @@
     "NFLX": {
       "episode_id": "NFLX-20261212T013458Z",
       "first_flagged_at": 1797039298.9899025,
-      "last_flagged_at": 1797042766.9530354,
-      "n_flags": 6,
+      "last_flagged_at": 1797043555.557811,
+      "n_flags": 7,
       "peak_mentions": 25,
       "peak_z": 3.887,
       "reasons_seen": [
@@ -159,8 +159,8 @@
     "PFG": {
       "episode_id": "PFG-20261212T013458Z",
       "first_flagged_at": 1797039298.9899025,
-      "last_flagged_at": 1797042766.9530354,
-      "n_flags": 6,
+      "last_flagged_at": 1797043555.557811,
+      "n_flags": 7,
       "peak_mentions": 10,
       "peak_z": 10.0,
       "reasons_seen": [
@@ -202,10 +202,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1797042766.9753702,
+    "finished_at": 1797043555.5945284,
     "new_docs": 0,
-    "run_id": "48919514122",
-    "started_at": 1797042602.9975498
+    "run_id": "48920861501",
+    "started_at": 1797043399.9783037
   },
   "late": {
     "after": {
@@ -230,14 +230,14 @@
   "streams": {
     "pennystocks/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "cursor": 1797021356,
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797041026.85286,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-12T01:50:03Z",
-      "last_error_at": 1797042624.1592364
+      "last_error": "HTTP 422 for comments r/pennystocks after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}",
+      "last_error_at": 1797043480.3838387
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
@@ -248,7 +248,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797041017.5646741,
       "last_error": "Arctic Shift's archive stalled at 2026-12-12T01:50:03Z",
-      "last_error_at": 1797042610.3790605
+      "last_error_at": 1797043408.205438
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
@@ -259,7 +259,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797041036.4258118,
       "last_error": "Arctic Shift's archive stalled at 2026-12-12T01:50:03Z",
-      "last_error_at": 1797042626.3404455
+      "last_error_at": 1797043482.1805437
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
@@ -270,7 +270,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797041022.998961,
       "last_error": "Arctic Shift's archive stalled at 2026-12-12T01:50:03Z",
-      "last_error_at": 1797042616.2343407
+      "last_error_at": 1797043410.7640195
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
@@ -281,7 +281,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797041038.3721607,
       "last_error": "Arctic Shift's archive stalled at 2026-12-12T01:50:03Z",
-      "last_error_at": 1797042693.142111
+      "last_error_at": 1797043484.231118
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
@@ -292,7 +292,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797041025.2902324,
       "last_error": "Arctic Shift's archive stalled at 2026-12-12T01:50:03Z",
-      "last_error_at": 1797042618.6912909
+      "last_error_at": 1797043414.8794324
     }
   },
   "symbols_refresh_errors": 0,
