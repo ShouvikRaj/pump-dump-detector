@@ -1,13 +1,15 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-12T01:04:47Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-12T01:13:18Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-587 candidates and 1163 controls so far. Archetypes: other 561, low_float_runner 20, unknown 5, otc_penny 1.
+589 candidates and 1167 controls so far. Archetypes: other 563, low_float_runner 20, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| IREN | 2026-12-12 01:12 | other | listed | 12.26 | -10.8% | -15.7% | 0.7x | 408.1M | 31.6% | 0 |  |
+| CRWV | 2026-12-12 01:12 | other | listed | 41.28 | -6.0% | -19.6% | 0.6x | 339.6M | 28.7% | 4 |  |
 | TLT | 2026-12-12 01:04 | other | listed | 81.82 | +0.3% | +2.1% | 1.3x |  |  |  |  |
 | GOOG | 2026-12-12 01:04 | other | listed | 266.2 | -0.8% | -6.7% | 1.0x | 10.95B | 0.6% | 4 |  |
 | DELL | 2026-12-11 17:14 | other | listed | 308.8 | -6.4% | -12.3% | 0.6x | 286.5M | 4.3% | 0 |  |
@@ -36,5 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | IBIT | 2026-12-05 00:55 | other | listed | 25.13 | -8.8% | -18.6% | 2.2x |  |  | 0 |  |
 | GLD | 2026-12-05 00:55 | other | listed | 347.1 | +0.0% | +3.7% | 1.2x |  |  | 0 |  |
 | AVGO | 2026-12-05 00:55 | other | listed | 312.5 | -1.5% | +1.5% | 0.8x | 4.72B | 1.2% | 1 |  |
-| AMD | 2026-12-05 00:55 | other | listed | 441.4 | -2.2% | +6.3% | 0.8x | 1.63B | 3.0% | 1 |  |
-| VTI | 2026-12-04 23:12 | other | listed | 359 | -0.2% | +0.1% | 0.8x |  |  |  |  |
