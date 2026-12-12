@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-11T14:54:48Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-12T00:18:15Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-07)
 
@@ -19,6 +19,7 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 
 | Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
 |---|---|---|---|---|---|---|
+| 2026-12-11 17:14 | DELL | other | 0.6% | 0.1% | 100% / 9.1% / 0% / 0% | Users discuss DELL's price drop, joke about Michael Dell, and speculate on a rebound. |
 | 2026-12-11 03:05 | TQQQ | other | 5.5% | 0.4% | 100% / 0% / 0% / 0% | Users discuss TQQQ positions, express bearish views, and joke about a reverse split. |
 | 2026-12-11 00:50 | AMC | other | 0.2% | 0.0% | 100% / 0% / 0% / 0% | Users discuss AMC stock performance, express bullish sentiment, and make jokes about working at the company. |
 | 2026-12-11 00:50 | AVGO | other | 0.3% | 0.0% | 100% / 0% / 0% / 0% | Chatter discusses AVGO's unusual performance relative to peers, with mixed opinions on earnings and market manipulation. |
@@ -45,8 +46,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-12-05 00:55 | SMCI | other | 0.7% | 0.0% | 100% / 0% / 0% / 0% | Users compare NVIDIA's recent issues to Super Micro Computer's past accounting scandals and filing delays. |
 | 2026-12-05 00:55 | SOXS | other | **30%** | 2.8% | 100% / 0% / 0% / 0% | Users discuss trading SOXS, noting volatility, holding positions, and making jokes about the stock. |
 | 2026-12-05 00:55 | VOO | other | 0.5% | 0.0% | 100% / 0% / 0% / 0% | Users discuss VOO as a safe, long-term investment alternative to gambling or active trading. |
-| 2026-12-04 23:12 | VTI | other | 0.2% | 0.0% | 100% / 0% / 0% / 0% | Users discuss VTI as a safe, long-term index fund investment, contrasting it with riskier assets. |
-| 2026-12-04 20:23 | ORCL | other | 0.5% | 0.0% | 100% / 0% / 0% / 0% | Chatter discusses ORCL price levels, potential CDS ETFs, and unrelated OpenAI news. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
@@ -56,27 +55,27 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 210 | 15 | 7.1% | 24 | 46% | 73% | 0.56 | 6.4x | 0.68 | 0.90 |
+| all candidates | 213 | 15 | 7.0% | 25 | 44% | 73% | 0.55 | 6.2x | 0.68 | 0.90 |
 | low float runner | 7 | 3 | 43% | 6 | 50% | 100% | 0.67 | 1.2x | 1.00 | 1.00 |
-| other | 203 | 12 | 5.9% | 18 | 44% | 67% | 0.53 | 7.5x | 0.58 | 0.88 |
+| other | 206 | 12 | 5.8% | 19 | 42% | 67% | 0.52 | 7.2x | 0.58 | 0.88 |
 | pump types together | 7 | 3 | 43% | 6 | 50% | 100% | 0.67 | 1.2x | 1.00 | 1.00 |
 | weeks of 2026-11-02 to 2026-11-09 | 148 | 11 | 7.4% | 13 | 62% | 73% | 0.67 | 8.3x | 0.69 | 0.89 |
-| weeks of 2026-11-16 to 2026-11-23 | 61 | 3 | 4.9% | 10 | 20% | 67% | 0.31 | 4.1x | 0.74 | 0.94 |
-| weeks of 2026-11-30 to 2026-11-30 | 1 | 1 | 100% | 1 | 100% | 100% | 1.00 | 1.0x | 1.00 | - |
+| weeks of 2026-11-16 to 2026-11-23 | 62 | 3 | 4.8% | 10 | 20% | 67% | 0.31 | 4.1x | 0.74 | 0.94 |
+| weeks of 2026-11-30 to 2026-11-30 | 3 | 1 | 33% | 2 | 50% | 100% | 0.67 | 1.5x | 1.00 | 1.00 |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
-| all groups | 0.68 | 46% | 73% | 0.56 |
-| market only | 0.67 | 44% | 80% | 0.57 |
-| social only | 0.32 | 41% | 47% | 0.44 |
+| all groups | 0.68 | 44% | 73% | 0.55 |
+| market only | 0.66 | 43% | 80% | 0.56 |
+| social only | 0.31 | 39% | 47% | 0.42 |
 
 | Robustness check | Result | Detail |
 |---|---|---|
-| beats the base rate | pass | precision 46% vs base rate 7.1%; AP 0.68 |
+| beats the base rate | pass | precision 44% vs base rate 7.0%; AP 0.68 |
 | separate periods | not enough data | needs 3 positives in each of three blocks of weeks |
 | per pump type | not enough data | needs 5 positives in a pump type |
-| beats the control group | pass | flagged 43% vs their controls 6.5% |
-| survives slippage | pass | flagged mean 10-session return -35.3% vs unflagged -5.6% (needs -3% or lower) |
+| beats the control group | pass | flagged 42% vs their controls 6.2% |
+| survives slippage | pass | flagged mean 10-session return -29.9% vs unflagged -5.7% (needs -3% or lower) |
 
 Verdict: **not robust yet** (some checks need more labels).
 
@@ -86,12 +85,12 @@ Feature groups: all used; weak groups are pruned once the replay holds 20 positi
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 24 | 0 | 0% | 3 | 0% | - | - | - | - | - |
+| all candidates | 30 | 0 | 0% | 3 | 0% | - | - | - | - | - |
 | low float runner | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| other | 22 | 0 | 0% | 2 | 0% | - | - | - | - | - |
+| other | 28 | 0 | 0% | 2 | 0% | - | - | - | - | - |
 | pump types together | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| weeks of 2026-11-23 to 2026-11-23 | 16 | 0 | 0% | 3 | 0% | - | - | - | - | - |
-| weeks of 2026-11-30 to 2026-11-30 | 5 | 0 | 0% | 0 | - | - | - | - | - | - |
+| weeks of 2026-11-23 to 2026-11-23 | 17 | 0 | 0% | 3 | 0% | - | - | - | - | - |
+| weeks of 2026-11-30 to 2026-11-30 | 10 | 0 | 0% | 0 | - | - | - | - | - | - |
 | weeks of 2026-12-07 to 2026-12-07 | 3 | 0 | 0% | 0 | - | - | - | - | - | - |
 
 | Model | AP | Precision | Recall | F1 |

@@ -1,6 +1,6 @@
 # Paper trading
 
-Updated 2026-12-11T15:23:46Z. Rule `paper-v2` (docs/paper-trading.md on the code branch), written down before any model was trained. Simulated shorts only: no broker, no money. Each trade: short at the open after the first red day (later if the short-sale restriction is in force) within 5 sessions of a crash-model flag, stop at the run's high (at most 30% above entry), target 30% below, cover after 10 sessions; risk 0.5% of equity per trade.
+Updated 2026-12-12T00:19:33Z. Rule `paper-v2` (docs/paper-trading.md on the code branch), written down before any model was trained. Simulated shorts only: no broker, no money. Each trade: short at the open after the first red day (later if the short-sale restriction is in force) within 5 sessions of a crash-model flag, stop at the run's high (at most 30% above entry), target 30% below, cover after 10 sessions; risk 0.5% of equity per trade.
 
 **The crash model hasn't passed its five robustness checks yet**, so every trade below is a *shadow* trade: worked out by the same rule, shown so the machinery can be checked, but not part of the verdict.
 
@@ -12,20 +12,21 @@ Per trade, net of costs; the flagged row counts only trades the account took. Ba
 
 | Group | Closed | Open | Costs | Mean net | Hit rate | Profit factor | Sharpe per trade | Deflated |
 |---|---|---|---|---|---|---|---|---|
-| flagged | 6 | 1 | base | -0.8% | 33% | 0.92 | -0.04 | 40% |
+| flagged | 6 | 2 | base | -0.8% | 33% | 0.92 | -0.04 | 40% |
 |  |  |  | stress | -3.8% | 33% | 0.67 | -0.17 | 29% |
 |  |  |  | heavy | -5.8% | 33% | 0.55 | -0.26 | 24% |
-| unflagged | 161 | 26 | base | -0.6% | 31% | 0.88 | -0.05 | 0% |
+| unflagged | 162 | 28 | base | -0.6% | 31% | 0.87 | -0.05 | 0% |
 |  |  |  | stress | -4.6% | 19% | 0.40 | -0.39 | 0% |
 |  |  |  | heavy | -6.6% | 17% | 0.29 | -0.56 | 0% |
 | controls | 16 | 4 | base | -4.3% | 19% | 0.15 | -0.74 | 0% |
 |  |  |  | stress | -7.6% | 6% | 0.03 | -1.41 | 0% |
 |  |  |  | heavy | -9.6% | 6% | 0.01 | -1.78 | 0% |
 
-Account (flagged, base costs, from $100,000): equity $99,284 (-0.7%), worst drawdown 1.3%, 1 open, 1 skipped by the account's limits.
+Account (flagged, base costs, from $100,000): equity $99,284 (-0.7%), worst drawdown 1.3%, 2 open, 1 skipped by the account's limits.
 
 | Entry | Ticker | Entry price | Stop | Exit | Reason | Net (base) | Taken |
 |---|---|---|---|---|---|---|---|
+| 2026-12-11 | SOXS | 53.47 | 55.23 |  | open | - | yes |
 | 2026-12-07 | LAES | 3.615 | 3.76 | 3.76 | stop | -6.1% | already short this stock |
 | 2026-12-07 | LAES | 3.615 | 4.29 |  | open | - | yes |
 | 2026-11-30 | SNDK | 90.8 | 99 | 99 | stop | -11.4% | yes |
@@ -47,13 +48,12 @@ Scored candidates (and controls) for which the rule gave no trade, and why.
 | flagged | 20-day dollar volume under $1M | 2 |
 | flagged | stop more than 30% above entry | 2 |
 | flagged | waiting for entry | 1 |
-| flagged | waiting for bars | 1 |
 | unflagged | opened above the run's high | 18 |
 | unflagged | stop more than 30% above entry | 10 |
 | unflagged | 20-day dollar volume under $1M | 8 |
-| unflagged | waiting for bars | 6 |
 | unflagged | no red day | 4 |
-| unflagged | waiting for entry | 3 |
+| unflagged | waiting for entry | 4 |
+| unflagged | waiting for a red day | 3 |
 | unflagged | SSR in force | 2 |
 | unflagged | price under $1 | 1 |
 | controls | 20-day dollar volume under $1M | 35 |
