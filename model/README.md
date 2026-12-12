@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-12T00:18:15Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-12T14:41:46Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-07)
 
@@ -19,6 +19,15 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 
 | Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
 |---|---|---|---|---|---|---|
+| 2026-12-12 01:34 | AMZN | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Mixed chatter on AMZN ranging from bullish buy recommendations to bearish concerns about cash flow and spending. |
+| 2026-12-12 01:34 | GOOGL | other | 0.2% | 0.0% | 100% / 0% / 0% / 0% | Users express extreme bearish sentiment, complaining about price drops, losses, and the stock's poor performance. |
+| 2026-12-12 01:34 | NBIS | other | 2.8% | 0.2% | 100% / 0% / 10% / 0% | Users express extreme bearishness, calling the stock a scam, garbage, and predicting a drop to zero. |
+| 2026-12-12 01:34 | NFLX | other | 0.2% | 0.0% | 100% / 0% / 0% / 0% | Users discuss NFLX price movements, speculate on AI and World Cup events, and express mixed bullish and bearish opinions. |
+| 2026-12-12 01:34 | PFG | other | 0.1% | 0.0% | 100% / 0% / 0% / 50% | Users discuss a major cybersecurity outage affecting Principal Financial Group's 401(k) access, speculating on bankruptcy and selling puts. |
+| 2026-12-12 01:12 | CRWV | other | 1.1% | 0.1% | 100% / 0% / 5.6% / 0% | Users discuss CoreWeave's financial risks, potential bankruptcy, and debt issues while some express bearish views. |
+| 2026-12-12 01:12 | IREN | other | 1.3% | 0.3% | 100% / 0% / 0% / 0% | Users discuss IREN's price decline, express bearish views, and compare it to other stocks without specific corporate events. |
+| 2026-12-12 01:04 | GOOG | other | 0.2% | 0.0% | 100% / 2.5% / 5.0% / 0% | Mixed chatter on GOOG ranging from bearish warnings about dilution and AI spending to bullish undervaluation arguments and price targets. |
+| 2026-12-12 01:04 | TLT | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss holding TLT long, mention yield drops, and note bearish chart patterns. |
 | 2026-12-11 17:14 | DELL | other | 0.6% | 0.1% | 100% / 9.1% / 0% / 0% | Users discuss DELL's price drop, joke about Michael Dell, and speculate on a rebound. |
 | 2026-12-11 03:05 | TQQQ | other | 5.5% | 0.4% | 100% / 0% / 0% / 0% | Users discuss TQQQ positions, express bearish views, and joke about a reverse split. |
 | 2026-12-11 00:50 | AMC | other | 0.2% | 0.0% | 100% / 0% / 0% / 0% | Users discuss AMC stock performance, express bullish sentiment, and make jokes about working at the company. |
@@ -34,18 +43,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-12-08 00:47 | STRC | other | 0.2% | 0.0% | 100% / 0% / 0% / 7.1% | Users discuss MSTR's sale of common stock to buy back STRC preferred shares and Bitcoin, debating the financial implications. |
 | 2026-12-06 00:54 | ECC | other | 0.4% | 0.0% | 0% / 0% / 0% / 0% | All documents discuss cryptographic vulnerabilities in ECC encryption related to Bitcoin, not the stock Eagle Point Credit Company. |
 | 2026-12-06 00:45 | DJT | other | 6.9% | 0.1% | 100% / 0% / 0% / 33% | Users discuss DJT's Bitcoin-backed loans, margin calls, and potential liquidation risks. |
-| 2026-12-05 01:01 | ASTS | other | 1.6% | 0.1% | 100% / 6.7% / 0% / 0% | Users discuss ASTS losses, meme status, and potential rallies without specific company events. |
-| 2026-12-05 00:55 | AMD | other | 7.4% | 0.1% | 100% / 0% / 0% / 0% | Chatter focuses on AMD's stock price drop, comparisons to Nvidia, and speculation about insider selling and AI chip deals. |
-| 2026-12-05 00:55 | AVGO | other | 0.5% | 0.0% | 100% / 0% / 0% / 23% | Users discuss upcoming AVGO earnings, express bearish views on the stock, and speculate on AI sector volatility. |
-| 2026-12-05 00:55 | GLD | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss GLD price volatility, trade losses, and general market sentiment without specific company events. |
-| 2026-12-05 00:55 | IBIT | other | 0.4% | 0.1% | 100% / 0% / 0% / 0% | Users discuss buying, selling, and holding IBIT calls and puts with mixed sentiment. |
-| 2026-12-05 00:55 | META | other | 0.3% | 0.0% | 100% / 0% / 0% / 0% | Users discuss META price action, compare it to competitors like ANT, and express mixed opinions on its future value. |
-| 2026-12-05 00:55 | NVDA | other | 7.3% | 0.3% | 100% / 0% / 0% / 7.5% | Chatter focuses on NVDA's 10-Q delay, CEO investigation, and potential regulatory issues amidst price volatility. |
-| 2026-12-05 00:55 | RETO | other | **79%** | 1.7% | 100% / 0% / 4.5% / 0% | Users discuss a massive price drop and potential pump-and-dump scheme for RETO, with one post listing it as a major loser. |
-| 2026-12-05 00:55 | SCHD | other | 0.1% | 0.1% | 100% / 0% / 0% / 0% | Users discuss owning SCHD as a long-term dividend investment and defensive strategy. |
-| 2026-12-05 00:55 | SMCI | other | 0.7% | 0.0% | 100% / 0% / 0% / 0% | Users compare NVIDIA's recent issues to Super Micro Computer's past accounting scandals and filing delays. |
-| 2026-12-05 00:55 | SOXS | other | **30%** | 2.8% | 100% / 0% / 0% / 0% | Users discuss trading SOXS, noting volatility, holding positions, and making jokes about the stock. |
-| 2026-12-05 00:55 | VOO | other | 0.5% | 0.0% | 100% / 0% / 0% / 0% | Users discuss VOO as a safe, long-term investment alternative to gambling or active trading. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
