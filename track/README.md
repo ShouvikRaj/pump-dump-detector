@@ -1,9 +1,36 @@
 # Stage 3 tracking
 
-Updated 2026-12-11T22:49:46Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
+Updated 2026-12-12T12:02:55Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Status | Sessions | Max high, 5 sessions | Drop from that peak, 10 after | Close after 5 | Close after 20 | 8-Ks by 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-12 01:34 | AJG | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | DCO | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | HRI | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | LPLA | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | GMAB | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | ELS | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | VZ | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | UL | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | LEN | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | ENTG | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | AMZN | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | GOOGL | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | NBIS | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | NFLX | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:34 | PFG | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:12 | ENLT | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:12 | PBA | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:12 | PDI | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:12 | BBWI | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:12 | CRWV | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:12 | IREN | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:04 | CRS | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:04 | AON | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:04 | RELX | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:04 | PNFP | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:04 | GOOG | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-12 01:04 | TLT | candidate | other | active | 0 |  |  |  |  |  |
 | 2026-12-11 17:14 | AMT | control | other | active | 1 |  |  |  |  |  |
 | 2026-12-11 17:14 | TEL | control | other | active | 1 |  |  |  |  |  |
 | 2026-12-11 17:14 | DELL | candidate | other | active | 1 |  |  |  |  |  |
