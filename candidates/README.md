@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-12T10:27:33Z by run `48963168076`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-12T10:41:01Z by run `48964370654`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -8,7 +8,7 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | Ticker | Flagged since (UTC) | Why | Mentions 24h | Baseline/day | Authors | Hype posts | Subreddits | Exchange | StockTwits | Example |
 |---|---|---|---|---|---|---|---|---|---|---|
 | DELL | 2026-12-11 17:14 | mention spike | 19 | 3.0 | 12 | 0 | wallstreetbets 18, smallstreetbets 1 | NYSE |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1yio1bz/) |
-| GOOG | 2026-12-12 01:04 | mention spike | 127 | 25.71 | 74 | 0 | wallstreetbets 127 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yic56u/) |
+| GOOG | 2026-12-12 01:04 | mention spike | 126 | 25.86 | 73 | 0 | wallstreetbets 126 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yic56u/) |
 | IREN | 2026-12-12 01:12 | mention spike | 13 | 3.29 | 12 | 0 | wallstreetbets 13 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yimayc/comment/19tze75379vut/) |
 | NBIS | 2026-12-12 01:34 | mention spike | 28 | 11.71 | 22 | 0 | wallstreetbets 28 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yiwenn/comment/19u02cdqui91f/) |
 | NFLX | 2026-12-12 01:34 | mention spike | 23 | 4.57 | 15 | 0 | wallstreetbets 23 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yimayc/comment/19tzc44inzd6r/) |
