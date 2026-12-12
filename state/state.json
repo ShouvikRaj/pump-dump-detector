@@ -1,5 +1,5 @@
 {
-  "archive_behind_s": 38,
+  "archive_behind_s": 831,
   "daily_done_for": "2026-12-11",
   "episodes": {
     "AMC": {
@@ -49,8 +49,8 @@
     "CRWV": {
       "episode_id": "CRWV-20261212T011253Z",
       "first_flagged_at": 1797037973.1109674,
-      "last_flagged_at": 1797049149.9581366,
-      "n_flags": 15,
+      "last_flagged_at": 1797049896.4478812,
+      "n_flags": 16,
       "peak_mentions": 20,
       "peak_z": 2.911,
       "reasons_seen": [
@@ -60,8 +60,8 @@
     "DELL": {
       "episode_id": "DELL-20261211T171432Z",
       "first_flagged_at": 1797009272.763588,
-      "last_flagged_at": 1797049149.9581366,
-      "n_flags": 39,
+      "last_flagged_at": 1797049896.4478812,
+      "n_flags": 40,
       "peak_mentions": 22,
       "peak_z": 8.008,
       "reasons_seen": [
@@ -82,8 +82,8 @@
     "GOOG": {
       "episode_id": "GOOG-20261212T010414Z",
       "first_flagged_at": 1797037454.5724716,
-      "last_flagged_at": 1797049149.9581366,
-      "n_flags": 16,
+      "last_flagged_at": 1797049896.4478812,
+      "n_flags": 17,
       "peak_mentions": 138,
       "peak_z": 5.761,
       "reasons_seen": [
@@ -93,8 +93,8 @@
     "GOOGL": {
       "episode_id": "GOOGL-20261212T013458Z",
       "first_flagged_at": 1797039298.9899025,
-      "last_flagged_at": 1797049149.9581366,
-      "n_flags": 14,
+      "last_flagged_at": 1797049896.4478812,
+      "n_flags": 15,
       "peak_mentions": 71,
       "peak_z": 2.455,
       "reasons_seen": [
@@ -115,8 +115,8 @@
     "IREN": {
       "episode_id": "IREN-20261212T011253Z",
       "first_flagged_at": 1797037973.1109674,
-      "last_flagged_at": 1797049149.9581366,
-      "n_flags": 15,
+      "last_flagged_at": 1797049896.4478812,
+      "n_flags": 16,
       "peak_mentions": 14,
       "peak_z": 3.205,
       "reasons_seen": [
@@ -137,8 +137,8 @@
     "NBIS": {
       "episode_id": "NBIS-20261212T013458Z",
       "first_flagged_at": 1797039298.9899025,
-      "last_flagged_at": 1797049149.9581366,
-      "n_flags": 14,
+      "last_flagged_at": 1797049896.4478812,
+      "n_flags": 15,
       "peak_mentions": 30,
       "peak_z": 2.283,
       "reasons_seen": [
@@ -148,8 +148,8 @@
     "NFLX": {
       "episode_id": "NFLX-20261212T013458Z",
       "first_flagged_at": 1797039298.9899025,
-      "last_flagged_at": 1797049149.9581366,
-      "n_flags": 14,
+      "last_flagged_at": 1797049896.4478812,
+      "n_flags": 15,
       "peak_mentions": 25,
       "peak_z": 3.887,
       "reasons_seen": [
@@ -202,10 +202,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1797049149.9857194,
-    "new_docs": 10,
-    "run_id": "48929738360",
-    "started_at": 1797048977.8031514
+    "finished_at": 1797049896.4751332,
+    "new_docs": 18,
+    "run_id": "48930963078",
+    "started_at": 1797049771.1626127
   },
   "late": {
     "after": {
@@ -213,7 +213,7 @@
       "pennystocks/posts": 1796941838,
       "smallstreetbets/comments": 1796947134,
       "smallstreetbets/posts": 1796946321,
-      "wallstreetbets/comments": 1796945063,
+      "wallstreetbets/comments": 1796945283,
       "wallstreetbets/posts": 1796946131
     },
     "day": "2026-12-10",
@@ -235,7 +235,7 @@
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797049061.5382955,
+      "last_complete_at": 1797049793.6633885,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
       "last_error_at": 1797045845.624517
     },
@@ -246,7 +246,7 @@
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797048985.825348,
+      "last_complete_at": 1797049784.3586884,
       "last_error": "HTTP 422 for posts r/pennystocks after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}",
       "last_error_at": 1797048239.503087
     },
@@ -257,7 +257,7 @@
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797049063.5534112,
+      "last_complete_at": 1797049798.8827593,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
       "last_error_at": 1797045845.6245327
     },
@@ -268,7 +268,7 @@
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797048988.2436013,
+      "last_complete_at": 1797049787.2385893,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
       "last_error_at": 1797045845.6244528
     },
@@ -279,18 +279,18 @@
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797049066.4016044,
+      "last_complete_at": 1797049805.3915648,
       "last_error": "HTTP 422 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}",
       "last_error_at": 1797047476.2604685
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1797048447,
+      "cursor": 1797049527,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797049055.6341987,
+      "last_complete_at": 1797049789.8661,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})",
       "last_error_at": 1797045845.6244996
     }
