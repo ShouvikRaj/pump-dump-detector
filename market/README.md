@@ -1,13 +1,18 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-12T01:13:18Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-12T01:35:43Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-589 candidates and 1167 controls so far. Archetypes: other 563, low_float_runner 20, unknown 5, otc_penny 1.
+594 candidates and 1177 controls so far. Archetypes: other 568, low_float_runner 20, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| PFG | 2026-12-12 01:34 | other | listed | 94.42 | -3.8% | -10.4% | 1.9x | 211.1M | 4.5% | 0 |  |
+| NFLX | 2026-12-12 01:34 | other | listed | 62.17 | +3.6% | +0.4% | 1.0x | 4.08B | 2.3% | 0 |  |
+| NBIS | 2026-12-12 01:34 | other | listed | 85.14 | -5.6% | -21.4% | 0.7x | 249.9M | 22.3% | 0 |  |
+| GOOGL | 2026-12-12 01:34 | other | listed | 270.2 | -0.6% | -6.8% | 1.0x | 10.95B | 0.8% | 4 |  |
+| AMZN | 2026-12-12 01:34 | other | listed | 253.2 | +1.3% | -3.4% | 0.8x | 9.84B | 1.0% | 0 |  |
 | IREN | 2026-12-12 01:12 | other | listed | 12.26 | -10.8% | -15.7% | 0.7x | 408.1M | 31.6% | 0 |  |
 | CRWV | 2026-12-12 01:12 | other | listed | 41.28 | -6.0% | -19.6% | 0.6x | 339.6M | 28.7% | 4 |  |
 | TLT | 2026-12-12 01:04 | other | listed | 81.82 | +0.3% | +2.1% | 1.3x |  |  |  |  |
@@ -33,8 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | SMCI | 2026-12-05 00:55 | other | listed | 23.89 | -2.6% | +3.2% | 0.6x | 560.0M | 14.9% | 0 |  |
 | SCHD | 2026-12-05 00:55 | other | listed | 35.73 | +0.0% | +0.1% | 0.9x |  |  |  |  |
 | RETO | 2026-12-05 00:55 | other | listed | 0.2354 | -42.3% | -92.6% | 15.1x | 0.2M | 45.4% | 3 |  |
-| NVDA | 2026-12-05 00:55 | other | listed | 133.9 | -3.5% | -7.8% | 0.9x | 23.14B | 1.3% | 0 |  |
-| META | 2026-12-05 00:55 | other | listed | 618 | -1.2% | -0.5% | 0.9x | 2.21B | 2.7% | 9 |  |
-| IBIT | 2026-12-05 00:55 | other | listed | 25.13 | -8.8% | -18.6% | 2.2x |  |  | 0 |  |
-| GLD | 2026-12-05 00:55 | other | listed | 347.1 | +0.0% | +3.7% | 1.2x |  |  | 0 |  |
-| AVGO | 2026-12-05 00:55 | other | listed | 312.5 | -1.5% | +1.5% | 0.8x | 4.72B | 1.2% | 1 |  |
