@@ -10804,3 +10804,10 @@ run_id,run_started_at_utc,stream,mode,after_utc,fetched,new,pages,complete,curso
 48924751932,2026-12-12T03:23:00Z,pennystocks/comments,live,2026-12-11T20:05:56Z,0,0,0,0,2026-12-11T20:35:56Z,,,skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})
 48924751932,2026-12-12T03:23:00Z,smallstreetbets/comments,live,2026-12-12T00:08:25Z,0,0,0,0,2026-12-12T00:38:25Z,,,skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})
 48924751932,2026-12-12T03:23:00Z,wallstreetbets/comments,live,2026-12-12T01:20:03Z,0,0,0,0,2026-12-12T01:50:03Z,,,skipped: Arctic Shift unreachable earlier in this run (HTTP 530 for posts r/pennystocks after 6 tries: {'error': 'Cloudflare Tunnel error | arctic-shift.photon-reddit.com | Cloudflare'})
+48926019716,2026-12-12T03:36:15Z,pennystocks/posts,live,2026-12-11T20:29:30Z,5,1,1,1,2026-12-12T02:04:29Z,280.0,5511.5,
+48926019716,2026-12-12T03:36:15Z,smallstreetbets/posts,live,2026-12-11T19:17:27Z,4,0,1,1,2026-12-11T22:17:27Z,18.5,,
+48926019716,2026-12-12T03:36:15Z,wallstreetbets/posts,live,2026-12-11T22:46:37Z,18,5,1,1,2026-12-12T03:18:09Z,17.5,2878.9,
+48926019716,2026-12-12T03:36:15Z,pennystocks/comments,live,2026-12-11T20:05:56Z,3,1,1,1,2026-12-12T02:04:49Z,2072.0,5530.6,
+48926019716,2026-12-12T03:36:15Z,smallstreetbets/comments,live,2026-12-12T00:08:25Z,9,0,1,1,2026-12-12T00:38:25Z,649.0,,
+48926019716,2026-12-12T03:36:15Z,wallstreetbets/comments,live,2026-12-12T01:20:03Z,300,296,2,1,2026-12-12T03:33:45Z,1257.0,1485.9,
+48926019716,2026-12-12T03:36:15Z,wallstreetbets/comments,late,2026-12-10T22:58:22Z,574,85,2,0,,,102826.3,"HTTP 422 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Timeout. Maybe slow down a bit'}"
