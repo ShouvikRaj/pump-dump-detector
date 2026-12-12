@@ -6496,9 +6496,9 @@ scan-gate-CAMP-2026120513,scan,spike,settled,2.034e-05,2.015e-05,0.325467,42.0,1
 scan-mexc-CENT-2026120514,scan,spike,settled,0.001964,0.002683,0.394603,46.0,1,1,0,0.0,-0.374581,-0.361536,0.565412,-0.551994,0,crypto-label-v1
 scan-gate-CENT-2026120514,scan,spike,settled,0.001961,0.003095,0.599184,59.0,1,1,0,0.0,-0.489176,-0.44168,0.033926,-0.676575,0,crypto-label-v1
 scan-kucoin-CENT-2026120514,scan,spike,settled,0.0019595,0.0030617,0.704516,49.0,1,1,0,0.0,-0.470588,-0.4279,0.0713,-0.575955,0,crypto-label-v1
-scan-gate-CKB-2026120515,scan,spike,pending,0.0011781,0.0014229,0.229607,57.0,1,,,0.0,,,,,0,crypto-label-v1
-scan-kucoin-CKB-2026120515,scan,spike,pending,0.001218,0.001423,0.201149,56.0,1,,,0.0,,,,,0,crypto-label-v1
-scan-binance-CKB-2026120515,scan,spike,pending,0.001179,0.001452,0.255301,56.0,1,,,0.0,,,,,0,crypto-label-v1
+scan-gate-CKB-2026120515,scan,spike,settled,0.0011781,0.0014229,0.229607,57.0,1,0,0,0.0,0.068171,-0.139363,0.480779,-0.024949,0,crypto-label-v1
+scan-kucoin-CKB-2026120515,scan,spike,settled,0.001218,0.001423,0.201149,56.0,1,0,0,0.0,0.065355,-0.137737,0.491918,-0.018974,0,crypto-label-v1
+scan-binance-CKB-2026120515,scan,spike,settled,0.001179,0.001452,0.255301,56.0,1,0,0,0.0,0.045455,-0.156336,0.466942,-0.032369,0,crypto-label-v1
 scan-kucoin-KOMA-2026120516,scan,spike,pending,0.01199,0.0087,1.123436,38.0,1,1,,0.0,,,,,0,crypto-label-v1
 scan-kucoin-WELL-2026120516,scan,spike,pending,0.000816,0.000988,0.767157,51.0,1,1,,0.0,,,,,0,crypto-label-v1
 scan-gate-XCH-2026120520,scan,spike,pending,0.985,1.2599,0.350152,54.0,1,1,,0.0,,,,,0,crypto-label-v1
@@ -6758,8 +6758,11 @@ scan-gate-RDNT-2026121210,scan,spike,pending,0.000346,0.0004004,0.230058,57.0,1,
 scan-gate-MLN-2026121211,scan,spike,pending,0.9181,1.1774,0.612025,53.0,1,1,,0.0,,,,,0,crypto-label-v1
 scan-gate-POR-2026121211,scan,spike,pending,0.0546,0.05743,0.262088,44.0,1,1,,0.0,,,,,0,crypto-label-v1
 scan-gate-PORTO-2026121211,scan,spike,pending,0.335,0.4738,0.478507,54.0,1,1,,0.0,,,,,0,crypto-label-v1
-scan-binance-ACM-2026121212,scan,spike,pending,0.179,0.191,0.212291,,1,,,0.0,,,,,0,crypto-label-v1
+scan-binance-ACM-2026121212,scan,spike,pending,0.179,0.191,0.212291,47.0,1,1,,0.0,,,,,0,crypto-label-v1
 scan-binance-ALPINE-2026121211,scan,spike,pending,0.207,0.217,0.251208,36.0,1,1,,0.0,,,,,0,crypto-label-v1
-scan-binance-CITY-2026121212,scan,spike,pending,0.199,0.24,0.351759,,1,,,0.0,,,,,0,crypto-label-v1
+scan-binance-CITY-2026121212,scan,spike,pending,0.199,0.24,0.351759,44.0,1,1,,0.0,,,,,0,crypto-label-v1
 scan-binance-LAZIO-2026121211,scan,spike,pending,0.258,0.307,0.24031,35.0,1,1,,0.0,,,,,0,crypto-label-v1
 scan-binance-DYM-2026121213,scan,spike,pending,0.00909,0.01279,0.449945,,1,,,0.0,,,,,0,crypto-label-v1
+tg-CoinCoachSignals-39467,telegram,call,not_covered,,,,,,,,,,,,,,crypto-label-v1
+tg-CryptoGuruSignal-18599,telegram,call,not_covered,,,,,,,,,,,,,,crypto-label-v1
+scan-gate-PENGUIN-2026121215,scan,spike,pending,0.0008979,0.0009123,0.334224,,1,,,0.0,,,,,0,crypto-label-v1
