@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-12T13:19:58Z by run `48978974730`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-12T13:33:45Z by run `48980248624`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -8,8 +8,8 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | Ticker | Flagged since (UTC) | Why | Mentions 24h | Baseline/day | Authors | Hype posts | Subreddits | Exchange | StockTwits | Example |
 |---|---|---|---|---|---|---|---|---|---|---|
 | CRWV | 2026-12-12 01:12 | mention spike | 18 | 6.43 | 12 | 0 | wallstreetbets 18 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yiwenn/) |
-| DELL | 2026-12-11 17:14 | mention spike | 18 | 3.14 | 12 | 0 | wallstreetbets 17, smallstreetbets 1 | NYSE |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1yio1bz/) |
-| GOOG | 2026-12-12 01:04 | mention spike | 110 | 27.71 | 63 | 0 | wallstreetbets 110 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yic56u/) |
+| DELL | 2026-12-11 17:14 | mention spike | 17 | 3.29 | 12 | 0 | wallstreetbets 16, smallstreetbets 1 | NYSE |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1yio1bz/) |
+| GOOG | 2026-12-12 01:04 | mention spike | 109 | 27.86 | 62 | 0 | wallstreetbets 109 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yic56u/) |
 | IREN | 2026-12-12 01:12 | mention spike | 13 | 3.14 | 12 | 0 | wallstreetbets 13 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yimayc/comment/19tze75379vut/) |
 | NBIS | 2026-12-12 01:34 | mention spike | 27 | 11.71 | 21 | 0 | wallstreetbets 27 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yiwenn/comment/19u02cdqui91f/) |
 | NFLX | 2026-12-12 01:34 | mention spike | 23 | 4.57 | 15 | 0 | wallstreetbets 23 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yimayc/comment/19tzc44inzd6r/) |
@@ -20,7 +20,7 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | GME | 2026-12-10 00:39 | mention spike | 20 | 23.0 | 17 | 0 | wallstreetbets 20 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yim0f3/) |
 | SGOV | 2026-12-11 00:50 | mention spike | 5 | 5.86 | 4 | 0 | wallstreetbets 5 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yim5jp/comment/19tzancl3sz0l/) |
 | AMC | 2026-12-11 00:50 | mention spike | 1 | 6.0 | 1 | 0 | wallstreetbets 1 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yimexp/) |
-| AVGO | 2026-12-11 00:50 | mention spike | 46 | 27.0 | 26 | 0 | wallstreetbets 46 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yivn35/) |
+| AVGO | 2026-12-11 00:50 | mention spike | 44 | 27.29 | 26 | 0 | wallstreetbets 44 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yivn35/) |
 | BYND | 2026-12-11 00:50 | mention spike | 3 | 11.14 | 3 | 0 | wallstreetbets 3 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yi8tuz/comment/19tyu0u4dojdv/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
