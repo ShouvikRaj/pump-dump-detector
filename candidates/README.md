@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-13T14:17:05Z by run `49120348987`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-13T14:30:58Z by run `49121722697`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -11,7 +11,5 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | GOOG | 2026-12-12 01:04 | mention spike | 0 |  | 0 | 0 |  | Nasdaq |  |  |
 | IREN | 2026-12-12 01:12 | mention spike | 4 | 4.43 | 3 | 0 | wallstreetbets 4 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yjty66/) |
 | NBIS | 2026-12-12 01:34 | mention spike | 2 | 12.86 | 2 | 0 | smallstreetbets 1, wallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yjty66/) |
-| CRWV | 2026-12-12 01:12 | mention spike | 7 | 8.57 | 7 | 0 | wallstreetbets 7 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yjty66/) |
-| DELL | 2026-12-11 17:14 | mention spike | 0 |  | 0 | 0 |  | NYSE |  |  |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
