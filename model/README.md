@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-13T00:24:07Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-13T13:13:48Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-07)
 
@@ -41,8 +41,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-12-08 00:47 | LULU | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss LULU earnings, express bearish views, and make unrelated jokes about the brand. |
 | 2026-12-08 00:47 | NYT | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss NYT's journalism, political bias, and relationship with Nvidia, with no specific stock events or purchase pitches. |
 | 2026-12-08 00:47 | STRC | other | 0.2% | 0.0% | 100% / 0% / 0% / 7.1% | Users discuss MSTR's sale of common stock to buy back STRC preferred shares and Bitcoin, debating the financial implications. |
-| 2026-12-06 00:54 | ECC | other | 0.4% | 0.0% | 0% / 0% / 0% / 0% | All documents discuss cryptographic vulnerabilities in ECC encryption related to Bitcoin, not the stock Eagle Point Credit Company. |
-| 2026-12-06 00:45 | DJT | other | 6.9% | 0.1% | 100% / 0% / 0% / 33% | Users discuss DJT's Bitcoin-backed loans, margin calls, and potential liquidation risks. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
