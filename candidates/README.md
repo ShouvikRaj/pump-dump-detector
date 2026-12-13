@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-13T00:42:34Z by run `49046464149`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-13T00:51:07Z by run `49047655556`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -14,7 +14,7 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | CRWV | 2026-12-12 01:12 | mention spike | 10 | 7.86 | 7 | 0 | wallstreetbets 10 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yjcqtj/) |
 | DELL | 2026-12-11 17:14 | mention spike | 0 |  | 0 | 0 |  | NYSE |  |  |
 | GOOGL | 2026-12-12 01:34 | mention spike | 0 |  | 0 | 0 |  | Nasdaq |  |  |
-| PFG | 2026-12-12 01:34 | mention spike | 0 |  | 0 | 0 |  | Nasdaq | #25 |  |
+| PFG | 2026-12-12 01:34 | mention spike | 0 |  | 0 | 0 |  | Nasdaq | #10 |  |
 | AMZN | 2026-12-12 01:34 | mention spike | 0 |  | 0 | 0 |  | Nasdaq |  |  |
 | TLT | 2026-12-12 01:04 | mention spike | 0 |  | 0 | 0 |  | Nasdaq |  |  |
 
