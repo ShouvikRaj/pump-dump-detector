@@ -1,13 +1,14 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-12T01:35:43Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-14T21:43:32Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-594 candidates and 1177 controls so far. Archetypes: other 568, low_float_runner 20, unknown 5, otc_penny 1.
+595 candidates and 1179 controls so far. Archetypes: other 569, low_float_runner 20, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| ORCL | 2026-12-14 21:43 | other | listed | 102.2 | +3.6% | +4.0% | 1.9x | 1.89B | 2.7% | 5 |  |
 | PFG | 2026-12-12 01:34 | other | listed | 94.42 | -3.8% | -10.4% | 1.9x | 211.1M | 4.5% | 0 |  |
 | NFLX | 2026-12-12 01:34 | other | listed | 62.17 | +3.6% | +0.4% | 1.0x | 4.08B | 2.3% | 0 |  |
 | NBIS | 2026-12-12 01:34 | other | listed | 85.14 | -5.6% | -21.4% | 0.7x | 249.9M | 22.3% | 0 |  |
@@ -37,4 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | SOXS | 2026-12-05 00:55 | other | listed | 48.92 | +5.4% | -12.3% | 1.1x |  |  |  |  |
 | SMCI | 2026-12-05 00:55 | other | listed | 23.89 | -2.6% | +3.2% | 0.6x | 560.0M | 14.9% | 0 |  |
 | SCHD | 2026-12-05 00:55 | other | listed | 35.73 | +0.0% | +0.1% | 0.9x |  |  |  |  |
-| RETO | 2026-12-05 00:55 | other | listed | 0.2354 | -42.3% | -92.6% | 15.1x | 0.2M | 45.4% | 3 |  |
