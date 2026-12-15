@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-15T00:20:40Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-15T19:27:52Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-14)
 
@@ -19,6 +19,8 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 
 | Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
 |---|---|---|---|---|---|---|
+| 2026-12-15 01:07 | ASTS | other | 0.5% | 0.1% | 100% / 0% / 15% / 0% | Users discuss ASTS performance, express skepticism about launches, and warn of potential scams or dumps. |
+| 2026-12-15 01:07 | GLD | other | 0.5% | 0.0% | 100% / 0% / 0% / 0% | Users express extreme bearish sentiment, discussing shorting strategies and predicting continued price drops for GLD. |
 | 2026-12-14 21:43 | ORCL | other | 0.4% | 0.0% | 100% / 0% / 10% / 2.5% | Users discuss ORCL earnings, express skepticism about the stock, and warn of a potential pump-and-dump scheme. |
 | 2026-12-12 01:34 | AMZN | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Mixed chatter on AMZN ranging from bullish buy recommendations to bearish concerns about cash flow and spending. |
 | 2026-12-12 01:34 | GOOGL | other | 0.2% | 0.0% | 100% / 0% / 0% / 0% | Users express extreme bearish sentiment, complaining about price drops, losses, and the stock's poor performance. |
@@ -38,10 +40,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-12-11 00:50 | MOBX | low float runner | **78%** | 0.5% | 100% / 18% / 0% / 0% | Users discuss MOBX price targets, breakout levels, and express bullish optimism about potential gains. |
 | 2026-12-11 00:50 | SGOV | other | 0.1% | 0.0% | 100% / 13% / 0% / 0% | Users discuss SGOV as a safe-haven asset and cash alternative, with some urging others to buy. |
 | 2026-12-10 00:39 | GME | other | 0.0% | 0.0% | 100% / 0% / 0% / 0% | Users discuss GME's Bitcoin exit, past squeeze, and current subreddit moderation rules regarding positive news. |
-| 2026-12-08 00:47 | IBKR | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss IBKR app glitches, market hours confusion, and liquidity issues, with no mention of the stock itself. |
-| 2026-12-08 00:47 | LULU | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss LULU earnings, express bearish views, and make unrelated jokes about the brand. |
-| 2026-12-08 00:47 | NYT | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss NYT's journalism, political bias, and relationship with Nvidia, with no specific stock events or purchase pitches. |
-| 2026-12-08 00:47 | STRC | other | 0.2% | 0.0% | 100% / 0% / 0% / 7.1% | Users discuss MSTR's sale of common stock to buy back STRC preferred shares and Bitcoin, debating the financial implications. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
