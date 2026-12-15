@@ -1,9 +1,15 @@
 # Stage 3 tracking
 
-Updated 2026-12-14T22:51:16Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
+Updated 2026-12-15T16:18:50Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Status | Sessions | Max high, 5 sessions | Drop from that peak, 10 after | Close after 5 | Close after 20 | 8-Ks by 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-15 01:07 | REXR | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-15 01:07 | RYN | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-15 01:07 | RACE | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-15 01:07 | WM | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-15 01:07 | ASTS | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-15 01:07 | GLD | candidate | other | active | 0 |  |  |  |  |  |
 | 2026-12-14 21:43 | APH | control | other | active | 0 |  |  |  |  |  |
 | 2026-12-14 21:43 | CVX | control | other | active | 0 |  |  |  |  |  |
 | 2026-12-14 21:43 | ORCL | candidate | other | active | 0 |  |  |  |  |  |
@@ -338,7 +344,7 @@ Updated 2026-12-14T22:51:16Z. Each candidate and control is followed for 20 trad
 | 2026-11-17 23:46 | COCO | control | other | active | 18 | +9% | -18% | -7% |  | 1 |
 | 2026-11-17 23:46 | OSW | control | other | active | 18 | +3% | -6% | +1% |  | 0 |
 | 2026-11-17 23:46 | AAOI | candidate | other | active | 18 | +5% | -25% | -8% |  | 0 |
-| 2026-11-17 21:20 | CCZ | control | other | active | 13 | +0% |  | +0% |  | 0 |
+| 2026-11-17 21:20 | CCZ | control | other | active | 14 | +0% |  | +0% |  | 0 |
 | 2026-11-17 21:20 | COP | control | other | active | 18 | -0% | -6% | -4% |  | 0 |
 | 2026-11-17 21:20 | HSBC | candidate | other | active | 18 | -1% | -8% | -6% |  | 13 |
 | 2026-11-17 18:16 | TD | control | other | active | 19 | +1% | -7% | -3% |  | 0 |
@@ -417,7 +423,7 @@ Updated 2026-12-14T22:51:16Z. Each candidate and control is followed for 20 trad
 | 2026-11-14 02:06 | DLR | control | other | done | 20 | -1% | -11% | -11% | -12% | 0 |
 | 2026-11-14 02:06 | WMS | control | other | done | 20 | -0% | -12% | -12% | -8% | 0 |
 | 2026-11-14 02:06 | WMT | candidate | other | done | 20 | +2% | -4% | +0% | -4% | 2 |
-| 2026-11-14 01:03 | CCZ | control | other | active | 15 | +0% | -2% | +0% |  | 0 |
+| 2026-11-14 01:03 | CCZ | control | other | active | 16 | +0% | -2% | +0% |  | 0 |
 | 2026-11-14 01:03 | APH | control | other | done | 20 | +2% | -14% | -10% | -6% | 1 |
 | 2026-11-14 01:03 | HSBC | candidate | other | done | 20 | +1% | -12% | -10% | -13% | 14 |
 | 2026-11-14 00:36 | ALG | control | other | done | 20 | +0% | -10% | -10% | +5% | 0 |
