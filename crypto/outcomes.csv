@@ -6603,9 +6603,9 @@ scan-gate-CP-2026120800,scan,spike,settled,0.004014,0.004877,0.261086,48.0,1,1,0
 scan-kucoin-CP-2026120800,scan,spike,settled,0.00399,0.00488,0.260652,48.0,1,1,0,0.0,-0.086066,-0.17418,0.04918,-0.135246,0,crypto-label-v1
 tg-Whalesguide-19650,telegram,call,settled,0.022613,0.022527,0.019325,17.7,0,0,0,0.020154,0.138678,0.832379,0.247792,-0.004439,0,crypto-label-v1
 scan-kucoin-EDEN-2026120804,scan,spike,settled,0.0465,0.0516,0.505376,25.0,1,1,0,0.0,0.773256,2.261628,0.984496,-0.017442,0,crypto-label-v1
-scan-mexc-STAR-2026120806,scan,spike,pending,0.0245,0.0312,0.493878,38.0,1,1,,0.0,,,,,0,crypto-label-v1
-scan-gate-TAKE-2026120806,scan,spike,pending,0.03843,0.0515,0.379912,47.0,1,,,0.0,,,,,0,crypto-label-v1
-scan-kucoin-STAR-2026120806,scan,spike,pending,0.0247,0.0315,0.48583,38.0,1,1,,0.0,,,,,0,crypto-label-v1
+scan-mexc-STAR-2026120806,scan,spike,settled,0.0245,0.0312,0.493878,38.0,1,1,0,0.0,0.041667,0.035256,0.246795,-0.099359,0,crypto-label-v1
+scan-gate-TAKE-2026120806,scan,spike,settled,0.03843,0.0515,0.379912,47.0,1,1,0,0.0,-0.118835,-0.161942,0.186602,-0.227767,0,crypto-label-v1
+scan-kucoin-STAR-2026120806,scan,spike,settled,0.0247,0.0315,0.48583,38.0,1,1,0,0.0,0.038095,0.019048,0.219048,-0.095238,0,crypto-label-v1
 scan-gate-WIN-2026120807,scan,spike,pending,4.642e-05,4.716e-05,0.253339,37.0,1,1,,-0.000636,,,,,0,crypto-label-v1
 scan-kucoin-WIN-2026120807,scan,spike,pending,4.669e-05,4.683e-05,0.256372,39.0,1,1,,0.0,,,,,0,crypto-label-v1
 scan-binance-WIN-2026120807,scan,spike,pending,4.671e-05,4.719e-05,0.272319,37.0,1,1,,0.0,,,,,0,crypto-label-v1
@@ -6846,5 +6846,9 @@ scan-gate-ZEST-2026121502,scan,spike,pending,0.10294,0.11272,0.225568,23.0,1,1,,
 scan-kucoin-TRAC-2026121502,scan,spike,pending,0.205,0.2141,0.284878,13.0,1,1,,0.0,,,,,0,crypto-label-v1
 scan-kucoin-ZEST-2026121502,scan,spike,pending,0.1033,0.1126,0.240077,23.0,1,1,,0.0,,,,,0,crypto-label-v1
 scan-binance-BANK-2026121502,scan,spike,pending,0.0098,0.0113,0.22449,23.0,1,1,,0.0,,,,,0,crypto-label-v1
-scan-mexc-CENT-2026121503,scan,spike,pending,0.001749,0.001894,0.395083,,1,,,0.0,,,,,0,crypto-label-v1
-scan-gate-CENT-2026121503,scan,spike,pending,0.001741,0.001918,0.422171,,1,,,0.0,,,,,0,crypto-label-v1
+scan-mexc-CENT-2026121503,scan,spike,pending,0.001749,0.001894,0.395083,20.0,1,1,,0.0,,,,,0,crypto-label-v1
+scan-gate-CENT-2026121503,scan,spike,pending,0.001741,0.001918,0.422171,19.0,1,1,,-0.00365,,,,,0,crypto-label-v1
+scan-gate-BR-2026121506,scan,spike,pending,0.33441,0.40083,0.204808,,1,,,0.0,,,,,0,crypto-label-v1
+scan-kucoin-MIRA-2026121506,scan,spike,pending,0.02918,0.03522,0.319397,,1,,,0.0,,,,,0,crypto-label-v1
+scan-binance-BARD-2026121506,scan,spike,pending,0.0672,0.0682,0.247024,,1,,,0.0,,,,,0,crypto-label-v1
+scan-binance-GNS-2026121506,scan,spike,pending,0.154,0.183,0.233766,,1,,,0.0,,,,,0,crypto-label-v1
