@@ -1,17 +1,17 @@
 # Stage 5 model
 
-Updated 2026-12-14T13:53:13Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-15T00:20:40Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-14)
 
 | Target | Status | Trained on | Positives | Base rate | Flag at | Feature groups |
 |---|---|---|---|---|---|---|
 | crash | trained | 1567 rows | 44 | 6.8% | 14% | chatter, text, llm, price_volume, size, short_interest, filings, history, technical |
-| pump | trained | 1566 rows | 11 | 1.7% | 3.4% | chatter, text, llm, price_volume, size, short_interest, filings, history, technical |
+| pump | trained | 1567 rows | 11 | 1.7% | 3.4% | chatter, text, llm, price_volume, size, short_interest, filings, history, technical |
 
 What this week's crash model leans on (share of split gain): `volatility_20d` 27%, `pct_from_52w_high` 12%, `float_log` 4%, `move_since_close` 4%, `ret_20d` 4%, `days_since_report` 3%, `max_ret_20d` 3%, `length_log` 3%.
 
-What this week's pump model leans on (share of split gain): `volatility_20d` 17%, `institution_pct` 9%, `pct_from_52w_high` 8%, `length_log` 7%, `ret_1d` 5%, `max_ret_20d` 5%, `vol_60m_rel` 5%, `move_since_close` 5%.
+What this week's pump model leans on (share of split gain): `volatility_20d` 19%, `institution_pct` 9%, `pct_from_52w_high` 7%, `max_ret_20d` 6%, `report_hard_news` 5%, `move_since_close` 5%, `ret_1d` 4%, `vol_60m_rel` 4%.
 
 ## Latest candidates (last 7 days)
 
@@ -19,6 +19,7 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 
 | Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
 |---|---|---|---|---|---|---|
+| 2026-12-14 21:43 | ORCL | other | 0.4% | 0.0% | 100% / 0% / 10% / 2.5% | Users discuss ORCL earnings, express skepticism about the stock, and warn of a potential pump-and-dump scheme. |
 | 2026-12-12 01:34 | AMZN | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Mixed chatter on AMZN ranging from bullish buy recommendations to bearish concerns about cash flow and spending. |
 | 2026-12-12 01:34 | GOOGL | other | 0.2% | 0.0% | 100% / 0% / 0% / 0% | Users express extreme bearish sentiment, complaining about price drops, losses, and the stock's poor performance. |
 | 2026-12-12 01:34 | NBIS | other | 2.8% | 0.2% | 100% / 0% / 10% / 0% | Users express extreme bearishness, calling the stock a scam, garbage, and predicting a drop to zero. |
@@ -50,43 +51,43 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 213 | 15 | 7.0% | 25 | 44% | 73% | 0.55 | 6.2x | 0.68 | 0.90 |
-| low float runner | 7 | 3 | 43% | 6 | 50% | 100% | 0.67 | 1.2x | 1.00 | 1.00 |
-| other | 206 | 12 | 5.8% | 19 | 42% | 67% | 0.52 | 7.2x | 0.58 | 0.88 |
-| pump types together | 7 | 3 | 43% | 6 | 50% | 100% | 0.67 | 1.2x | 1.00 | 1.00 |
+| all candidates | 222 | 16 | 7.2% | 26 | 46% | 75% | 0.57 | 6.4x | 0.70 | 0.90 |
+| low float runner | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
+| other | 214 | 12 | 5.6% | 19 | 42% | 67% | 0.52 | 7.5x | 0.57 | 0.88 |
+| pump types together | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
 | weeks of 2026-11-02 to 2026-11-09 | 148 | 11 | 7.4% | 13 | 62% | 73% | 0.67 | 8.3x | 0.69 | 0.89 |
 | weeks of 2026-11-16 to 2026-11-23 | 62 | 3 | 4.8% | 10 | 20% | 67% | 0.31 | 4.1x | 0.74 | 0.94 |
-| weeks of 2026-11-30 to 2026-11-30 | 3 | 1 | 33% | 2 | 50% | 100% | 0.67 | 1.5x | 1.00 | 1.00 |
+| weeks of 2026-11-30 to 2026-12-07 | 12 | 2 | 17% | 3 | 67% | 100% | 0.80 | 4.0x | 1.00 | 1.00 |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
-| all groups | 0.68 | 44% | 73% | 0.55 |
-| market only | 0.66 | 43% | 80% | 0.56 |
-| social only | 0.31 | 39% | 47% | 0.42 |
+| all groups | 0.70 | 46% | 75% | 0.57 |
+| market only | 0.69 | 45% | 81% | 0.58 |
+| social only | 0.34 | 42% | 50% | 0.46 |
 
 | Robustness check | Result | Detail |
 |---|---|---|
-| beats the base rate | pass | precision 44% vs base rate 7.0%; AP 0.68 |
+| beats the base rate | pass | precision 46% vs base rate 7.2%; AP 0.70 |
 | separate periods | not enough data | needs 3 positives in each of three blocks of weeks |
 | per pump type | not enough data | needs 5 positives in a pump type |
 | beats the control group | pass | flagged 42% vs their controls 6.2% |
-| survives slippage | pass | flagged mean 10-session return -29.9% vs unflagged -5.7% (needs -3% or lower) |
+| survives slippage | pass | flagged mean 10-session return -29.9% vs unflagged -5.8% (needs -3% or lower) |
 
 Verdict: **not robust yet** (some checks need more labels).
 
-Feature groups: all used; weak groups are pruned once the replay holds 20 positive candidates (15 so far).
+Feature groups: all used; weak groups are pruned once the replay holds 20 positive candidates (16 so far).
 
 ### pump
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 30 | 0 | 0% | 3 | 0% | - | - | - | - | - |
+| all candidates | 39 | 0 | 0% | 3 | 0% | - | - | - | - | - |
 | low float runner | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| other | 28 | 0 | 0% | 2 | 0% | - | - | - | - | - |
+| other | 37 | 0 | 0% | 2 | 0% | - | - | - | - | - |
 | pump types together | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| weeks of 2026-11-23 to 2026-11-23 | 17 | 0 | 0% | 3 | 0% | - | - | - | - | - |
-| weeks of 2026-11-30 to 2026-11-30 | 10 | 0 | 0% | 0 | - | - | - | - | - | - |
+| weeks of 2026-11-23 to 2026-11-30 | 35 | 0 | 0% | 3 | 0% | - | - | - | - | - |
 | weeks of 2026-12-07 to 2026-12-07 | 3 | 0 | 0% | 0 | - | - | - | - | - | - |
+| weeks of 2026-12-14 to 2026-12-14 | 1 | 0 | 0% | 0 | - | - | - | - | - | - |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
