@@ -1,9 +1,21 @@
 # Stage 3 tracking
 
-Updated 2026-12-15T22:58:35Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
+Updated 2026-12-16T10:01:32Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Status | Sessions | Max high, 5 sessions | Drop from that peak, 10 after | Close after 5 | Close after 20 | 8-Ks by 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-16 00:51 | MRK | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-16 00:51 | GIBO | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-16 00:51 | REFI | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-16 00:51 | CLPT | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-16 00:51 | SO | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-16 00:51 | PDD | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-16 00:51 | BHP | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-16 00:51 | UL | control | other | active | 0 |  |  |  |  |  |
+| 2026-12-16 00:51 | ANT | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-16 00:51 | BYND | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-16 00:51 | EWY | candidate | other | active | 0 |  |  |  |  |  |
+| 2026-12-16 00:51 | INTC | candidate | other | active | 0 |  |  |  |  |  |
 | 2026-12-15 01:07 | REXR | control | other | active | 1 |  |  |  |  |  |
 | 2026-12-15 01:07 | RYN | control | other | active | 1 |  |  |  |  |  |
 | 2026-12-15 01:07 | RACE | control | other | active | 1 |  |  |  |  |  |
