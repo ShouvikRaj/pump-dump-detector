@@ -1,5 +1,5 @@
 {
-  "archive_behind_s": 4248,
+  "archive_behind_s": 446,
   "daily_done_for": "2026-12-15",
   "episodes": {
     "ANT": {
@@ -16,8 +16,8 @@
     "BYND": {
       "episode_id": "BYND-20261216T005142Z",
       "first_flagged_at": 1797382302.2114825,
-      "last_flagged_at": 1797401561.2230387,
-      "n_flags": 26,
+      "last_flagged_at": 1797402374.1310194,
+      "n_flags": 27,
       "peak_mentions": 36,
       "peak_z": 2.41,
       "reasons_seen": [
@@ -70,10 +70,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1797401561.255856,
-    "new_docs": 3,
-    "run_id": "49732553661",
-    "started_at": 1797401453.9571457
+    "finished_at": 1797402374.1544712,
+    "new_docs": 180,
+    "run_id": "49734504208",
+    "started_at": 1797402265.1465962
   },
   "late": {
     "after": {
@@ -103,7 +103,7 @@
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797397497.8741577,
+      "last_complete_at": 1797402278.631355,
       "last_error": "Arctic Shift's archive stalled at 2026-12-16T05:00:06Z",
       "last_error_at": 1797401466.1919274
     },
@@ -114,7 +114,7 @@
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797397487.876474,
+      "last_complete_at": 1797402272.6302087,
       "last_error": "Arctic Shift's archive stalled at 2026-12-16T05:00:06Z",
       "last_error_at": 1797401458.8012686
     },
@@ -125,7 +125,7 @@
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797397504.5941198,
+      "last_complete_at": 1797402280.237164,
       "last_error": "Arctic Shift's archive stalled at 2026-12-16T05:00:06Z",
       "last_error_at": 1797401468.3961625
     },
@@ -136,29 +136,29 @@
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797397490.437742,
+      "last_complete_at": 1797402274.3634443,
       "last_error": "Arctic Shift's archive stalled at 2026-12-16T05:00:06Z",
       "last_error_at": 1797401460.8334491
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1797397206,
+      "cursor": 1797401819,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797397507.7162962,
+      "last_complete_at": 1797402287.1770992,
       "last_error": "Arctic Shift's archive stalled at 2026-12-16T05:00:06Z",
       "last_error_at": 1797401473.184966
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1797401394,
+      "cursor": 1797401587,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797397495.8738236,
+      "last_complete_at": 1797402276.5727117,
       "last_error": "Arctic Shift's archive stalled at 2026-12-16T05:00:06Z",
       "last_error_at": 1797401463.7846372
     }
