@@ -16,8 +16,8 @@ Live since 2026-10-07T12:32:05Z.
 |---|---|
 | no_data | 475 |
 | not_covered | 1590 |
-| partial | 36 |
-| pending | 234 |
+| partial | 37 |
+| pending | 233 |
 | settled | 4540 |
 
 - `events.csv`: one row per event; `outcomes.csv`: crypto-label-v1 per event, rebuilt every run.
