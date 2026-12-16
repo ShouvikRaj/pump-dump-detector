@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-16T12:09:42Z by run `49793102080`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-16T12:22:54Z by run `49795514620`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -10,8 +10,8 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | BYND | 2026-12-16 00:51 | mention spike | 35 | 7.43 | 23 | 2 | wallstreetbets 30, smallstreetbets 4, pennystocks 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1ym772z/) |
 | INTC | 2026-12-16 00:51 | mention spike | 12 | 6.14 | 8 | 0 | wallstreetbets 12 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ylr7vs/comment/19u6heudi9vad/) |
 | EWY | 2026-12-16 00:51 | mention spike | 3 | 1.86 | 3 | 0 | wallstreetbets 3 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yldnac/comment/19u5x91d565et/) |
-| ANT | 2026-12-16 00:51 | mention spike | 538 | 246.0 | 300 | 0 | wallstreetbets 536, smallstreetbets 2 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ylvqo1/) |
-| ORCL | 2026-12-14 21:43 | mention spike | 91 | 62.43 | 49 | 0 | wallstreetbets 91 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ylr7vs/comment/19u6jdqjy7w6d/) |
+| ANT | 2026-12-16 00:51 | mention spike | 536 | 246.14 | 300 | 0 | wallstreetbets 534, smallstreetbets 2 | Nasdaq | #22 | [link](https://www.reddit.com/r/wallstreetbets/comments/1ylvqo1/) |
+| ORCL | 2026-12-14 21:43 | mention spike | 90 | 62.57 | 48 | 0 | wallstreetbets 90 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ylr7vs/comment/19u6jdqjy7w6d/) |
 | GLD | 2026-12-15 01:07 | mention spike | 6 | 6.43 | 4 | 0 | wallstreetbets 6 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yldnac/comment/19u62jsgor4ys/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
