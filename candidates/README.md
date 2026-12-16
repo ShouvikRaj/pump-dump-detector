@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-16T22:47:19Z by run `49924312505`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-16T23:00:05Z by run `49926673468`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -10,6 +10,6 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | BYND | 2026-12-16 00:51 | mention spike | 5 | 11.57 | 5 | 1 | wallstreetbets 4, smallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1ym772z/) |
 | INTC | 2026-12-16 00:51 | mention spike | 3 | 7.57 | 2 | 0 | wallstreetbets 3 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ym6yfz/comment/19u7us5a9jffl/) |
 | EWY | 2026-12-16 00:51 | mention spike | 0 |  | 0 | 0 |  | NYSE Arca |  |  |
-| ANT | 2026-12-16 00:51 | mention spike | 148 | 291.29 | 102 | 0 | wallstreetbets 148 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymmsua/) |
+| ANT | 2026-12-16 00:51 | mention spike | 139 | 292.57 | 96 | 0 | wallstreetbets 139 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymmsua/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
