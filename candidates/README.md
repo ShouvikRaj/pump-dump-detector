@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-16T12:36:20Z by run `49797949763`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-16T12:49:17Z by run `49800348862`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -8,10 +8,10 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | Ticker | Flagged since (UTC) | Why | Mentions 24h | Baseline/day | Authors | Hype posts | Subreddits | Exchange | StockTwits | Example |
 |---|---|---|---|---|---|---|---|---|---|---|
 | BYND | 2026-12-16 00:51 | mention spike | 35 | 7.43 | 23 | 2 | wallstreetbets 30, smallstreetbets 4, pennystocks 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1ym772z/) |
-| INTC | 2026-12-16 00:51 | mention spike | 12 | 6.14 | 8 | 0 | wallstreetbets 12 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ylr7vs/comment/19u6heudi9vad/) |
+| INTC | 2026-12-16 00:51 | mention spike | 11 | 6.29 | 7 | 0 | wallstreetbets 11 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ylr7vs/comment/19u6heudi9vad/) |
 | EWY | 2026-12-16 00:51 | mention spike | 3 | 1.86 | 3 | 0 | wallstreetbets 3 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yldnac/comment/19u5x91d565et/) |
-| ANT | 2026-12-16 00:51 | mention spike | 535 | 246.0 | 300 | 0 | wallstreetbets 533, smallstreetbets 2 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ylvqo1/) |
-| ORCL | 2026-12-14 21:43 | mention spike | 87 | 63.0 | 47 | 0 | wallstreetbets 87 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ylr7vs/comment/19u6jdqjy7w6d/) |
+| ANT | 2026-12-16 00:51 | mention spike | 533 | 246.29 | 299 | 0 | wallstreetbets 531, smallstreetbets 2 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ylvqo1/) |
+| ORCL | 2026-12-14 21:43 | mention spike | 86 | 63.14 | 47 | 0 | wallstreetbets 86 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ylr7vs/comment/19u6jdqjy7w6d/) |
 | GLD | 2026-12-15 01:07 | mention spike | 5 | 6.57 | 3 | 0 | wallstreetbets 5 | NYSE Arca |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yldnac/comment/19u62jsgor4ys/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
