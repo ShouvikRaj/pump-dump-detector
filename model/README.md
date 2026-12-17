@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-17T00:20:11Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-17T05:40:48Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-14)
 
@@ -19,6 +19,10 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 
 | Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
 |---|---|---|---|---|---|---|
+| 2026-12-17 00:55 | JPM | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss a specific JPM settlement lawsuit and speculate on stock price movements. |
+| 2026-12-17 00:55 | MRVL | other | 2.5% | 0.1% | 100% / 50% / 0% / 0% | Users discuss MRVL stock in relation to a movie titled 'Doomsday', with mixed bullish and bearish sentiments. |
+| 2026-12-17 00:44 | BZAI | other | **24%** | 3.1% | 100% / 0% / 0% / 0% | Users discuss BZAI price movement, volume, and express bullish optimism without specific company events. |
+| 2026-12-17 00:44 | NYT | other | 0.0% | 0.0% | 0% / 0% / 0% / 0% | All documents discuss the New York Times Company's reporting on NVIDIA CEO Jensen Huang, not the stock itself. |
 | 2026-12-16 00:51 | ANT | other | 1.1% | 0.0% | 100% / 7.5% / 10% / 0% | Chatter discusses ANT price movements, alleging manipulation by Leopold, and speculating on future targets. |
 | 2026-12-16 00:51 | BYND | other | 1.7% | 0.3% | 100% / 2.9% / 2.9% / 0% | Mixed chatter on BYND includes bullish squeeze talk, bearish debt warnings, and general price discussion. |
 | 2026-12-16 00:51 | EWY | other | 1.7% | 0.9% | 100% / 0% / 0% / 12% | Users discuss EWY's large overnight drop, attributing it to an ex-dividend event rather than a crash. |
@@ -43,7 +47,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-12-11 00:50 | IBKR | other | 0.0% | 0.0% | 100% / 0% / 0% / 0% | Users discuss Interactive Brokers Group as a broker platform, comparing it to competitors like Schwab and Robinhood. |
 | 2026-12-11 00:50 | MOBX | low float runner | **78%** | 0.5% | 100% / 18% / 0% / 0% | Users discuss MOBX price targets, breakout levels, and express bullish optimism about potential gains. |
 | 2026-12-11 00:50 | SGOV | other | 0.1% | 0.0% | 100% / 13% / 0% / 0% | Users discuss SGOV as a safe-haven asset and cash alternative, with some urging others to buy. |
-| 2026-12-10 00:39 | GME | other | 0.0% | 0.0% | 100% / 0% / 0% / 0% | Users discuss GME's Bitcoin exit, past squeeze, and current subreddit moderation rules regarding positive news. |
 
 ## Development walk-forward (flags before 2027-01-04)
 

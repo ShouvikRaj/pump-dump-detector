@@ -1,6 +1,6 @@
 # Paper trading
 
-Updated 2026-12-17T00:20:15Z. Rule `paper-v2` (docs/paper-trading.md on the code branch), written down before any model was trained. Simulated shorts only: no broker, no money. Each trade: short at the open after the first red day (later if the short-sale restriction is in force) within 5 sessions of a crash-model flag, stop at the run's high (at most 30% above entry), target 30% below, cover after 10 sessions; risk 0.5% of equity per trade.
+Updated 2026-12-17T05:48:35Z. Rule `paper-v2` (docs/paper-trading.md on the code branch), written down before any model was trained. Simulated shorts only: no broker, no money. Each trade: short at the open after the first red day (later if the short-sale restriction is in force) within 5 sessions of a crash-model flag, stop at the run's high (at most 30% above entry), target 30% below, cover after 10 sessions; risk 0.5% of equity per trade.
 
 **The crash model hasn't passed its five robustness checks yet**, so every trade below is a *shadow* trade: worked out by the same rule, shown so the machinery can be checked, but not part of the verdict.
 
@@ -47,14 +47,16 @@ Scored candidates (and controls) for which the rule gave no trade, and why.
 | flagged | stop more than 30% above entry | 3 |
 | flagged | opened above the run's high | 2 |
 | flagged | 20-day dollar volume under $1M | 2 |
+| flagged | waiting for bars | 1 |
 | unflagged | opened above the run's high | 18 |
 | unflagged | stop more than 30% above entry | 10 |
 | unflagged | 20-day dollar volume under $1M | 8 |
 | unflagged | waiting for a red day | 5 |
 | unflagged | no red day | 4 |
+| unflagged | waiting for bars | 3 |
 | unflagged | SSR in force | 2 |
 | unflagged | price under $1 | 1 |
 | unflagged | waiting for entry | 1 |
-| controls | 20-day dollar volume under $1M | 35 |
+| controls | 20-day dollar volume under $1M | 37 |
 | controls | price under $1 | 2 |
 | controls | no red day | 1 |
