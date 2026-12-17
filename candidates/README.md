@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-17T15:48:34Z by run `50092887651`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-17T16:02:10Z by run `50095484667`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -10,9 +10,9 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | MRNA | 2026-12-17 13:36 | mention spike | 23 | 0.71 | 18 | 0 | wallstreetbets 22, smallstreetbets 1 | Nasdaq | #2 | [link](https://www.reddit.com/r/smallstreetbets/comments/1yn3w7e/) |
 | OLB | 2026-12-17 10:56 | mention spike | 3 | 1.0 | 3 | 1 | pennystocks 3 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1ymzvvl/) |
 | MRVL | 2026-12-17 00:55 | mention spike | 2 | 3.71 | 2 | 0 | wallstreetbets 2 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yn01h0/comment/19u9c427a1rsz/) |
-| BZAI | 2026-12-17 00:44 | mention spike | 6 | 1.43 | 5 | 1 | pennystocks 6 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1ymzvvl/) |
+| BZAI | 2026-12-17 00:44 | mention spike | 5 | 1.57 | 5 | 1 | pennystocks 5 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1ymzvvl/) |
 | JPM | 2026-12-17 00:55 | mention spike | 4 | 5.29 | 2 | 0 | wallstreetbets 4 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u8l4v0kopsw/) |
-| INTC | 2026-12-16 00:51 | mention spike | 8 | 9.71 | 6 | 0 | wallstreetbets 8 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yn01h0/comment/19u9ej1od9jpd/) |
+| INTC | 2026-12-16 00:51 | mention spike | 6 | 10.0 | 5 | 0 | wallstreetbets 6 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yn01h0/comment/19u9ej1od9jpd/) |
 | NYT | 2026-12-17 00:44 | mention spike | 4 | 4.86 | 4 | 0 | wallstreetbets 4 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yhkehc/comment/19u9eti1r8h36/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
