@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-17T04:59:41Z by run `49979756175`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-17T05:13:01Z by run `49981554759`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -12,6 +12,6 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | MRVL | 2026-12-17 00:55 | mention spike | 10 | 2.43 | 6 | 0 | wallstreetbets 10 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u8lqutppw9x/) |
 | INTC | 2026-12-16 00:51 | mention spike | 21 | 8.29 | 8 | 0 | wallstreetbets 21 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u8lw9828ntu/) |
 | NYT | 2026-12-17 00:44 | mention spike | 8 | 4.14 | 7 | 0 | wallstreetbets 8 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u89zrg1hz1f/) |
-| BYND | 2026-12-16 00:51 | mention spike | 12 | 14.43 | 10 | 1 | wallstreetbets 8, smallstreetbets 3, pennystocks 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1ym772z/) |
+| BYND | 2026-12-16 00:51 | mention spike | 11 | 14.57 | 9 | 1 | wallstreetbets 7, smallstreetbets 3, pennystocks 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1ym772z/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
