@@ -1,5 +1,5 @@
 {
-  "archive_behind_s": 2470,
+  "archive_behind_s": 3265,
   "daily_done_for": "2026-12-16",
   "episodes": {
     "BYND": {
@@ -16,8 +16,8 @@
     "BZAI": {
       "episode_id": "BZAI-20261217T004449Z",
       "first_flagged_at": 1797468289.865293,
-      "last_flagged_at": 1797481189.2779145,
-      "n_flags": 19,
+      "last_flagged_at": 1797482102.829464,
+      "n_flags": 20,
       "peak_mentions": 10,
       "peak_z": 4.904,
       "reasons_seen": [
@@ -38,8 +38,8 @@
     "JPM": {
       "episode_id": "JPM-20261217T005547Z",
       "first_flagged_at": 1797468947.5275698,
-      "last_flagged_at": 1797481189.2779145,
-      "n_flags": 14,
+      "last_flagged_at": 1797482102.829464,
+      "n_flags": 15,
       "peak_mentions": 14,
       "peak_z": 2.963,
       "reasons_seen": [
@@ -49,8 +49,8 @@
     "MRVL": {
       "episode_id": "MRVL-20261217T005547Z",
       "first_flagged_at": 1797468947.5275698,
-      "last_flagged_at": 1797481189.2779145,
-      "n_flags": 18,
+      "last_flagged_at": 1797482102.829464,
+      "n_flags": 19,
       "peak_mentions": 12,
       "peak_z": 3.321,
       "reasons_seen": [
@@ -70,10 +70,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1797481189.297516,
-    "new_docs": 52,
-    "run_id": "49974552667",
-    "started_at": 1797481086.8814366
+    "finished_at": 1797482102.8566818,
+    "new_docs": 157,
+    "run_id": "49976300851",
+    "started_at": 1797481882.3998942
   },
   "late": {
     "after": {
@@ -81,7 +81,7 @@
       "pennystocks/posts": 1797375846,
       "smallstreetbets/comments": 1797377706,
       "smallstreetbets/posts": 1797377211,
-      "wallstreetbets/comments": 1797375783,
+      "wallstreetbets/comments": 1797377024,
       "wallstreetbets/posts": 1797378588
     },
     "day": "2026-12-15",
@@ -105,7 +105,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797477116.6723337,
       "last_error": "Arctic Shift's archive stalled at 2026-12-17T03:36:57Z",
-      "last_error_at": 1797481098.333027
+      "last_error_at": 1797481905.686421
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
@@ -116,7 +116,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797477108.3428717,
       "last_error": "Arctic Shift's archive stalled at 2026-12-17T03:36:57Z",
-      "last_error_at": 1797481090.654158
+      "last_error_at": 1797481887.9884624
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
@@ -127,18 +127,18 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797477123.6377754,
       "last_error": "Arctic Shift's archive stalled at 2026-12-17T03:36:57Z",
-      "last_error_at": 1797481100.422922
+      "last_error_at": 1797481911.7006478
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
       "consecutive_errors": 0,
-      "cursor": 1797479429,
+      "cursor": 1797481443,
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797477110.2439256,
       "last_error": "Arctic Shift's archive stalled at 2026-12-17T03:36:57Z",
-      "last_error_at": 1797481092.9728122
+      "last_error_at": 1797481900.1160264
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
@@ -149,7 +149,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797477154.0626612,
       "last_error": "Arctic Shift's archive stalled at 2026-12-17T03:36:57Z",
-      "last_error_at": 1797481102.3651938
+      "last_error_at": 1797481932.8775127
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
@@ -160,7 +160,7 @@
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797477113.5358787,
       "last_error": "Arctic Shift's archive stalled at 2026-12-17T03:36:57Z",
-      "last_error_at": 1797481095.8611572
+      "last_error_at": 1797481902.4989014
     }
   },
   "symbols_refresh_errors": 0,
