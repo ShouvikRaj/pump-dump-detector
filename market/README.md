@@ -1,13 +1,14 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-17T10:56:52Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-17T13:36:24Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-606 candidates and 1201 controls so far. Archetypes: other 580, low_float_runner 20, unknown 5, otc_penny 1.
+607 candidates and 1203 controls so far. Archetypes: other 581, low_float_runner 20, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| MRNA | 2026-12-17 13:36 | other | listed | 269 | +21.8% | -11.8% | 0.7x | 377.5M | 7.9% | 0 |  |
 | OLB | 2026-12-17 10:56 | other | listed | 0.2122 | -5.4% | +103.8% | 251.6x | 18.1M | 0.7% | 1 |  |
 | MRVL | 2026-12-17 00:55 | other | listed | 160 | +0.5% | +3.4% | 0.8x | 875.2M | 4.1% | 0 |  |
 | JPM | 2026-12-17 00:55 | other | listed | 293 | +0.3% | -6.6% | 1.3x | 2.64B | 1.0% | 5865 |  |
@@ -37,4 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | BYND | 2026-12-11 00:50 | low float runner | listed | 7.992 | -2.2% | +25.8% | 2.3x | 18.1M | 37.2% | 0 |  |
 | AVGO | 2026-12-11 00:50 | other | listed | 319.2 | -1.1% | -6.2% | 1.8x | 4.72B | 1.3% | 1 |  |
 | AMC | 2026-12-11 00:50 | other | listed | 3.63 | -4.0% | +23.5% | 1.7x | 831.1M | 4.4% | 0 |  |
-| GME | 2026-12-10 00:39 | other | listed | 25.27 | -0.2% | -1.4% | 1.6x | 460.8M | 9.4% | 0 |  |
