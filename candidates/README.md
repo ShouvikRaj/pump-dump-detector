@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-17T01:42:13Z by run `49952373281`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-17T01:55:35Z by run `49954312658`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -11,8 +11,8 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | JPM | 2026-12-17 00:55 | mention spike | 11 | 4.0 | 8 | 0 | wallstreetbets 11 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ym6yfz/comment/19u7twtet1o82/) |
 | MRVL | 2026-12-17 00:55 | mention spike | 11 | 2.29 | 8 | 0 | wallstreetbets 11 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymcho6/comment/19u7s1er1nt39/) |
 | INTC | 2026-12-16 00:51 | mention spike | 20 | 8.29 | 7 | 0 | wallstreetbets 20 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u874uwe5iua/) |
-| NYT | 2026-12-17 00:44 | mention spike | 12 | 3.86 | 10 | 0 | wallstreetbets 12 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u89zrg1hz1f/) |
-| BYND | 2026-12-16 00:51 | mention spike | 14 | 14.14 | 12 | 1 | wallstreetbets 10, smallstreetbets 3, pennystocks 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1ym772z/) |
+| NYT | 2026-12-17 00:44 | mention spike | 11 | 4.0 | 9 | 0 | wallstreetbets 11 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u89zrg1hz1f/) |
+| BYND | 2026-12-16 00:51 | mention spike | 13 | 14.29 | 11 | 1 | wallstreetbets 9, smallstreetbets 3, pennystocks 1 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1ym772z/) |
 | EWY | 2026-12-16 00:51 | mention spike | 0 |  | 0 | 0 |  | NYSE Arca |  |  |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
