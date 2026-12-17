@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-16T11:41:58Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-17T00:20:11Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-14)
 
@@ -53,53 +53,53 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 234 | 16 | 6.8% | 26 | 46% | 75% | 0.57 | 6.8x | 0.70 | 0.90 |
+| all candidates | 238 | 17 | 7.1% | 27 | 48% | 76% | 0.59 | 6.7x | 0.73 | 0.91 |
 | low float runner | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
-| other | 226 | 12 | 5.3% | 19 | 42% | 67% | 0.52 | 7.9x | 0.57 | 0.87 |
+| other | 230 | 13 | 5.7% | 20 | 45% | 69% | 0.55 | 8.0x | 0.62 | 0.88 |
 | pump types together | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
 | weeks of 2026-11-02 to 2026-11-09 | 148 | 11 | 7.4% | 13 | 62% | 73% | 0.67 | 8.3x | 0.69 | 0.89 |
 | weeks of 2026-11-16 to 2026-11-23 | 62 | 3 | 4.8% | 10 | 20% | 67% | 0.31 | 4.1x | 0.74 | 0.94 |
-| weeks of 2026-11-30 to 2026-12-07 | 24 | 2 | 8.3% | 3 | 67% | 100% | 0.80 | 8.0x | 1.00 | 1.00 |
+| weeks of 2026-11-30 to 2026-12-07 | 28 | 3 | 11% | 4 | 75% | 100% | 0.86 | 7.0x | 1.00 | 1.00 |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
-| all groups | 0.70 | 46% | 75% | 0.57 |
-| market only | 0.69 | 45% | 81% | 0.58 |
-| social only | 0.33 | 42% | 50% | 0.46 |
+| all groups | 0.73 | 48% | 76% | 0.59 |
+| market only | 0.72 | 47% | 82% | 0.60 |
+| social only | 0.36 | 45% | 53% | 0.49 |
 
 | Robustness check | Result | Detail |
 |---|---|---|
-| beats the base rate | pass | precision 46% vs base rate 6.8%; AP 0.70 |
-| separate periods | not enough data | needs 3 positives in each of three blocks of weeks |
+| beats the base rate | pass | precision 48% vs base rate 7.1%; AP 0.73 |
+| separate periods | pass | precision 62% vs 7.4%; precision 20% vs 4.8%; precision 75% vs 11% |
 | per pump type | not enough data | needs 5 positives in a pump type |
 | beats the control group | pass | flagged 44% vs their controls 6.0% |
 | survives slippage | pass | flagged mean 10-session return -32.6% vs unflagged -6.0% (needs -3% or lower) |
 
 Verdict: **not robust yet** (some checks need more labels).
 
-Feature groups: all used; weak groups are pruned once the replay holds 20 positive candidates (16 so far).
+Feature groups: all used; weak groups are pruned once the replay holds 20 positive candidates (17 so far).
 
 ### pump
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 48 | 0 | 0% | 3 | 0% | - | - | - | - | - |
+| all candidates | 51 | 1 | 2.0% | 3 | 0% | 0% | 0.00 | 0.0x | 0.12 | 0.86 |
 | low float runner | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| other | 46 | 0 | 0% | 2 | 0% | - | - | - | - | - |
+| other | 49 | 1 | 2.0% | 2 | 0% | 0% | 0.00 | 0.0x | 0.17 | 0.90 |
 | pump types together | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| weeks of 2026-11-23 to 2026-11-30 | 44 | 0 | 0% | 3 | 0% | - | - | - | - | - |
+| weeks of 2026-11-23 to 2026-11-30 | 47 | 1 | 2.1% | 3 | 0% | 0% | 0.00 | 0.0x | 0.12 | 0.85 |
 | weeks of 2026-12-07 to 2026-12-07 | 3 | 0 | 0% | 0 | - | - | - | - | - | - |
 | weeks of 2026-12-14 to 2026-12-14 | 1 | 0 | 0% | 0 | - | - | - | - | - | - |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
-| all groups | - | 0% | - | - |
-| market only | - | 0% | - | - |
-| social only | - | - | - | - |
+| all groups | 0.12 | 0% | 0% | 0.00 |
+| market only | 0.17 | 0% | 0% | 0.00 |
+| social only | 0.50 | - | 0% | - |
 
 | Robustness check | Result | Detail |
 |---|---|---|
-| beats the base rate | not enough data | 0 positives (needs 10) |
+| beats the base rate | not enough data | 1 positives (needs 10) |
 | separate periods | not enough data | needs 3 positives in each of three blocks of weeks |
 | per pump type | not enough data | needs 5 positives in a pump type |
 | beats the control group | not enough data | 3 flagged with settled controls (needs 10) |
@@ -107,7 +107,7 @@ Feature groups: all used; weak groups are pruned once the replay holds 20 positi
 
 Verdict: **not robust yet** (some checks need more labels).
 
-Feature groups: all used; weak groups are pruned once the replay holds 20 positive candidates (0 so far).
+Feature groups: all used; weak groups are pruned once the replay holds 20 positive candidates (1 so far).
 
 ## Hold-out (flags from 2027-01-04)
 
