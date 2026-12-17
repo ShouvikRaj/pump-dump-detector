@@ -1,15 +1,16 @@
 # Stage 1 candidates
 
-Updated 2026-12-17T10:42:56Z by run `50034162959`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-17T10:56:27Z by run `50036477067`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
 
 | Ticker | Flagged since (UTC) | Why | Mentions 24h | Baseline/day | Authors | Hype posts | Subreddits | Exchange | StockTwits | Example |
 |---|---|---|---|---|---|---|---|---|---|---|
-| BZAI | 2026-12-17 00:44 | mention spike | 10 | 0.71 | 6 | 0 | pennystocks 9, wallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1ym18ta/comment/19u80jrzsgdtv/) |
+| BZAI | 2026-12-17 00:44 | mention spike | 11 | 0.71 | 7 | 1 | pennystocks 10, wallstreetbets 1 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1ymzvvl/) |
 | MRVL | 2026-12-17 00:55 | mention spike | 10 | 2.43 | 6 | 0 | wallstreetbets 10 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u8lqutppw9x/) |
-| JPM | 2026-12-17 00:55 | mention spike | 9 | 4.71 | 5 | 0 | wallstreetbets 9 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u8l4v0kopsw/) |
+| OLB | 2026-12-17 10:56 | mention spike | 10 | 0.0 | 7 | 1 | pennystocks 10 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1ymzvvl/) |
+| JPM | 2026-12-17 00:55 | mention spike | 9 | 4.71 | 5 | 0 | wallstreetbets 9 | NYSE | #26 | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u8l4v0kopsw/) |
 | INTC | 2026-12-16 00:51 | mention spike | 20 | 8.29 | 7 | 0 | wallstreetbets 20 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u8lw9828ntu/) |
 | NYT | 2026-12-17 00:44 | mention spike | 4 | 4.71 | 4 | 0 | wallstreetbets 4 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u89zrg1hz1f/) |
 | BYND | 2026-12-16 00:51 | mention spike | 7 | 15.29 | 6 | 1 | wallstreetbets 4, smallstreetbets 3 | Nasdaq |  | [link](https://www.reddit.com/r/smallstreetbets/comments/1ym772z/) |
