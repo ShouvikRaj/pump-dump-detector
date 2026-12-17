@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-17T13:09:09Z by run `50060211223`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-17T13:22:25Z by run `50062699448`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -8,7 +8,7 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | Ticker | Flagged since (UTC) | Why | Mentions 24h | Baseline/day | Authors | Hype posts | Subreddits | Exchange | StockTwits | Example |
 |---|---|---|---|---|---|---|---|---|---|---|
 | OLB | 2026-12-17 10:56 | mention spike | 10 | 0.0 | 7 | 1 | pennystocks 10 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1ymzvvl/) |
-| MRVL | 2026-12-17 00:55 | mention spike | 9 | 2.57 | 6 | 0 | wallstreetbets 9 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u8lqutppw9x/) |
+| MRVL | 2026-12-17 00:55 | mention spike | 8 | 2.71 | 6 | 0 | wallstreetbets 8 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u8lqutppw9x/) |
 | BZAI | 2026-12-17 00:44 | mention spike | 9 | 1.0 | 5 | 1 | pennystocks 9 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1ymzvvl/) |
 | JPM | 2026-12-17 00:55 | mention spike | 8 | 4.71 | 4 | 0 | wallstreetbets 8 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u8l4v0kopsw/) |
 | INTC | 2026-12-16 00:51 | mention spike | 19 | 8.29 | 6 | 0 | wallstreetbets 19 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u8lw9828ntu/) |
