@@ -1,6 +1,6 @@
 # Stage 1 candidates
 
-Updated 2026-12-17T16:28:43Z by run `50101110698`. A candidate is a ticker whose Reddit mentions (or hype-language
+Updated 2026-12-17T16:42:00Z by run `50104054685`. A candidate is a ticker whose Reddit mentions (or hype-language
 posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at least
 10 mentions from 5 different authors. It stays listed until it goes
 24 hours without a new flag. These are statistical flags, not accusations or advice.
@@ -12,7 +12,7 @@ posts) in the last 24 hours jumped above its prior 7-day mean + 2 sd, with at le
 | MRVL | 2026-12-17 00:55 | mention spike | 2 | 3.71 | 2 | 0 | wallstreetbets 2 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yn01h0/comment/19u9c427a1rsz/) |
 | BZAI | 2026-12-17 00:44 | mention spike | 4 | 1.71 | 4 | 1 | pennystocks 4 | Nasdaq |  | [link](https://www.reddit.com/r/pennystocks/comments/1ymzvvl/) |
 | JPM | 2026-12-17 00:55 | mention spike | 3 | 5.43 | 1 | 0 | wallstreetbets 3 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/comment/19u8l4v0kopsw/) |
-| INTC | 2026-12-16 00:51 | mention spike | 5 | 10.14 | 4 | 0 | wallstreetbets 5 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yn01h0/comment/19u9ej1od9jpd/) |
+| INTC | 2026-12-16 00:51 | mention spike | 3 | 10.43 | 3 | 0 | wallstreetbets 3 | Nasdaq |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yn01h0/comment/19u9ej1od9jpd/) |
 | NYT | 2026-12-17 00:44 | mention spike | 3 | 5.0 | 3 | 0 | wallstreetbets 3 | NYSE |  | [link](https://www.reddit.com/r/wallstreetbets/comments/1yhkehc/comment/19u9eti1r8h36/) |
 
 Full history: `episodes.csv` (one row per first flag, with the numbers known at that moment).
