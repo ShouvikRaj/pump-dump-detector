@@ -1,13 +1,15 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-16T00:52:16Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-17T00:45:17Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-601 candidates and 1191 controls so far. Archetypes: other 575, low_float_runner 20, unknown 5, otc_penny 1.
+603 candidates and 1195 controls so far. Archetypes: other 577, low_float_runner 20, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| NYT | 2026-12-17 00:44 | other | listed | 74.5 | +0.1% | +0.1% | 1.0x | 132.0M | 14.7% | 0 |  |
+| BZAI | 2026-12-17 00:44 | other | listed | 0.2808 | -5.4% | +128.4% | 4.8x | 100.2M | 15.7% | 4 |  |
 | INTC | 2026-12-16 00:51 | other | listed | 51.02 | -0.6% | -7.3% | 0.8x | 4.87B | 3.7% | 0 |  |
 | EWY | 2026-12-16 00:51 | other | listed | 117.1 | -1.9% | -18.6% | 1.4x |  |  |  |  |
 | BYND | 2026-12-16 00:51 | other | listed | 10.47 | -2.1% | +50.6% | 2.1x | 18.1M | 37.2% | 0 |  |
@@ -36,5 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | STRC | 2026-12-08 00:47 | other | listed | 90.81 | +0.3% | -7.6% | 1.4x | 401.8M | 1.2% | 5 |  |
 | NYT | 2026-12-08 00:47 | other | listed | 72.74 | +0.0% | +1.5% | 0.8x | 132.0M | 14.0% | 0 |  |
 | LULU | 2026-12-08 00:47 | other | listed | 96.98 | +0.1% | -4.1% | 1.5x | 101.7M | 12.9% | 0 |  |
-| IBKR | 2026-12-08 00:47 | other | listed | 75.8 | +0.1% | -4.2% | 0.8x | 439.3M | 3.6% | 0 |  |
-| ECC | 2026-12-06 00:54 | other | listed | 2.72 | +0.0% | +7.1% | 0.4x |  |  | 0 |  |
