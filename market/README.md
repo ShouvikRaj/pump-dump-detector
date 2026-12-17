@@ -1,13 +1,15 @@
 # Stage 2 market snapshots
 
-Updated 2026-12-17T00:45:17Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
+Updated 2026-12-17T00:56:18Z. Each Stage 1 candidate's market data as of the moment it was flagged (price, volume vs
 its 20-day average, float, short interest, SEC dilution filings), plus two matched controls nobody was talking
 about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statistical context, not advice.
 
-603 candidates and 1195 controls so far. Archetypes: other 577, low_float_runner 20, unknown 5, otc_penny 1.
+605 candidates and 1199 controls so far. Archetypes: other 579, low_float_runner 20, unknown 5, otc_penny 1.
 
 | Ticker | Flagged (UTC) | Archetype | Venue | Price | Since close | 5 days | Rel. volume | Float | Short % float | Dilution filings 90d | Problems |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| MRVL | 2026-12-17 00:55 | other | listed | 160 | +0.5% | +3.4% | 0.8x | 875.2M | 4.1% | 0 |  |
+| JPM | 2026-12-17 00:55 | other | listed | 293 | +0.3% | -6.6% | 1.3x | 2.64B | 1.0% | 5865 |  |
 | NYT | 2026-12-17 00:44 | other | listed | 74.5 | +0.1% | +0.1% | 1.0x | 132.0M | 14.7% | 0 |  |
 | BZAI | 2026-12-17 00:44 | other | listed | 0.2808 | -5.4% | +128.4% | 4.8x | 100.2M | 15.7% | 4 |  |
 | INTC | 2026-12-16 00:51 | other | listed | 51.02 | -0.6% | -7.3% | 0.8x | 4.87B | 3.7% | 0 |  |
@@ -36,5 +38,3 @@ about. Full rows: `snapshots.csv`; definitions: docs/stage2.md on `main`. Statis
 | AMC | 2026-12-11 00:50 | other | listed | 3.63 | -4.0% | +23.5% | 1.7x | 831.1M | 4.4% | 0 |  |
 | GME | 2026-12-10 00:39 | other | listed | 25.27 | -0.2% | -1.4% | 1.6x | 460.8M | 9.4% | 0 |  |
 | STRC | 2026-12-08 00:47 | other | listed | 90.81 | +0.3% | -7.6% | 1.4x | 401.8M | 1.2% | 5 |  |
-| NYT | 2026-12-08 00:47 | other | listed | 72.74 | +0.0% | +1.5% | 0.8x | 132.0M | 14.0% | 0 |  |
-| LULU | 2026-12-08 00:47 | other | listed | 96.98 | +0.1% | -4.1% | 1.5x | 101.7M | 12.9% | 0 |  |
