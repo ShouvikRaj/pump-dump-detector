@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-17T05:40:48Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-18T00:16:27Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-14)
 
@@ -19,6 +19,8 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 
 | Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
 |---|---|---|---|---|---|---|
+| 2026-12-17 13:36 | MRNA | other | 1.7% | 0.1% | 100% / 0% / 0% / 4.3% | Chatter discusses a sudden price surge driven by a cancer vaccine partnership with Merck, with mixed reactions ranging from excitement to skepticism. |
+| 2026-12-17 10:56 | OLB | other | **17%** | 0.5% | 100% / 10% / 0% / 0% | Users discuss OLB's price surge, potential targets, and link it to ATM suspension news. |
 | 2026-12-17 00:55 | JPM | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss a specific JPM settlement lawsuit and speculate on stock price movements. |
 | 2026-12-17 00:55 | MRVL | other | 2.5% | 0.1% | 100% / 50% / 0% / 0% | Users discuss MRVL stock in relation to a movie titled 'Doomsday', with mixed bullish and bearish sentiments. |
 | 2026-12-17 00:44 | BZAI | other | **24%** | 3.1% | 100% / 0% / 0% / 0% | Users discuss BZAI price movement, volume, and express bullish optimism without specific company events. |
@@ -56,27 +58,27 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 238 | 17 | 7.1% | 27 | 48% | 76% | 0.59 | 6.7x | 0.73 | 0.91 |
+| all candidates | 243 | 17 | 7.0% | 28 | 46% | 76% | 0.58 | 6.6x | 0.72 | 0.91 |
 | low float runner | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
-| other | 230 | 13 | 5.7% | 20 | 45% | 69% | 0.55 | 8.0x | 0.62 | 0.88 |
+| other | 235 | 13 | 5.5% | 21 | 43% | 69% | 0.53 | 7.7x | 0.61 | 0.88 |
 | pump types together | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
 | weeks of 2026-11-02 to 2026-11-09 | 148 | 11 | 7.4% | 13 | 62% | 73% | 0.67 | 8.3x | 0.69 | 0.89 |
 | weeks of 2026-11-16 to 2026-11-23 | 62 | 3 | 4.8% | 10 | 20% | 67% | 0.31 | 4.1x | 0.74 | 0.94 |
-| weeks of 2026-11-30 to 2026-12-07 | 28 | 3 | 11% | 4 | 75% | 100% | 0.86 | 7.0x | 1.00 | 1.00 |
+| weeks of 2026-11-30 to 2026-12-07 | 33 | 3 | 9.1% | 5 | 60% | 100% | 0.75 | 6.6x | 1.00 | 1.00 |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
-| all groups | 0.73 | 48% | 76% | 0.59 |
-| market only | 0.72 | 47% | 82% | 0.60 |
+| all groups | 0.72 | 46% | 76% | 0.58 |
+| market only | 0.71 | 45% | 82% | 0.58 |
 | social only | 0.36 | 45% | 53% | 0.49 |
 
 | Robustness check | Result | Detail |
 |---|---|---|
-| beats the base rate | pass | precision 48% vs base rate 7.1%; AP 0.73 |
-| separate periods | pass | precision 62% vs 7.4%; precision 20% vs 4.8%; precision 75% vs 11% |
+| beats the base rate | pass | precision 46% vs base rate 7.0%; AP 0.72 |
+| separate periods | pass | precision 62% vs 7.4%; precision 20% vs 4.8%; precision 60% vs 9.1% |
 | per pump type | not enough data | needs 5 positives in a pump type |
-| beats the control group | pass | flagged 44% vs their controls 6.0% |
-| survives slippage | pass | flagged mean 10-session return -32.6% vs unflagged -6.0% (needs -3% or lower) |
+| beats the control group | pass | flagged 42% vs their controls 5.8% |
+| survives slippage | pass | flagged mean 10-session return -32.0% vs unflagged -5.9% (needs -3% or lower) |
 
 Verdict: **not robust yet** (some checks need more labels).
 
@@ -86,19 +88,19 @@ Feature groups: all used; weak groups are pruned once the replay holds 20 positi
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 51 | 1 | 2.0% | 3 | 0% | 0% | 0.00 | 0.0x | 0.12 | 0.86 |
+| all candidates | 59 | 1 | 1.7% | 3 | 0% | 0% | 0.00 | 0.0x | 0.09 | 0.83 |
 | low float runner | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| other | 49 | 1 | 2.0% | 2 | 0% | 0% | 0.00 | 0.0x | 0.17 | 0.90 |
+| other | 57 | 1 | 1.8% | 2 | 0% | 0% | 0.00 | 0.0x | 0.11 | 0.86 |
 | pump types together | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| weeks of 2026-11-23 to 2026-11-30 | 47 | 1 | 2.1% | 3 | 0% | 0% | 0.00 | 0.0x | 0.12 | 0.85 |
-| weeks of 2026-12-07 to 2026-12-07 | 3 | 0 | 0% | 0 | - | - | - | - | - | - |
+| weeks of 2026-11-23 to 2026-11-30 | 53 | 1 | 1.9% | 3 | 0% | 0% | 0.00 | 0.0x | 0.10 | 0.83 |
+| weeks of 2026-12-07 to 2026-12-07 | 5 | 0 | 0% | 0 | - | - | - | - | - | - |
 | weeks of 2026-12-14 to 2026-12-14 | 1 | 0 | 0% | 0 | - | - | - | - | - | - |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
-| all groups | 0.12 | 0% | 0% | 0.00 |
-| market only | 0.17 | 0% | 0% | 0.00 |
-| social only | 0.50 | - | 0% | - |
+| all groups | 0.09 | 0% | 0% | 0.00 |
+| market only | 0.11 | 0% | 0% | 0.00 |
+| social only | 0.33 | - | 0% | - |
 
 | Robustness check | Result | Detail |
 |---|---|---|
