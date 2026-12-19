@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-18T05:06:53Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-19T00:19:03Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-14)
 
@@ -41,7 +41,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-12-12 01:12 | IREN | other | 1.3% | 0.3% | 100% / 0% / 0% / 0% | Users discuss IREN's price decline, express bearish views, and compare it to other stocks without specific corporate events. |
 | 2026-12-12 01:04 | GOOG | other | 0.2% | 0.0% | 100% / 2.5% / 5.0% / 0% | Mixed chatter on GOOG ranging from bearish warnings about dilution and AI spending to bullish undervaluation arguments and price targets. |
 | 2026-12-12 01:04 | TLT | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss holding TLT long, mention yield drops, and note bearish chart patterns. |
-| 2026-12-11 17:14 | DELL | other | 0.6% | 0.1% | 100% / 9.1% / 0% / 0% | Users discuss DELL's price drop, joke about Michael Dell, and speculate on a rebound. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
@@ -51,48 +50,48 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 243 | 17 | 7.0% | 28 | 46% | 76% | 0.58 | 6.6x | 0.72 | 0.91 |
+| all candidates | 258 | 18 | 7.0% | 30 | 47% | 78% | 0.58 | 6.7x | 0.70 | 0.91 |
 | low float runner | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
-| other | 235 | 13 | 5.5% | 21 | 43% | 69% | 0.53 | 7.7x | 0.61 | 0.88 |
+| other | 250 | 14 | 5.6% | 23 | 43% | 71% | 0.54 | 7.8x | 0.59 | 0.88 |
 | pump types together | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
-| weeks of 2026-11-02 to 2026-11-09 | 148 | 11 | 7.4% | 13 | 62% | 73% | 0.67 | 8.3x | 0.69 | 0.89 |
-| weeks of 2026-11-16 to 2026-11-23 | 62 | 3 | 4.8% | 10 | 20% | 67% | 0.31 | 4.1x | 0.74 | 0.94 |
-| weeks of 2026-11-30 to 2026-12-07 | 33 | 3 | 9.1% | 5 | 60% | 100% | 0.75 | 6.6x | 1.00 | 1.00 |
+| weeks of 2026-11-02 to 2026-11-16 | 193 | 13 | 6.7% | 19 | 47% | 69% | 0.56 | 7.0x | 0.66 | 0.89 |
+| weeks of 2026-11-23 to 2026-11-30 | 63 | 3 | 4.8% | 9 | 33% | 100% | 0.50 | 7.0x | 1.00 | 1.00 |
+| weeks of 2026-12-07 to 2026-12-14 | 2 | 2 | 100% | 2 | 100% | 100% | 1.00 | 1.0x | 1.00 | - |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
-| all groups | 0.72 | 46% | 76% | 0.58 |
-| market only | 0.71 | 45% | 82% | 0.58 |
-| social only | 0.36 | 45% | 53% | 0.49 |
+| all groups | 0.70 | 47% | 78% | 0.58 |
+| market only | 0.68 | 44% | 78% | 0.56 |
+| social only | 0.39 | 48% | 56% | 0.51 |
 
 | Robustness check | Result | Detail |
 |---|---|---|
-| beats the base rate | pass | precision 46% vs base rate 7.0%; AP 0.72 |
-| separate periods | pass | precision 62% vs 7.4%; precision 20% vs 4.8%; precision 60% vs 9.1% |
+| beats the base rate | pass | precision 47% vs base rate 7.0%; AP 0.70 |
+| separate periods | not enough data | needs 3 positives in each of three blocks of weeks |
 | per pump type | not enough data | needs 5 positives in a pump type |
-| beats the control group | pass | flagged 42% vs their controls 5.8% |
-| survives slippage | pass | flagged mean 10-session return -32.0% vs unflagged -5.9% (needs -3% or lower) |
+| beats the control group | pass | flagged 43% vs their controls 5.4% |
+| survives slippage | pass | flagged mean 10-session return -32.5% vs unflagged -5.4% (needs -3% or lower) |
 
 Verdict: **not robust yet** (some checks need more labels).
 
-Feature groups: all used; weak groups are pruned once the replay holds 20 positive candidates (17 so far).
+Feature groups: all used; weak groups are pruned once the replay holds 20 positive candidates (18 so far).
 
 ### pump
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 59 | 1 | 1.7% | 3 | 0% | 0% | 0.00 | 0.0x | 0.09 | 0.83 |
+| all candidates | 70 | 1 | 1.4% | 3 | 0% | 0% | 0.00 | 0.0x | 0.08 | 0.84 |
 | low float runner | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| other | 57 | 1 | 1.8% | 2 | 0% | 0% | 0.00 | 0.0x | 0.11 | 0.86 |
+| other | 68 | 1 | 1.5% | 2 | 0% | 0% | 0.00 | 0.0x | 0.10 | 0.87 |
 | pump types together | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| weeks of 2026-11-23 to 2026-11-30 | 53 | 1 | 1.9% | 3 | 0% | 0% | 0.00 | 0.0x | 0.10 | 0.83 |
-| weeks of 2026-12-07 to 2026-12-07 | 5 | 0 | 0% | 0 | - | - | - | - | - | - |
+| weeks of 2026-11-23 to 2026-11-30 | 63 | 1 | 1.6% | 3 | 0% | 0% | 0.00 | 0.0x | 0.09 | 0.84 |
+| weeks of 2026-12-07 to 2026-12-07 | 6 | 0 | 0% | 0 | - | - | - | - | - | - |
 | weeks of 2026-12-14 to 2026-12-14 | 1 | 0 | 0% | 0 | - | - | - | - | - | - |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
-| all groups | 0.09 | 0% | 0% | 0.00 |
-| market only | 0.11 | 0% | 0% | 0.00 |
+| all groups | 0.08 | 0% | 0% | 0.00 |
+| market only | 0.10 | 0% | 0% | 0.00 |
 | social only | 0.33 | - | 0% | - |
 
 | Robustness check | Result | Detail |
