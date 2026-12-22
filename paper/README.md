@@ -1,6 +1,6 @@
 # Paper trading
 
-Updated 2026-12-21T05:20:45Z. Rule `paper-v2` (docs/paper-trading.md on the code branch), written down before any model was trained. Simulated shorts only: no broker, no money. Each trade: short at the open after the first red day (later if the short-sale restriction is in force) within 5 sessions of a crash-model flag, stop at the run's high (at most 30% above entry), target 30% below, cover after 10 sessions; risk 0.5% of equity per trade.
+Updated 2026-12-22T00:25:33Z. Rule `paper-v2` (docs/paper-trading.md on the code branch), written down before any model was trained. Simulated shorts only: no broker, no money. Each trade: short at the open after the first red day (later if the short-sale restriction is in force) within 5 sessions of a crash-model flag, stop at the run's high (at most 30% above entry), target 30% below, cover after 10 sessions; risk 0.5% of equity per trade.
 
 **The crash model hasn't passed its five robustness checks yet**, so every trade below is a *shadow* trade: worked out by the same rule, shown so the machinery can be checked, but not part of the verdict.
 
@@ -15,12 +15,12 @@ Per trade, net of costs; the flagged row counts only trades the account took. Ba
 | flagged | 8 | 0 | base | +0.1% | 38% | 1.01 | 0.00 | 42% |
 |  |  |  | stress | -3.1% | 38% | 0.74 | -0.14 | 29% |
 |  |  |  | heavy | -5.1% | 38% | 0.61 | -0.22 | 22% |
-| unflagged | 197 | 10 | base | -1.2% | 30% | 0.76 | -0.10 | 0% |
-|  |  |  | stress | -5.3% | 17% | 0.34 | -0.45 | 0% |
-|  |  |  | heavy | -7.3% | 15% | 0.25 | -0.62 | 0% |
-| controls | 18 | 2 | base | -4.0% | 22% | 0.18 | -0.68 | 0% |
-|  |  |  | stress | -7.5% | 6% | 0.03 | -1.39 | 0% |
-|  |  |  | heavy | -9.5% | 6% | 0.01 | -1.76 | 0% |
+| unflagged | 202 | 8 | base | -1.4% | 30% | 0.73 | -0.11 | 0% |
+|  |  |  | stress | -5.4% | 16% | 0.33 | -0.47 | 0% |
+|  |  |  | heavy | -7.4% | 15% | 0.24 | -0.64 | 0% |
+| controls | 19 | 1 | base | -3.7% | 26% | 0.21 | -0.62 | 0% |
+|  |  |  | stress | -7.3% | 5% | 0.02 | -1.38 | 0% |
+|  |  |  | heavy | -9.3% | 5% | 0.01 | -1.76 | 0% |
 
 Account (flagged, base costs, from $100,000): equity $100,054 (+0.1%), worst drawdown 1.8%, 0 open, 1 skipped by the account's limits.
 
@@ -51,11 +51,11 @@ Scored candidates (and controls) for which the rule gave no trade, and why.
 | unflagged | opened above the run's high | 19 |
 | unflagged | stop more than 30% above entry | 11 |
 | unflagged | 20-day dollar volume under $1M | 8 |
-| unflagged | no red day | 5 |
-| unflagged | waiting for a red day | 4 |
-| unflagged | waiting for entry | 3 |
+| unflagged | no red day | 6 |
 | unflagged | SSR in force | 2 |
+| unflagged | waiting for a red day | 2 |
 | unflagged | price under $1 | 1 |
+| unflagged | waiting for entry | 1 |
 | controls | 20-day dollar volume under $1M | 38 |
 | controls | price under $1 | 2 |
 | controls | no red day | 1 |

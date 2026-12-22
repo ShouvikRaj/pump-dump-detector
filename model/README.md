@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-21T05:20:42Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-22T00:25:30Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-21)
 
@@ -31,7 +31,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-12-16 00:51 | INTC | other | 0.4% | 0.0% | 100% / 0% / 0% / 0% | Users discuss INTC price drops, bearish sentiment, and short positions, with no specific company events mentioned. |
 | 2026-12-15 01:07 | ASTS | other | 0.5% | 0.1% | 100% / 0% / 15% / 0% | Users discuss ASTS performance, express skepticism about launches, and warn of potential scams or dumps. |
 | 2026-12-15 01:07 | GLD | other | 0.5% | 0.0% | 100% / 0% / 0% / 0% | Users express extreme bearish sentiment, discussing shorting strategies and predicting continued price drops for GLD. |
-| 2026-12-14 21:43 | ORCL | other | 0.4% | 0.0% | 100% / 0% / 10% / 2.5% | Users discuss ORCL earnings, express skepticism about the stock, and warn of a potential pump-and-dump scheme. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
@@ -41,13 +40,13 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 258 | 18 | 7.0% | 30 | 47% | 78% | 0.58 | 6.7x | 0.70 | 0.91 |
+| all candidates | 262 | 18 | 6.9% | 30 | 47% | 78% | 0.58 | 6.8x | 0.70 | 0.91 |
 | low float runner | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
-| other | 250 | 14 | 5.6% | 23 | 43% | 71% | 0.54 | 7.8x | 0.59 | 0.88 |
+| other | 254 | 14 | 5.5% | 23 | 43% | 71% | 0.54 | 7.9x | 0.59 | 0.89 |
 | pump types together | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
 | weeks of 2026-11-02 to 2026-11-16 | 193 | 13 | 6.7% | 19 | 47% | 69% | 0.56 | 7.0x | 0.66 | 0.89 |
 | weeks of 2026-11-23 to 2026-11-30 | 63 | 3 | 4.8% | 9 | 33% | 100% | 0.50 | 7.0x | 1.00 | 1.00 |
-| weeks of 2026-12-07 to 2026-12-14 | 2 | 2 | 100% | 2 | 100% | 100% | 1.00 | 1.0x | 1.00 | - |
+| weeks of 2026-12-07 to 2026-12-14 | 6 | 2 | 33% | 2 | 100% | 100% | 1.00 | 3.0x | 1.00 | 1.00 |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
@@ -57,11 +56,11 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Robustness check | Result | Detail |
 |---|---|---|
-| beats the base rate | pass | precision 47% vs base rate 7.0%; AP 0.70 |
+| beats the base rate | pass | precision 47% vs base rate 6.9%; AP 0.70 |
 | separate periods | not enough data | needs 3 positives in each of three blocks of weeks |
 | per pump type | not enough data | needs 5 positives in a pump type |
 | beats the control group | pass | flagged 43% vs their controls 5.4% |
-| survives slippage | pass | flagged mean 10-session return -32.5% vs unflagged -5.4% (needs -3% or lower) |
+| survives slippage | pass | flagged mean 10-session return -32.5% vs unflagged -5.2% (needs -3% or lower) |
 
 Verdict: **not robust yet** (some checks need more labels).
 
@@ -71,12 +70,12 @@ Feature groups: all used; weak groups are pruned once the replay holds 20 positi
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 70 | 1 | 1.4% | 3 | 0% | 0% | 0.00 | 0.0x | 0.08 | 0.84 |
+| all candidates | 73 | 1 | 1.4% | 3 | 0% | 0% | 0.00 | 0.0x | 0.08 | 0.85 |
 | low float runner | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| other | 68 | 1 | 1.5% | 2 | 0% | 0% | 0.00 | 0.0x | 0.10 | 0.87 |
+| other | 71 | 1 | 1.4% | 2 | 0% | 0% | 0.00 | 0.0x | 0.10 | 0.87 |
 | pump types together | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
 | weeks of 2026-11-23 to 2026-11-30 | 63 | 1 | 1.6% | 3 | 0% | 0% | 0.00 | 0.0x | 0.09 | 0.84 |
-| weeks of 2026-12-07 to 2026-12-07 | 6 | 0 | 0% | 0 | - | - | - | - | - | - |
+| weeks of 2026-12-07 to 2026-12-07 | 9 | 0 | 0% | 0 | - | - | - | - | - | - |
 | weeks of 2026-12-14 to 2026-12-14 | 1 | 0 | 0% | 0 | - | - | - | - | - | - |
 
 | Model | AP | Precision | Recall | F1 |
