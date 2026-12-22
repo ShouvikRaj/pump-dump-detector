@@ -1,6 +1,6 @@
 # Stage 4 labels
 
-Updated 2026-12-22T03:57:14Z. Every candidate and control gets the same rule, `label-v1`, written down before any outcome was looked at (docs/stage4.md in the code branch). Sessions count from the flag; returns are against the price at the flag. All rows: `labels/labels.csv`.
+Updated 2026-12-22T23:32:15Z. Every candidate and control gets the same rule, `label-v1`, written down before any outcome was looked at (docs/stage4.md in the code branch). Sessions count from the flag; returns are against the price at the flag. All rows: `labels/labels.csv`.
 
 - **pump**: up 50% or more within 5 sessions, then down 40% or more from that peak within the next 10
 - **real news**: earnings, a completed acquisition, a change of control, bankruptcy or a material agreement that isn't a share sale, filed with the SEC (8-K) between 72 hours before the flag and session 5; it beats pump
@@ -13,7 +13,7 @@ Updated 2026-12-22T03:57:14Z. Every candidate and control gets the same rule, `l
 | low float runner | control | 1 | 5 | 48 | 6 of 54 (11%) | 5 | 0 |
 | otc penny | candidate | 0 | 0 | 1 | 0 of 1 (0%) | 0 | 0 |
 | otc penny | control | 0 | 0 | 2 | 0 of 2 (0%) | 0 | 0 |
-| other | candidate | 9 | 147 | 402 | 30 of 553 (5%) | 23 | 0 |
+| other | candidate | 9 | 147 | 403 | 30 of 553 (5%) | 22 | 0 |
 | other | control | 1 | 168 | 918 | 3 of 1084 (0%) | 55 | 0 |
 | unknown | candidate | 0 | 0 | 0 | - | 0 | 5 |
 
@@ -24,7 +24,8 @@ Crash counts the snapshots whose crash label has settled.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Label | Crash | Peak, 5 sessions | Drop from peak | Lowest close, 10 sessions | News filings |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-17 13:36 | TT | control | other | real news |  |  |  |  | 8-K 2026-12-16T11:14 5.02,7.01,9.01; 8-K 2026-12-21T12:30 1.01,7.01,9.01 (news) |
+| 2026-12-17 13:36 | TT | control | other | real news |  |  |  |  | 8-K 2026-12-16T11:14 5.02,7.01,9.01; 8-K 2026-12-21T12:30 1.01,7.01,9.01 (news); 8-K/A 2026-12-21T21:05 1.01,7.01,9.01 |
+| 2026-12-16 00:51 | EWY | candidate | other | not pump |  | +10% |  |  |  |
 | 2026-12-14 21:43 | ORCL | candidate | other | real news |  | +23% |  |  | 8-K 2026-12-14T21:15 2.02,8.01,9.01 (news) |
 | 2026-12-12 01:34 | LEN | control | other | real news |  | +1% |  |  | 8-K 2026-12-16T21:34 2.02,9.01 (news) |
 | 2026-12-12 01:04 | TLT | candidate | other | not pump |  | +1% |  |  |  |
@@ -38,17 +39,17 @@ Crash counts the snapshots whose crash label has settled.
 | 2026-12-08 00:47 | IBKR | candidate | other | not pump | no | +7% |  | -1% |  |
 | 2026-12-08 00:47 | TTC | control | other | not pump | no | +0% |  | -15% |  |
 | 2026-12-08 00:47 | SYRE | control | other | not pump | no | +5% |  | -3% |  |
-| 2026-12-08 00:47 | PKX | control | other | not pump | no | +3% |  | -5% | 6-K 2026-12-11T11:34 no items |
+| 2026-12-08 00:47 | PKX | control | other | not pump | no | +3% | -9% | -5% | 6-K 2026-12-11T11:34 no items |
 | 2026-12-08 00:47 | NDAQ | control | other | not pump | no | +4% |  | -4% | 8-K/A 2026-12-11T21:15 5.02 |
-| 2026-12-08 00:47 | LNT | control | other | not pump | no | -0% |  | -6% |  |
+| 2026-12-08 00:47 | LNT | control | other | not pump | no | -0% | -7% | -6% |  |
 | 2026-12-08 00:47 | HNGE | control | other | not pump | no | +4% |  | -3% |  |
-| 2026-12-08 00:47 | EMA | control | other | not pump | no | -0% |  | -4% |  |
+| 2026-12-08 00:47 | EMA | control | other | not pump | no | -0% | -5% | -4% |  |
 | 2026-12-08 00:47 | CBSH | control | other | not pump | no | +1% |  | -8% |  |
 | 2026-12-06 00:54 | ECC | candidate | other | not pump | no | -0% | -14% | -13% | 8-K 2026-12-10T21:39 8.01 |
 | 2026-12-06 00:54 | LSAK | control | other | not pump | no | +19% |  | +3% | 8-K 2026-12-09T13:00 1.01,2.03,7.01,9.01 |
 | 2026-12-06 00:54 | AGNT | control | other | not pump | no | +4% |  | -14% |  |
 | 2026-12-06 00:45 | DJT | candidate | other | not pump | no | +0% | -31% | -25% |  |
-| 2026-12-06 00:45 | CTKB | control | other | not pump | no | +1% |  | -9% |  |
+| 2026-12-06 00:45 | CTKB | control | other | not pump | no | +1% | -15% | -9% |  |
 | 2026-12-06 00:45 | ANGX | control | other | not pump | no | +6% |  | -5% |  |
 | 2026-12-05 01:01 | ASTS | candidate | other | not pump | no | +5% | -24% | -16% |  |
 | 2026-12-05 01:01 | BWA | control | other | not pump | no | -0% | -9% | -9% |  |
@@ -73,6 +74,5 @@ Crash counts the snapshots whose crash label has settled.
 | 2026-12-05 00:55 | MFC | control | other | not pump | no | -0% |  | -9% |  |
 | 2026-12-05 00:55 | MEDP | control | other | not pump | no | +0% | -7% | -6% |  |
 | 2026-12-05 00:55 | LIN | control | other | not pump | no | +1% | -9% | -8% |  |
-| 2026-12-05 00:55 | HWKN | control | other | not pump | no | -0% | -12% | -11% |  |
 
-1675 older rows are in `labels/labels.csv`.
+1676 older rows are in `labels/labels.csv`.
