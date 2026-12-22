@@ -81,10 +81,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1797960759.8469503,
+    "finished_at": 1797961579.2108946,
     "new_docs": 0,
-    "run_id": "51123814947",
-    "started_at": 1797960686.9310896
+    "run_id": "51126731716",
+    "started_at": 1797961506.7864869
   },
   "late": {
     "after": {},
@@ -101,67 +101,67 @@
   "streams": {
     "pennystocks/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1797525965,
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797956661.9389772,
+      "last_complete_at": 1797961511.04957,
       "last_error": "HTTP 404 for comments r/pennystocks: {'error': '404 Not Found'}",
       "last_error_at": 1797960691.2896838
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1797527919,
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797956659.1103063,
+      "last_complete_at": 1797961508.2385035,
       "last_error": "HTTP 404 for posts r/pennystocks: {'error': '404 Not Found'}",
       "last_error_at": 1797960688.3959117
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1797530323,
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797956662.82089,
+      "last_complete_at": 1797961512.4432235,
       "last_error": "HTTP 404 for comments r/smallstreetbets: {'error': '404 Not Found'}",
       "last_error_at": 1797960692.2886932
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1797530205,
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797956659.9830265,
+      "last_complete_at": 1797961509.2331626,
       "last_error": "HTTP 404 for posts r/smallstreetbets: {'error': '404 Not Found'}",
       "last_error_at": 1797960689.3424907
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 2,
       "cursor": 1797527005,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797527545.4087121,
-      "last_error": "HTTP 404 for comments r/wallstreetbets: {'error': '404 Not Found'}",
-      "last_error_at": 1797960693.3382633
+      "last_error": "HTTP 500 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Technical difficulties'}",
+      "last_error_at": 1797961577.1455188
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1797530805,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1797956660.9752493,
+      "last_complete_at": 1797961510.2144272,
       "last_error": "HTTP 404 for posts r/wallstreetbets: {'error': '404 Not Found'}",
       "last_error_at": 1797960690.320408
     }
