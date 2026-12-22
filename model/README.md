@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-22T00:25:30Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-22T06:34:40Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-21)
 
@@ -29,8 +29,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 | 2026-12-16 00:51 | BYND | other | 1.7% | 0.3% | 100% / 2.9% / 2.9% / 0% | Mixed chatter on BYND includes bullish squeeze talk, bearish debt warnings, and general price discussion. |
 | 2026-12-16 00:51 | EWY | other | 1.7% | 0.9% | 100% / 0% / 0% / 12% | Users discuss EWY's large overnight drop, attributing it to an ex-dividend event rather than a crash. |
 | 2026-12-16 00:51 | INTC | other | 0.4% | 0.0% | 100% / 0% / 0% / 0% | Users discuss INTC price drops, bearish sentiment, and short positions, with no specific company events mentioned. |
-| 2026-12-15 01:07 | ASTS | other | 0.5% | 0.1% | 100% / 0% / 15% / 0% | Users discuss ASTS performance, express skepticism about launches, and warn of potential scams or dumps. |
-| 2026-12-15 01:07 | GLD | other | 0.5% | 0.0% | 100% / 0% / 0% / 0% | Users express extreme bearish sentiment, discussing shorting strategies and predicting continued price drops for GLD. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
