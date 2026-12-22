@@ -1,6 +1,6 @@
 # Stage 3 tracking
 
-Updated 2026-12-21T22:53:53Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
+Updated 2026-12-22T03:33:59Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Status | Sessions | Max high, 5 sessions | Drop from that peak, 10 after | Close after 5 | Close after 20 | 8-Ks by 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Updated 2026-12-21T22:53:53Z. Each candidate and control is followed for 20 trad
 | 2026-12-17 13:36 | MRNA | candidate | other | active | 3 |  |  |  |  |  |
 | 2026-12-17 10:56 | EVRL | control | other | active | 3 |  |  |  |  |  |
 | 2026-12-17 10:56 | BIOT | control | other | active | 3 |  |  |  |  |  |
-| 2026-12-17 10:56 | OLB | candidate | other | active | 2 |  |  |  |  |  |
+| 2026-12-17 10:56 | OLB | candidate | other | active | 3 |  |  |  |  |  |
 | 2026-12-17 00:55 | LOW | control | other | active | 3 |  |  |  |  |  |
 | 2026-12-17 00:55 | GILD | control | other | active | 3 |  |  |  |  |  |
 | 2026-12-17 00:55 | SCCO | control | other | active | 3 |  |  |  |  |  |
