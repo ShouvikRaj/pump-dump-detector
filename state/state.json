@@ -81,10 +81,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1797944708.2940493,
+    "finished_at": 1797945518.1614418,
     "new_docs": 0,
-    "run_id": "51064450122",
-    "started_at": 1797944633.7766016
+    "run_id": "51067168652",
+    "started_at": 1797945444.8099914
   },
   "late": {
     "after": {},
@@ -101,69 +101,69 @@
   "streams": {
     "pennystocks/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "cursor": 1797525965,
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797944638.7216718,
-      "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 500 for posts r/wallstreetbets after 6 tries: {'data': None, 'error': 'Technical difficulties'})",
-      "last_error_at": 1797943899.9989219
+      "last_error": "HTTP 404 for comments r/pennystocks: {'error': '404 Not Found'}",
+      "last_error_at": 1797945449.4258955
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "cursor": 1797527919,
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797944635.7803695,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-17T17:03:25Z",
-      "last_error_at": 1797943042.5712914
+      "last_error": "HTTP 404 for posts r/pennystocks: {'error': '404 Not Found'}",
+      "last_error_at": 1797945446.4920857
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "cursor": 1797530323,
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797944639.8898017,
-      "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 500 for posts r/wallstreetbets after 6 tries: {'data': None, 'error': 'Technical difficulties'})",
-      "last_error_at": 1797943899.9989452
+      "last_error": "HTTP 404 for comments r/smallstreetbets: {'error': '404 Not Found'}",
+      "last_error_at": 1797945450.3901129
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "cursor": 1797530205,
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797944636.710985,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-17T17:03:25Z",
-      "last_error_at": 1797943043.5320587
+      "last_error": "HTTP 404 for posts r/smallstreetbets: {'error': '404 Not Found'}",
+      "last_error_at": 1797945447.4158707
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 2,
+      "consecutive_errors": 3,
       "cursor": 1797527005,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797527545.4087121,
-      "last_error": "HTTP 500 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Technical difficulties'}",
-      "last_error_at": 1797944705.0225327
+      "last_error": "HTTP 404 for comments r/wallstreetbets: {'error': '404 Not Found'}",
+      "last_error_at": 1797945451.4747348
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "cursor": 1797530805,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797944637.9037719,
-      "last_error": "HTTP 500 for posts r/wallstreetbets after 6 tries: {'data': None, 'error': 'Technical difficulties'}",
-      "last_error_at": 1797943899.998862
+      "last_error": "HTTP 404 for posts r/wallstreetbets: {'error': '404 Not Found'}",
+      "last_error_at": 1797945448.38614
     }
   },
   "symbols_refresh_errors": 0,
