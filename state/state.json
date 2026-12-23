@@ -81,10 +81,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1798045770.9673133,
+    "finished_at": 1798046574.1940095,
     "new_docs": 0,
-    "run_id": "51390296582",
-    "started_at": 1798045698.417569
+    "run_id": "51393108744",
+    "started_at": 1798046499.8892438
   },
   "late": {
     "after": {},
@@ -101,69 +101,69 @@
   "streams": {
     "pennystocks/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "cursor": 1797525965,
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798045702.7067542,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-17T17:03:25Z",
-      "last_error_at": 1798044110.735276
+      "last_error": "HTTP 404 for comments r/pennystocks: {'error': '404 Not Found'}",
+      "last_error_at": 1798046505.0878432
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "cursor": 1797527919,
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798045700.0021827,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-17T17:03:25Z",
-      "last_error_at": 1798044107.8923182
+      "last_error": "HTTP 404 for posts r/pennystocks: {'error': '404 Not Found'}",
+      "last_error_at": 1798046502.1261005
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "cursor": 1797530323,
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798045703.8963382,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-17T17:03:25Z",
-      "last_error_at": 1798044111.9397259
+      "last_error": "HTTP 404 for comments r/smallstreetbets: {'error': '404 Not Found'}",
+      "last_error_at": 1798046506.0345407
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "cursor": 1797530205,
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798045700.875527,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-17T17:03:25Z",
-      "last_error_at": 1798044108.9306338
+      "last_error": "HTTP 404 for posts r/smallstreetbets: {'error': '404 Not Found'}",
+      "last_error_at": 1798046503.06678
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 2,
+      "consecutive_errors": 3,
       "cursor": 1797527005,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797527545.4087121,
-      "last_error": "HTTP 500 for comments r/wallstreetbets after 6 tries: {'data': None, 'error': 'Technical difficulties'}",
-      "last_error_at": 1798045768.8378155
+      "last_error": "HTTP 404 for comments r/wallstreetbets: {'error': '404 Not Found'}",
+      "last_error_at": 1798046507.0537183
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "cursor": 1797530805,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798045701.707202,
-      "last_error": "Arctic Shift's archive stalled at 2026-12-17T17:03:25Z",
-      "last_error_at": 1798044109.736737
+      "last_error": "HTTP 404 for posts r/wallstreetbets: {'error': '404 Not Found'}",
+      "last_error_at": 1798046504.0614855
     }
   },
   "symbols_refresh_errors": 0,
