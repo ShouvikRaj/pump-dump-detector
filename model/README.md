@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-22T06:34:40Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-23T00:13:41Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-21)
 
@@ -68,13 +68,13 @@ Feature groups: all used; weak groups are pruned once the replay holds 20 positi
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 73 | 1 | 1.4% | 3 | 0% | 0% | 0.00 | 0.0x | 0.08 | 0.85 |
+| all candidates | 74 | 1 | 1.4% | 3 | 0% | 0% | 0.00 | 0.0x | 0.08 | 0.84 |
 | low float runner | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| other | 71 | 1 | 1.4% | 2 | 0% | 0% | 0.00 | 0.0x | 0.10 | 0.87 |
+| other | 72 | 1 | 1.4% | 2 | 0% | 0% | 0.00 | 0.0x | 0.09 | 0.86 |
 | pump types together | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
 | weeks of 2026-11-23 to 2026-11-30 | 63 | 1 | 1.6% | 3 | 0% | 0% | 0.00 | 0.0x | 0.09 | 0.84 |
 | weeks of 2026-12-07 to 2026-12-07 | 9 | 0 | 0% | 0 | - | - | - | - | - | - |
-| weeks of 2026-12-14 to 2026-12-14 | 1 | 0 | 0% | 0 | - | - | - | - | - | - |
+| weeks of 2026-12-14 to 2026-12-14 | 2 | 0 | 0% | 0 | - | - | - | - | - | - |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
