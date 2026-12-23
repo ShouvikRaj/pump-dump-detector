@@ -1,5 +1,5 @@
 {
-  "archive_behind_s": 527503,
+  "archive_behind_s": 529906,
   "daily_done_for": "2026-12-20",
   "episodes": {
     "BZAI": {
@@ -81,10 +81,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1798056174.5429225,
+    "finished_at": 1798056996.5369081,
     "new_docs": 0,
-    "run_id": "51425616748",
-    "started_at": 1798056107.0756702
+    "run_id": "51428265523",
+    "started_at": 1798056911.4150703
   },
   "late": {
     "after": {},
@@ -101,69 +101,69 @@
   "streams": {
     "pennystocks/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1797525965,
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798055310.763727,
-      "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 500 for posts r/pennystocks after 6 tries: {'data': None, 'error': 'Technical difficulties'})",
-      "last_error_at": 1798056172.214242
+      "last_error": "Arctic Shift's archive stalled at 2026-12-17T17:03:25Z",
+      "last_error_at": 1798056916.273342
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1797527919,
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798055308.0510104,
-      "last_error": "HTTP 500 for posts r/pennystocks after 6 tries: {'data': None, 'error': 'Technical difficulties'}",
-      "last_error_at": 1798056172.2141259
+      "last_error": "Arctic Shift's archive stalled at 2026-12-17T17:03:25Z",
+      "last_error_at": 1798056913.39379
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1797530323,
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798055311.9392004,
-      "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 500 for posts r/pennystocks after 6 tries: {'data': None, 'error': 'Technical difficulties'})",
-      "last_error_at": 1798056172.2142622
+      "last_error": "Arctic Shift's archive stalled at 2026-12-17T17:03:25Z",
+      "last_error_at": 1798056917.2985795
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1797530205,
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798055308.9431517,
-      "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 500 for posts r/pennystocks after 6 tries: {'data': None, 'error': 'Technical difficulties'})",
-      "last_error_at": 1798056172.2141962
+      "last_error": "Arctic Shift's archive stalled at 2026-12-17T17:03:25Z",
+      "last_error_at": 1798056914.2772877
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 2,
+      "consecutive_errors": 0,
       "cursor": 1797527005,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797527545.4087121,
-      "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 500 for posts r/pennystocks after 6 tries: {'data': None, 'error': 'Technical difficulties'})",
-      "last_error_at": 1798056172.2142808
+      "last_error": "Arctic Shift's archive stalled at 2026-12-17T17:03:25Z",
+      "last_error_at": 1798056929.0359643
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 1,
+      "consecutive_errors": 0,
       "cursor": 1797530805,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798055309.92799,
-      "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 500 for posts r/pennystocks after 6 tries: {'data': None, 'error': 'Technical difficulties'})",
-      "last_error_at": 1798056172.2142212
+      "last_error": "Arctic Shift's archive stalled at 2026-12-17T17:03:25Z",
+      "last_error_at": 1798056915.2632806
     }
   },
   "symbols_refresh_errors": 0,
