@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-24T00:17:07Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-24T05:55:39Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-21)
 
@@ -21,10 +21,6 @@ Scores as logged when each candidate was first seen; flagged ones in bold. The L
 |---|---|---|---|---|---|---|
 | 2026-12-17 13:36 | MRNA | other | 1.7% | 0.1% | 100% / 0% / 0% / 4.3% | Chatter discusses a sudden price surge driven by a cancer vaccine partnership with Merck, with mixed reactions ranging from excitement to skepticism. |
 | 2026-12-17 10:56 | OLB | other | **17%** | 0.5% | 100% / 10% / 0% / 0% | Users discuss OLB's price surge, potential targets, and link it to ATM suspension news. |
-| 2026-12-17 00:55 | JPM | other | 0.1% | 0.0% | 100% / 0% / 0% / 0% | Users discuss a specific JPM settlement lawsuit and speculate on stock price movements. |
-| 2026-12-17 00:55 | MRVL | other | 2.5% | 0.1% | 100% / 50% / 0% / 0% | Users discuss MRVL stock in relation to a movie titled 'Doomsday', with mixed bullish and bearish sentiments. |
-| 2026-12-17 00:44 | BZAI | other | **24%** | 3.1% | 100% / 0% / 0% / 0% | Users discuss BZAI price movement, volume, and express bullish optimism without specific company events. |
-| 2026-12-17 00:44 | NYT | other | 0.0% | 0.0% | 0% / 0% / 0% / 0% | All documents discuss the New York Times Company's reporting on NVIDIA CEO Jensen Huang, not the stock itself. |
 
 ## Development walk-forward (flags before 2027-01-04)
 
