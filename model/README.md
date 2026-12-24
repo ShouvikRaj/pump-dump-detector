@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-23T05:50:55Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-24T00:17:07Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-21)
 
@@ -34,13 +34,13 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 262 | 18 | 6.9% | 30 | 47% | 78% | 0.58 | 6.8x | 0.70 | 0.91 |
+| all candidates | 263 | 18 | 6.8% | 30 | 47% | 78% | 0.58 | 6.8x | 0.70 | 0.91 |
 | low float runner | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
-| other | 254 | 14 | 5.5% | 23 | 43% | 71% | 0.54 | 7.9x | 0.59 | 0.89 |
+| other | 255 | 14 | 5.5% | 23 | 43% | 71% | 0.54 | 7.9x | 0.59 | 0.89 |
 | pump types together | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
 | weeks of 2026-11-02 to 2026-11-16 | 193 | 13 | 6.7% | 19 | 47% | 69% | 0.56 | 7.0x | 0.66 | 0.89 |
 | weeks of 2026-11-23 to 2026-11-30 | 63 | 3 | 4.8% | 9 | 33% | 100% | 0.50 | 7.0x | 1.00 | 1.00 |
-| weeks of 2026-12-07 to 2026-12-14 | 6 | 2 | 33% | 2 | 100% | 100% | 1.00 | 3.0x | 1.00 | 1.00 |
+| weeks of 2026-12-07 to 2026-12-14 | 7 | 2 | 29% | 2 | 100% | 100% | 1.00 | 3.5x | 1.00 | 1.00 |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Robustness check | Result | Detail |
 |---|---|---|
-| beats the base rate | pass | precision 47% vs base rate 6.9%; AP 0.70 |
+| beats the base rate | pass | precision 47% vs base rate 6.8%; AP 0.70 |
 | separate periods | not enough data | needs 3 positives in each of three blocks of weeks |
 | per pump type | not enough data | needs 5 positives in a pump type |
 | beats the control group | pass | flagged 43% vs their controls 5.4% |
