@@ -81,10 +81,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1798089810.8792162,
+    "finished_at": 1798090621.7363052,
     "new_docs": 0,
-    "run_id": "51517031740",
-    "started_at": 1798089739.9116006
+    "run_id": "51518971365",
+    "started_at": 1798090542.8151965
   },
   "late": {
     "after": {},
@@ -101,67 +101,67 @@
   "streams": {
     "pennystocks/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 12,
+      "consecutive_errors": 0,
       "cursor": 1797525965,
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1798080933.646337,
+      "last_complete_at": 1798090547.8393846,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 0 for posts r/pennystocks after 6 tries: {'error': 'TooManyRedirects: Exceeded 30 redirects.'})",
       "last_error_at": 1798089808.9341538
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 3,
+      "consecutive_errors": 0,
       "cursor": 1797527919,
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1798087348.2068894,
+      "last_complete_at": 1798090544.8969696,
       "last_error": "HTTP 0 for posts r/pennystocks after 6 tries: {'error': 'TooManyRedirects: Exceeded 30 redirects.'}",
       "last_error_at": 1798089808.9340403
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 12,
+      "consecutive_errors": 0,
       "cursor": 1797530323,
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1798080934.4048245,
+      "last_complete_at": 1798090548.841921,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 0 for posts r/pennystocks after 6 tries: {'error': 'TooManyRedirects: Exceeded 30 redirects.'})",
       "last_error_at": 1798089808.9341714
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 3,
+      "consecutive_errors": 0,
       "cursor": 1797530205,
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1798087349.156652,
+      "last_complete_at": 1798090545.832255,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 0 for posts r/pennystocks after 6 tries: {'error': 'TooManyRedirects: Exceeded 30 redirects.'})",
       "last_error_at": 1798089808.9341092
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 18,
+      "consecutive_errors": 19,
       "cursor": 1797527005,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797527545.4087121,
-      "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 0 for posts r/pennystocks after 6 tries: {'error': 'TooManyRedirects: Exceeded 30 redirects.'})",
-      "last_error_at": 1798089808.9341886
+      "last_error": "HTTP 0 for comments r/wallstreetbets after 6 tries: {'error': 'TooManyRedirects: Exceeded 30 redirects.'}",
+      "last_error_at": 1798090618.9569004
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 3,
+      "consecutive_errors": 0,
       "cursor": 1797530805,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
-      "last_complete_at": 1798087350.1572335,
+      "last_complete_at": 1798090546.8438706,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 0 for posts r/pennystocks after 6 tries: {'error': 'TooManyRedirects: Exceeded 30 redirects.'})",
       "last_error_at": 1798089808.9341338
     }
