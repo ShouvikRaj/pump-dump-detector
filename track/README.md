@@ -1,6 +1,6 @@
 # Stage 3 tracking
 
-Updated 2026-12-23T22:45:40Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
+Updated 2026-12-24T02:59:02Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Status | Sessions | Max high, 5 sessions | Drop from that peak, 10 after | Close after 5 | Close after 20 | 8-Ks by 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -374,7 +374,7 @@ Updated 2026-12-23T22:45:40Z. Each candidate and control is followed for 20 trad
 | 2026-11-17 23:46 | COCO | control | other | done | 20 | +9% | -18% | -7% | -9% | 1 |
 | 2026-11-17 23:46 | OSW | control | other | done | 20 | +3% | -6% | +1% | -2% | 0 |
 | 2026-11-17 23:46 | AAOI | candidate | other | done | 20 | +5% | -25% | -8% | -20% | 0 |
-| 2026-11-17 21:20 | CCZ | control | other | active | 19 | +0% | -2% | +0% |  | 0 |
+| 2026-11-17 21:20 | CCZ | control | other | done | 20 | +0% | -2% | +0% | +1% | 0 |
 | 2026-11-17 21:20 | COP | control | other | done | 20 | -0% | -6% | -4% | -12% | 0 |
 | 2026-11-17 21:20 | HSBC | candidate | other | done | 20 | -1% | -8% | -6% | -15% | 13 |
 | 2026-11-17 18:16 | TD | control | other | done | 20 | +1% | -7% | -3% | -11% | 0 |
