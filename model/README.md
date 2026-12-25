@@ -1,6 +1,6 @@
 # Stage 5 model
 
-Updated 2026-12-24T05:55:39Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-25T00:18:22Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
 ## This week's models (week of 2026-12-21)
 
@@ -15,12 +15,7 @@ What this week's pump model leans on (share of split gain): `volatility_20d` 14%
 
 ## Latest candidates (last 7 days)
 
-Scores as logged when each candidate was first seen; flagged ones in bold. The LLM column gives the shares of the posts shown that are about the company, pitch it, warn about it and state a company event (counted only when its quote checks out).
-
-| Flagged (UTC) | Ticker | Archetype | Crash risk | Pump risk | LLM about / pitch / warning / event | What the chatter was about |
-|---|---|---|---|---|---|---|
-| 2026-12-17 13:36 | MRNA | other | 1.7% | 0.1% | 100% / 0% / 0% / 4.3% | Chatter discusses a sudden price surge driven by a cancer vaccine partnership with Merck, with mixed reactions ranging from excitement to skepticism. |
-| 2026-12-17 10:56 | OLB | other | **17%** | 0.5% | 100% / 10% / 0% / 0% | Users discuss OLB's price surge, potential targets, and link it to ATM suspension news. |
+No candidates scored in the last 7 days.
 
 ## Development walk-forward (flags before 2027-01-04)
 
@@ -30,13 +25,13 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 263 | 18 | 6.8% | 30 | 47% | 78% | 0.58 | 6.8x | 0.70 | 0.91 |
-| low float runner | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
-| other | 255 | 14 | 5.5% | 23 | 43% | 71% | 0.54 | 7.9x | 0.59 | 0.89 |
-| pump types together | 8 | 4 | 50% | 7 | 57% | 100% | 0.73 | 1.1x | 1.00 | 1.00 |
+| all candidates | 270 | 18 | 6.7% | 30 | 47% | 78% | 0.58 | 7.0x | 0.70 | 0.91 |
+| low float runner | 9 | 4 | 44% | 7 | 57% | 100% | 0.73 | 1.3x | 1.00 | 1.00 |
+| other | 261 | 14 | 5.4% | 23 | 43% | 71% | 0.54 | 8.1x | 0.59 | 0.89 |
+| pump types together | 9 | 4 | 44% | 7 | 57% | 100% | 0.73 | 1.3x | 1.00 | 1.00 |
 | weeks of 2026-11-02 to 2026-11-16 | 193 | 13 | 6.7% | 19 | 47% | 69% | 0.56 | 7.0x | 0.66 | 0.89 |
 | weeks of 2026-11-23 to 2026-11-30 | 63 | 3 | 4.8% | 9 | 33% | 100% | 0.50 | 7.0x | 1.00 | 1.00 |
-| weeks of 2026-12-07 to 2026-12-14 | 7 | 2 | 29% | 2 | 100% | 100% | 1.00 | 3.5x | 1.00 | 1.00 |
+| weeks of 2026-12-07 to 2026-12-14 | 14 | 2 | 14% | 2 | 100% | 100% | 1.00 | 7.0x | 1.00 | 1.00 |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
@@ -46,11 +41,11 @@ Each development week replayed exactly as it would have run: its model trained o
 
 | Robustness check | Result | Detail |
 |---|---|---|
-| beats the base rate | pass | precision 47% vs base rate 6.8%; AP 0.70 |
+| beats the base rate | pass | precision 47% vs base rate 6.7%; AP 0.70 |
 | separate periods | not enough data | needs 3 positives in each of three blocks of weeks |
 | per pump type | not enough data | needs 5 positives in a pump type |
-| beats the control group | pass | flagged 43% vs their controls 5.4% |
-| survives slippage | pass | flagged mean 10-session return -32.5% vs unflagged -5.2% (needs -3% or lower) |
+| beats the control group | pass | flagged 45% vs their controls 5.2% |
+| survives slippage | pass | flagged mean 10-session return -32.8% vs unflagged -4.8% (needs -3% or lower) |
 
 Verdict: **not robust yet** (some checks need more labels).
 
@@ -60,19 +55,19 @@ Feature groups: all used; weak groups are pruned once the replay holds 20 positi
 
 | Candidates | n | Positives | Base rate | Flagged | Precision | Recall | F1 | Lift | AP | AUC |
 |---|---|---|---|---|---|---|---|---|---|---|
-| all candidates | 74 | 1 | 1.4% | 3 | 0% | 0% | 0.00 | 0.0x | 0.08 | 0.84 |
-| low float runner | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
-| other | 72 | 1 | 1.4% | 2 | 0% | 0% | 0.00 | 0.0x | 0.09 | 0.86 |
-| pump types together | 2 | 0 | 0% | 1 | 0% | - | - | - | - | - |
+| all candidates | 79 | 1 | 1.3% | 3 | 0% | 0% | 0.00 | 0.0x | 0.08 | 0.85 |
+| low float runner | 4 | 0 | 0% | 1 | 0% | - | - | - | - | - |
+| other | 75 | 1 | 1.3% | 2 | 0% | 0% | 0.00 | 0.0x | 0.09 | 0.86 |
+| pump types together | 4 | 0 | 0% | 1 | 0% | - | - | - | - | - |
 | weeks of 2026-11-23 to 2026-11-30 | 63 | 1 | 1.6% | 3 | 0% | 0% | 0.00 | 0.0x | 0.09 | 0.84 |
-| weeks of 2026-12-07 to 2026-12-07 | 9 | 0 | 0% | 0 | - | - | - | - | - | - |
+| weeks of 2026-12-07 to 2026-12-07 | 14 | 0 | 0% | 0 | - | - | - | - | - | - |
 | weeks of 2026-12-14 to 2026-12-14 | 2 | 0 | 0% | 0 | - | - | - | - | - | - |
 
 | Model | AP | Precision | Recall | F1 |
 |---|---|---|---|---|
 | all groups | 0.08 | 0% | 0% | 0.00 |
 | market only | 0.10 | 0% | 0% | 0.00 |
-| social only | 0.33 | - | 0% | - |
+| social only | 0.25 | - | 0% | - |
 
 | Robustness check | Result | Detail |
 |---|---|---|
