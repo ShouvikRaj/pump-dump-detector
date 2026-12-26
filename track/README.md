@@ -1,6 +1,6 @@
 # Stage 3 tracking
 
-Updated 2026-12-26T02:41:16Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
+Updated 2026-12-26T22:49:37Z. Each candidate and control is followed for 20 trading sessions after its flag (`track/daily.csv`, `track/filings.csv`); this table is rebuilt from those rows each run (`track/outcomes.csv`). Returns are against the price at the flag. Definitions: docs/stage3.md in the code branch.
 
 | Flagged (UTC) | Ticker | Role | Archetype | Status | Sessions | Max high, 5 sessions | Drop from that peak, 10 after | Close after 5 | Close after 20 | 8-Ks by 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -146,7 +146,7 @@ Updated 2026-12-26T02:41:16Z. Each candidate and control is followed for 20 trad
 | 2026-12-05 00:55 | IBIT | candidate | other | active | 14 | +15% | -17% | +5% |  | 0 |
 | 2026-12-05 00:55 | META | candidate | other | active | 14 | +11% |  | +11% |  | 1 |
 | 2026-12-05 00:55 | NVDA | candidate | other | active | 14 | +0% | -12% | -5% |  | 1 |
-| 2026-12-05 00:55 | RETO | candidate | other | active | 13 | -3% | -54% | -29% |  | 1 |
+| 2026-12-05 00:55 | RETO | candidate | other | active | 14 | -3% | -54% | -29% |  | 1 |
 | 2026-12-05 00:55 | SCHD | candidate | other | active | 14 | +1% | -9% | -5% |  | 0 |
 | 2026-12-05 00:55 | SMCI | candidate | other | active | 14 | +1% | -13% | -10% |  | 0 |
 | 2026-12-05 00:55 | SOXS | candidate | other | active | 14 | +13% | -42% | -1% |  | 0 |
