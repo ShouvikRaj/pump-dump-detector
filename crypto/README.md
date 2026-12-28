@@ -10,15 +10,15 @@ Live since 2026-10-07T12:32:05Z.
 | history / announcement | 2471 |
 | scan / spike | 2426 |
 | telegram / announcement | 153 |
-| telegram / call | 2092 |
+| telegram / call | 2093 |
 
 | Outcome status | Count |
 |---|---|
 | no_data | 475 |
-| not_covered | 1594 |
+| not_covered | 1595 |
 | partial | 47 |
-| pending | 166 |
-| settled | 4860 |
+| pending | 162 |
+| settled | 4864 |
 
 - `events.csv`: one row per event; `outcomes.csv`: crypto-label-v1 per event, rebuilt every run.
 - `bars/<source>/<event_id>.json.gz`: the event's 1-minute and hourly bars [open time ms, open, high, low,
