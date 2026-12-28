@@ -81,10 +81,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1798485256.676602,
+    "finished_at": 1798486049.5347638,
     "new_docs": 0,
-    "run_id": "52366216920",
-    "started_at": 1798485255.5408287
+    "run_id": "52368553781",
+    "started_at": 1798486047.4871752
   },
   "late": {
     "after": {},
@@ -101,69 +101,69 @@
   "streams": {
     "pennystocks/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 505,
+      "consecutive_errors": 506,
       "cursor": 1797525965,
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798095360.1049795,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 0 for posts r/pennystocks after 1 tries: {'error': 'TooManyRedirects: Exceeded 30 redirects.'})",
-      "last_error_at": 1798485256.6164284
+      "last_error_at": 1798486049.4185388
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 461,
+      "consecutive_errors": 462,
       "cursor": 1797527919,
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798129795.519448,
       "last_error": "HTTP 0 for posts r/pennystocks after 1 tries: {'error': 'TooManyRedirects: Exceeded 30 redirects.'}",
-      "last_error_at": 1798485256.6163366
+      "last_error_at": 1798486049.4184096
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 511,
+      "consecutive_errors": 512,
       "cursor": 1797530323,
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798090548.841921,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 0 for posts r/pennystocks after 1 tries: {'error': 'TooManyRedirects: Exceeded 30 redirects.'})",
-      "last_error_at": 1798485256.6164434
+      "last_error_at": 1798486049.4185648
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 505,
+      "consecutive_errors": 506,
       "cursor": 1797530205,
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798095358.4001381,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 0 for posts r/pennystocks after 1 tries: {'error': 'TooManyRedirects: Exceeded 30 redirects.'})",
-      "last_error_at": 1798485256.61639
+      "last_error_at": 1798486049.418477
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 530,
+      "consecutive_errors": 531,
       "cursor": 1797527005,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797527545.4087121,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 0 for posts r/pennystocks after 1 tries: {'error': 'TooManyRedirects: Exceeded 30 redirects.'})",
-      "last_error_at": 1798485256.6164577
+      "last_error_at": 1798486049.4185905
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 505,
+      "consecutive_errors": 506,
       "cursor": 1797530805,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798095359.4117599,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 0 for posts r/pennystocks after 1 tries: {'error': 'TooManyRedirects: Exceeded 30 redirects.'})",
-      "last_error_at": 1798485256.616411
+      "last_error_at": 1798486049.418511
     }
   },
   "symbols_refresh_errors": 0,
