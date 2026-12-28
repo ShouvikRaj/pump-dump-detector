@@ -1,17 +1,17 @@
 # Stage 5 model
 
-Updated 2026-12-27T05:31:15Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
+Updated 2026-12-28T00:21:02Z. Rule `model-v3` (docs/stage5.md on the code branch), written down before any model was trained. Every candidate is scored once, by the LightGBM model of the week it was flagged in (trained on the labels available before that week began, recent ones weighted more), and the score goes into the prospective log `model/predictions.csv`. **crash**: a close 40% or more below the flag price within 10 sessions (the avoid signal, first). **pump**: Stage 4's pump label. A candidate is flagged when its score is at least twice the base rate.
 
-## This week's models (week of 2026-12-21)
+## This week's models (week of 2026-12-28)
 
 | Target | Status | Trained on | Positives | Base rate | Flag at | Feature groups |
 |---|---|---|---|---|---|---|
-| crash | trained | 1699 rows | 46 | 6.6% | 13% | chatter, text, llm, price_volume, size, short_interest, filings, history, technical |
-| pump | trained | 1699 rows | 11 | 1.5% | 3.0% | chatter, text, llm, price_volume, size, short_interest, filings, history, technical |
+| crash | trained | 1738 rows | 47 | 6.6% | 13% | chatter, text, llm, price_volume, size, short_interest, filings, history, technical |
+| pump | trained | 1738 rows | 12 | 1.7% | 3.4% | chatter, text, llm, price_volume, size, short_interest, filings, history, technical |
 
-What this week's crash model leans on (share of split gain): `volatility_20d` 25%, `pct_from_52w_high` 14%, `turnover_last` 5%, `ret_20d` 4%, `float_log` 4%, `move_since_close` 4%, `days_since_report` 4%, `length_log` 3%.
+What this week's crash model leans on (share of split gain): `volatility_20d` 21%, `pct_from_52w_high` 13%, `turnover_last` 9%, `float_log` 6%, `ret_20d` 4%, `move_since_close` 4%, `length_log` 3%, `days_since_report` 3%.
 
-What this week's pump model leans on (share of split gain): `volatility_20d` 14%, `institution_pct` 11%, `pct_from_52w_high` 10%, `move_since_close` 5%, `length_log` 5%, `ret_1d` 5%, `max_ret_20d` 4%, `report_hard_news` 4%.
+What this week's pump model leans on (share of split gain): `volatility_20d` 13%, `pct_from_52w_high` 12%, `institution_pct` 8%, `length_log` 7%, `rel_vol_today_log` 5%, `report_hard_news` 5%, `max_ret_20d` 4%, `runners_breadth` 4%.
 
 ## Latest candidates (last 7 days)
 
