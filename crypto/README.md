@@ -8,7 +8,7 @@ Live since 2026-10-07T12:32:05Z.
 | Events | Count |
 |---|---|
 | history / announcement | 2471 |
-| scan / spike | 2433 |
+| scan / spike | 2435 |
 | telegram / announcement | 153 |
 | telegram / call | 2093 |
 
@@ -17,7 +17,7 @@ Live since 2026-10-07T12:32:05Z.
 | no_data | 475 |
 | not_covered | 1595 |
 | partial | 47 |
-| pending | 155 |
+| pending | 157 |
 | settled | 4878 |
 
 - `events.csv`: one row per event; `outcomes.csv`: crypto-label-v1 per event, rebuilt every run.
