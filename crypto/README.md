@@ -10,14 +10,14 @@ Live since 2026-10-07T12:32:05Z.
 | history / announcement | 2471 |
 | scan / spike | 2527 |
 | telegram / announcement | 153 |
-| telegram / call | 2100 |
+| telegram / call | 2101 |
 
 | Outcome status | Count |
 |---|---|
 | no_data | 475 |
 | not_covered | 1597 |
 | partial | 48 |
-| pending | 161 |
+| pending | 162 |
 | settled | 4970 |
 
 - `events.csv`: one row per event; `outcomes.csv`: crypto-label-v1 per event, rebuilt every run.
