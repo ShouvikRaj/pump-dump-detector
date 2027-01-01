@@ -81,10 +81,10 @@
     }
   },
   "last_run": {
-    "finished_at": 1798837862.3536637,
+    "finished_at": 1798838651.8604336,
     "new_docs": 0,
-    "run_id": "53200218225",
-    "started_at": 1798837861.6933513
+    "run_id": "53201821356",
+    "started_at": 1798838651.212179
   },
   "late": {
     "after": {},
@@ -101,69 +101,69 @@
   "streams": {
     "pennystocks/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 957,
+      "consecutive_errors": 958,
       "cursor": 1797525965,
       "fallback_complete_at": 1794937800.9456909,
       "fallback_cursor": 1794937727,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798095360.1049795,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 500 for posts r/pennystocks after 1 tries: {'data': None, 'error': 'Technical difficulties'})",
-      "last_error_at": 1798837862.2323556
+      "last_error_at": 1798838651.735241
     },
     "pennystocks/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 913,
+      "consecutive_errors": 914,
       "cursor": 1797527919,
       "fallback_complete_at": 1794937263.2651505,
       "fallback_cursor": 1794936997,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798129795.519448,
       "last_error": "HTTP 500 for posts r/pennystocks after 1 tries: {'data': None, 'error': 'Technical difficulties'}",
-      "last_error_at": 1798837862.2322261
+      "last_error_at": 1798838651.7351437
     },
     "smallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 963,
+      "consecutive_errors": 964,
       "cursor": 1797530323,
       "fallback_complete_at": 1794937741.6143296,
       "fallback_cursor": 1794937705,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798090548.841921,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 500 for posts r/pennystocks after 1 tries: {'data': None, 'error': 'Technical difficulties'})",
-      "last_error_at": 1798837862.2323825
+      "last_error_at": 1798838651.7352564
     },
     "smallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 957,
+      "consecutive_errors": 958,
       "cursor": 1797530205,
       "fallback_complete_at": 1794937202.868109,
       "fallback_cursor": 1794932867,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798095358.4001381,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 500 for posts r/pennystocks after 1 tries: {'data': None, 'error': 'Technical difficulties'})",
-      "last_error_at": 1798837862.2322917
+      "last_error_at": 1798838651.7352068
     },
     "wallstreetbets/comments": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 982,
+      "consecutive_errors": 983,
       "cursor": 1797527005,
       "fallback_complete_at": 1794937681.1815443,
       "fallback_cursor": 1794937651,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1797527545.4087121,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 500 for posts r/pennystocks after 1 tries: {'data': None, 'error': 'Technical difficulties'})",
-      "last_error_at": 1798837862.2324078
+      "last_error_at": 1798838651.7352707
     },
     "wallstreetbets/posts": {
       "complete_since": 1790376069.8332794,
-      "consecutive_errors": 957,
+      "consecutive_errors": 958,
       "cursor": 1797530805,
       "fallback_complete_at": 1794937142.8354933,
       "fallback_cursor": 1794936926,
       "initialized_at": 1791153669.8332794,
       "last_complete_at": 1798095359.4117599,
       "last_error": "skipped: Arctic Shift unreachable earlier in this run (HTTP 500 for posts r/pennystocks after 1 tries: {'data': None, 'error': 'Technical difficulties'})",
-      "last_error_at": 1798837862.232327
+      "last_error_at": 1798838651.7352264
     }
   },
   "symbols_refresh_errors": 0,
