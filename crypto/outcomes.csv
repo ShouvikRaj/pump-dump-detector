@@ -7089,9 +7089,9 @@ scan-gate-CORE-2026122517,scan,spike,settled,0.007148,0.007952,0.254896,32.0,1,1
 scan-gate-DAG-2026122518,scan,spike,settled,0.00064,0.0008418,0.49375,18.0,1,1,0,0.0,-0.189475,-0.469233,0.54431,-0.257543,0,crypto-label-v1
 scan-kucoin-DAG-2026122518,scan,spike,settled,0.000618,0.00082,0.579288,17.0,1,1,0,0.0,-0.158537,-0.295122,0.20122,-0.253659,0,crypto-label-v1
 scan-gate-ARG-2026122521,scan,spike,settled,0.05968,0.06293,0.274464,33.0,1,1,0,0.0,-0.059908,-0.127602,0.017003,-0.126966,0,crypto-label-v1
-scan-mexc-WET-2026122600,scan,spike,pending,0.03713,0.04661,0.27094,44.0,1,1,,0.0,,,,,0,crypto-label-v1
-scan-gate-WET-2026122600,scan,spike,pending,0.03712,0.04658,0.289062,42.0,1,1,,0.0,,,,,0,crypto-label-v1
-scan-binance-MOVE-2026122600,scan,spike,pending,0.003652,0.003998,0.259584,16.0,1,1,,0.0,,,,,0,crypto-label-v1
+scan-mexc-WET-2026122600,scan,spike,settled,0.03713,0.04661,0.27094,44.0,1,1,0,0.0,-0.167775,-0.205535,0.005364,-0.214975,0,crypto-label-v1
+scan-gate-WET-2026122600,scan,spike,settled,0.03712,0.04658,0.289062,42.0,1,1,0,0.0,-0.168098,-0.209961,0.002576,-0.215328,0,crypto-label-v1
+scan-binance-MOVE-2026122600,scan,spike,settled,0.003652,0.003998,0.259584,16.0,1,1,0,0.0,0.204852,-0.125563,0.46073,-0.005003,0,crypto-label-v1
 scan-gate-INIT-2026122607,scan,spike,pending,0.33206,0.51376,3.219117,46.0,1,1,,0.0,,,,,0,crypto-label-v1
 scan-gate-PNUT-2026122607,scan,spike,pending,0.012563,0.014365,0.209902,12.0,1,1,,0.0,,,,,0,crypto-label-v1
 scan-gate-ZKJ-2026122608,scan,spike,pending,0.0018962,0.0020824,0.248181,54.0,1,1,,0.0,,,,,0,crypto-label-v1
@@ -7263,3 +7263,5 @@ tg-coach-13733,telegram,call,settled,0.22181,0.22174,4.5e-05,-0.8,0,0,0,-0.00947
 tg-coach-13735,telegram,call,settled,0.087,0.0879,0.017241,19.9,0,0,0,-0.001138,-0.109215,-0.209329,0.029579,-0.118316,0,crypto-label-v1
 tg-coach-13736,telegram,call,settled,1.313,1.3408,0.022544,7.9,0,0,0,-0.045048,-0.156548,-0.075999,0.001342,-0.18392,0,crypto-label-v1
 scan-gate-CORN-2027010120,scan,spike,pending,0.002381,0.003212,0.387652,56.0,1,1,,0.0,,,,,0,crypto-label-v1
+scan-gate-CTC-2027010201,scan,spike,pending,0.06512,0.07414,0.310964,,1,,,0.0,,,,,0,crypto-label-v1
+scan-gate-ULTIMA-2027010200,scan,spike,pending,370.1,678.3,1.044042,,1,,,0.0,,,,,0,crypto-label-v1
